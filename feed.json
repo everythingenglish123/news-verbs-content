@@ -1,6 +1,482 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "stories": [
+    {
+      "id": "alien-throne-rock-falls-2026",
+      "number": 270,
+      "headline": "A famous rock tower in New Mexico has fallen",
+      "badge": "World",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n270-alien-throne-rock-falls-2026-flat.webp",
+      "position": "center 50%",
+      "sources": [
+        {
+          "title": "Famous New Mexico rock formation destroyed after torrential El Niño rains (The Guardian)",
+          "url": "https://www.theguardian.com/environment/2026/nov/06/new-mexico-alien-throne-collapse-el-nino-rain"
+        },
+        {
+          "title": "The rain that hammered Four Corners collapsed some famous hoodoos (Associated Press, via KUER)",
+          "url": "https://www.kuer.org/science-environment/2026-11-06/southwest-us-rains-alien-throne-king-of-wings-collapse-new-mexico"
+        },
+        {
+          "title": "'Let the site rest': Photos show collapse of northwest New Mexico rock formation (KRQE News 13)",
+          "url": "https://www.krqe.com/news/new-mexico/let-the-site-rest-photos-show-collapse-of-northwest-new-mexico-rock-formation/"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "On October 30, 2026, a Navajo [[tour guide]] led a group through a [[remote]] desert in northwest New Mexico, near a [[wilderness area]]. The land belongs to the Navajo Nation, a Native American nation with its own government. He turned a corner and saw the Alien Throne had fallen. This famous [[rock formation]] was a hoodoo, a tall, thin tower of soft rock with harder rock [[balanced]] on top. Its top had {{broken off}} and {{ended up}} [[in pieces]] on the ground beside the [[base]].",
+          "verbs": [
+            {
+              "display": "broken off",
+              "base": "break off",
+              "correct": "To come loose from the main part",
+              "wrong": "To lean slowly to one side",
+              "correctFirst": true,
+              "why": "A small branch breaks off in strong wind. Ice often breaks off the edge of the roof in spring. The top of the Alien Throne had broken off."
+            },
+            {
+              "display": "ended up",
+              "base": "end up",
+              "correct": "To be somewhere as a final result",
+              "wrong": "To be hidden under the sand",
+              "correctFirst": false,
+              "why": "Lost socks often end up under the bed. Many students end up in a city far from home. The top of the rock ended up in pieces on the ground beside its base."
+            }
+          ]
+        },
+        {
+          "text": "It is not clear when the Alien Throne {{came down}}. The guide last saw it standing on October 18. Bad roads kept him from {{heading out}} to the site for about two weeks. In late October and early November, storms dropped more than 20 trillion gallons of rain on New Mexico and four nearby states, experts [[estimate]]. Floods {{washed away}} [[dirt roads]] and [[destroyed]] homes. As of November 6, towns were {{cleaning up}}. Officials say the [[damage]] could cost hundreds of millions of dollars.",
+          "verbs": [
+            {
+              "display": "came down",
+              "base": "come down",
+              "correct": "To fall to the ground",
+              "wrong": "To lose its bright colors",
+              "correctFirst": true,
+              "why": "Old trees come down in big storms. A tent comes down when the wind gets too strong. It is not clear exactly when the Alien Throne came down."
+            },
+            {
+              "display": "heading out",
+              "base": "head out",
+              "correct": "To leave to go somewhere",
+              "wrong": "To plan a trip on a map",
+              "correctFirst": false,
+              "why": "We head out at six every morning. My dad heads out to the lake every Saturday. Bad roads kept the guide from heading out to the site for about two weeks."
+            },
+            {
+              "display": "washed away",
+              "base": "wash away",
+              "correct": "To remove or destroy with moving water",
+              "wrong": "To mark a road as closed for safety",
+              "correctFirst": true,
+              "why": "Big waves wash away sand castles on the beach. Spring floods wash away small bridges in the hills. Floods washed away dirt roads in the region."
+            },
+            {
+              "display": "cleaning up",
+              "base": "clean up",
+              "correct": "To make a place clean and safe again",
+              "wrong": "To close every road into town",
+              "correctFirst": false,
+              "why": "Neighbors help each other clean up after a storm. Volunteers clean up the park every spring. As of November 6, towns were cleaning up after the floods."
+            }
+          ]
+        },
+        {
+          "text": "The Guardian newspaper linked the rain to a strong El Niño, a natural warming of the Pacific Ocean that changes weather. The Navajo Nation is expected to {{look into}} the cause with a U.S. land agency. A nearby hoodoo, the King of Wings, was found broken in early October, before the heaviest rains. The guide's [[elders]] teach that the same wind and water that [[shape]] these towers also {{bring them down}}.",
+          "verbs": [
+            {
+              "display": "look into",
+              "base": "look into",
+              "correct": "To try to learn the truth about",
+              "wrong": "To put a fence around a site",
+              "correctFirst": true,
+              "why": "The police look into every report of a stolen car. The school looks into each complaint from parents. The Navajo Nation is expected to look into the cause of the fall."
+            },
+            {
+              "display": "bring them down",
+              "base": "bring down",
+              "correct": "To make something fall",
+              "wrong": "To make something heavier",
+              "correctFirst": false,
+              "why": "Strong winds bring down power lines. Heavy snow often brings down old roofs. The guide's elders teach that the same wind and water that shape these towers also bring them down."
+            }
+          ]
+        },
+        {
+          "text": "For the Navajo, these towers are more than famous rocks. For thousands of years, they were [[landmarks]] that guided their [[ancestors]] along [[trade routes]]. They appear in stories {{handed down}} through [[generations]]. The guide asked visitors to {{stay off}} what is left and not take pieces home. He said the rocks will {{live on}} in [[memories]], stories, photos and art.",
+          "verbs": [
+            {
+              "display": "handed down",
+              "base": "hand down",
+              "correct": "To pass from parents to children",
+              "wrong": "To print in a small book",
+              "correctFirst": true,
+              "why": "My grandmother hands down her recipes to her kids. Many families hand down old songs from parent to child. The towers appear in Navajo stories handed down through generations."
+            },
+            {
+              "display": "stay off",
+              "base": "stay off",
+              "correct": "To not touch or climb something",
+              "wrong": "To paint a rock to mark it",
+              "correctFirst": false,
+              "why": "Climbers stay off the cliff when birds build nests there. Visitors stay off the old stone walls of the fort. The guide asked visitors to stay off what is left of the Alien Throne."
+            },
+            {
+              "display": "live on",
+              "base": "live on",
+              "correct": "To continue to exist",
+              "wrong": "To be sold to tourists",
+              "correctFirst": true,
+              "why": "A great singer's music lives on after she dies. Old family stories live on when people tell them. The guide said the rocks will live on in memories, stories, photos and art."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Break off",
+          "def": "To come loose from the main part",
+          "ipa": "/breɪk ɔf/",
+          "ex": [
+            "A piece of the old wall broke off and fell into the yard.",
+            "The handle broke off my favorite coffee cup.",
+            "Big pieces of ice break off the glacier every summer."
+          ]
+        },
+        {
+          "verb": "End up",
+          "def": "To be somewhere as a final result",
+          "ipa": "/ɛnd ʌp/",
+          "ex": [
+            "My keys always end up at the bottom of my bag.",
+            "The ball ended up on the roof of the school.",
+            "After the flood, our trash cans ended up in the street."
+          ]
+        },
+        {
+          "verb": "Come down",
+          "def": "To fall to the ground",
+          "ipa": "/kʌm daʊn/",
+          "ex": [
+            "The old bridge came down during the earthquake.",
+            "A big tree came down in our yard last night.",
+            "The sign came down in the strong wind."
+          ]
+        },
+        {
+          "verb": "Head out",
+          "def": "To leave to go somewhere",
+          "ipa": "/hɛd aʊt/",
+          "ex": [
+            "We should head out before it gets dark.",
+            "She heads out to work at seven every day.",
+            "The hikers headed out to the canyon after breakfast."
+          ]
+        },
+        {
+          "verb": "Wash away",
+          "def": "To remove or destroy with moving water",
+          "ipa": "/wɑʃ əˈweɪ/",
+          "ex": [
+            "The storm washed away part of the beach.",
+            "Heavy rain washed away the new seeds in the garden.",
+            "The river washed away a small bridge near the farm."
+          ]
+        },
+        {
+          "verb": "Clean up",
+          "def": "To make a place clean and safe again",
+          "ipa": "/klin ʌp/",
+          "ex": [
+            "The whole town helped clean up after the tornado.",
+            "It took a week to clean up the mud in our basement.",
+            "Workers are cleaning up the streets after the parade."
+          ]
+        },
+        {
+          "verb": "Look into",
+          "def": "To try to learn the truth about",
+          "ipa": "/lʊk ˈɪntu/",
+          "ex": [
+            "The company will look into the problem with your order.",
+            "Police are looking into the fire at the warehouse.",
+            "My doctor wants to look into why I feel so tired."
+          ]
+        },
+        {
+          "verb": "Bring down",
+          "def": "To make something fall",
+          "ipa": "/brɪŋ daʊn/",
+          "ex": [
+            "The storm brought down several large trees.",
+            "Workers brought down the old chimney with ropes.",
+            "One strong earthquake can bring down a building."
+          ]
+        },
+        {
+          "verb": "Hand down",
+          "def": "To pass from parents to children",
+          "ipa": "/hænd daʊn/",
+          "ex": [
+            "My father handed down his watch to me.",
+            "This quilt was handed down from my great-grandmother.",
+            "Our family hands down the same stories at every family dinner."
+          ]
+        },
+        {
+          "verb": "Stay off",
+          "def": "To not touch or climb something",
+          "ipa": "/steɪ ɔf/",
+          "ex": [
+            "Please stay off the statue, because it is very old.",
+            "The sign told visitors to stay off the old walls.",
+            "Kids must stay off the playground until the paint dries."
+          ]
+        },
+        {
+          "verb": "Live on",
+          "def": "To continue to exist",
+          "ipa": "/lɪv ɑn/",
+          "ex": [
+            "Her kindness lives on in the people she helped.",
+            "The old songs live on because children still sing them.",
+            "His name lives on in the school he built."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "tour guide",
+          "def": "A person whose job is to show places to visitors",
+          "ipa": "/tʊr gaɪd/",
+          "ex": [
+            "Our tour guide knew the history of every building.",
+            "She works as a tour guide in Washington, D.C.",
+            "The tour guide asked us to stay close to the group."
+          ]
+        },
+        {
+          "word": "remote",
+          "def": "Far away from towns and cities",
+          "ipa": "/rɪˈmoʊt/",
+          "ex": [
+            "They live on a remote farm with no neighbors.",
+            "The cabin is in a remote part of the mountains.",
+            "Cell phones often don't work in remote areas."
+          ]
+        },
+        {
+          "word": "wilderness area",
+          "def": "A large natural area of land where people do not build",
+          "ipa": "/ˈwɪldərnəs ˈɛriə/",
+          "ex": [
+            "You cannot drive a car inside the wilderness area.",
+            "We camped for three nights in a wilderness area.",
+            "The state wants to protect the wilderness area from mining."
+          ]
+        },
+        {
+          "word": "rock formation",
+          "def": "A large natural shape made of rock",
+          "ipa": "/rɑk fɔrˈmeɪʃən/",
+          "ex": [
+            "The park is known for one rock formation that looks like a face.",
+            "Climbers love this tall rock formation.",
+            "We took a photo in front of a strange rock formation."
+          ]
+        },
+        {
+          "word": "balanced",
+          "def": "Resting on something without falling",
+          "ipa": "/ˈbælənst/",
+          "ex": [
+            "A cup was balanced on the edge of the table.",
+            "He walked with a book balanced on his head.",
+            "The heavy stone sat balanced on a small rock."
+          ]
+        },
+        {
+          "word": "in pieces",
+          "def": "Broken into several parts",
+          "ipa": "/ɪn ˈpisɪz/",
+          "ex": [
+            "The vase was in pieces on the kitchen floor.",
+            "After the crash, the bike was in pieces.",
+            "My phone screen was in pieces after I dropped it."
+          ]
+        },
+        {
+          "word": "base",
+          "def": "The bottom part that something stands on",
+          "ipa": "/beɪs/",
+          "ex": [
+            "The lamp has a heavy base so it won't fall.",
+            "Flowers grow around the base of the tree.",
+            "There is a crack in the base of the statue."
+          ]
+        },
+        {
+          "word": "estimate",
+          "def": "To guess an amount using the facts you have",
+          "ipa": "/ˈɛstəˌmeɪt/",
+          "ex": [
+            "Officials estimate that 2,000 people came to the fair.",
+            "We estimate the trip will take four hours.",
+            "Can you estimate how much paint we need?"
+          ]
+        },
+        {
+          "word": "dirt roads",
+          "def": "Roads made of earth, not covered with a hard surface",
+          "ipa": "/dɜrt roʊdz/",
+          "ex": [
+            "Dirt roads turn to mud after heavy rain.",
+            "Many farms in the area are on dirt roads.",
+            "Our car got very dusty on the dirt roads."
+          ]
+        },
+        {
+          "word": "destroyed",
+          "def": "Damaged so badly that it cannot be used",
+          "ipa": "/dɪˈstrɔɪd/",
+          "ex": [
+            "The fire destroyed the old barn.",
+            "A tornado destroyed three houses on our street.",
+            "Water destroyed all the books in the basement."
+          ]
+        },
+        {
+          "word": "damage",
+          "def": "Harm that makes something broken or less useful",
+          "ipa": "/ˈdæmɪdʒ/",
+          "ex": [
+            "The storm caused damage to many cars.",
+            "There was no damage to the house after the earthquake.",
+            "Repairing the damage will take months."
+          ]
+        },
+        {
+          "word": "elders",
+          "def": "Older people who are respected in a community",
+          "ipa": "/ˈɛldərz/",
+          "ex": [
+            "The village elders meet every month to talk about problems.",
+            "Children listen when the elders tell stories.",
+            "She asked the elders for advice before she married."
+          ]
+        },
+        {
+          "word": "shape",
+          "def": "To slowly give something its form",
+          "ipa": "/ʃeɪp/",
+          "ex": [
+            "Rivers shape the land over many years.",
+            "Wind can shape sand into tall hills.",
+            "Years of rain shape the rocks in this canyon."
+          ]
+        },
+        {
+          "word": "landmarks",
+          "def": "Things that are easy to see and help people know where they are",
+          "ipa": "/ˈlændˌmɑrks/",
+          "ex": [
+            "Sailors used tall trees as landmarks on the coast.",
+            "The old church and the bridge are the town's best-known landmarks.",
+            "Give me some landmarks so I can find your house."
+          ]
+        },
+        {
+          "word": "ancestors",
+          "def": "Family members who lived a very long time ago",
+          "ipa": "/ˈænˌsɛstərz/",
+          "ex": [
+            "My ancestors came to America from Italy.",
+            "She wants to learn more about her ancestors.",
+            "Their ancestors were farmers for hundreds of years."
+          ]
+        },
+        {
+          "word": "trade routes",
+          "def": "Paths that people used to travel and buy and sell goods",
+          "ipa": "/treɪd ruts/",
+          "ex": [
+            "Old trade routes crossed the desert by camel.",
+            "Many towns began along old trade routes.",
+            "Salt and silk moved along ancient trade routes."
+          ]
+        },
+        {
+          "word": "generations",
+          "def": "All the people in a family or group born at about the same time",
+          "ipa": "/ˌdʒɛnəˈreɪʃənz/",
+          "ex": [
+            "Three generations of my family live in this town.",
+            "The farm has stayed in the family for five generations.",
+            "Older generations often like different music."
+          ]
+        },
+        {
+          "word": "memories",
+          "def": "Things that people remember from the past",
+          "ipa": "/ˈmɛməriz/",
+          "ex": [
+            "I have happy memories of my first school.",
+            "My grandmother loves to share memories of her childhood.",
+            "We made great memories on our trip to the beach."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "A famous rock tower on Navajo land in New Mexico has fallen after a season of huge storms. Officials are expected to study the cause, and the Navajo say the rocks are part of their history.",
+          "a": true,
+          "why": "A tour guide found that the Alien Throne had come down. The rocks guided Navajo ancestors and appear in stories handed down through generations."
+        },
+        {
+          "s": "A tour group watched a well-known desert rock tower crash to the ground during a storm. Officials have already confirmed that the heavy rain made it fall, the group's Navajo guide said.",
+          "a": false,
+          "why": "Close, but nobody saw the tower fall. It is not clear when it came down, and the cause has not been confirmed yet."
+        },
+        {
+          "s": "Officials in Arizona closed a popular hiking trail after a rockslide blocked a narrow canyon path. Workers plan to reopen it in the spring when crews have removed all of the fallen stones.",
+          "a": false,
+          "why": "This story is about a famous rock tower in New Mexico. Its top broke off, and it ended up in pieces beside its base."
+        }
+      ],
+      "tf": [
+        {
+          "s": "The Alien Throne came down and ended up in pieces on the ground.",
+          "a": true,
+          "why": "Its top broke off, and the pieces now lie on the ground beside its base."
+        },
+        {
+          "s": "A Navajo tour guide found the fallen tower during a tour.",
+          "a": true,
+          "why": "He turned a corner during a tour on October 30 and saw that its top had broken off."
+        },
+        {
+          "s": "The guide watched the tower fall during a big storm.",
+          "a": false,
+          "why": "Nobody saw it fall. It is not clear exactly when the Alien Throne came down."
+        },
+        {
+          "s": "Floods in the region washed away dirt roads and destroyed homes.",
+          "a": true,
+          "why": "Huge storms hit New Mexico and nearby states. As of November 6, towns were cleaning up."
+        },
+        {
+          "s": "The guide asked visitors to climb on what is left of the tower.",
+          "a": false,
+          "why": "He asked them to stay off what is left and not to take any pieces home."
+        },
+        {
+          "s": "For the Navajo people, these rocks are only pretty views for tourists.",
+          "a": false,
+          "why": "The rocks guided their ancestors along trade routes. They also appear in stories handed down through generations."
+        }
+      ]
+    },
     {
       "id": "solomon-islands-australia-pact-2026",
       "number": 269,
