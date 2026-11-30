@@ -2,6 +2,484 @@
   "updated": "2026-11-30",
   "stories": [
     {
+      "id": "spain-election-right-wins-2026",
+      "number": 274,
+      "headline": "Spain's prime minister loses an early election",
+      "badge": "Politics",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n274-spain-election-right-wins-2026-flat.webp",
+      "position": "center 50%",
+      "sources": [
+        {
+          "title": "Conservatives win Spain's election but need far right to govern, ending 8 years of PM Sánchez (CNN)",
+          "url": "https://edition.cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl"
+        },
+        {
+          "title": "Spanish PM Sanchez concedes defeat as right-wing parties win election (Al Jazeera)",
+          "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority"
+        },
+        {
+          "title": "Conservatives, far-right defeat incumbent Sanchez in Spain's election (CBS News)",
+          "url": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/"
+        },
+        {
+          "title": "Spain's right hails 'sweeping change' as Sanchez's eight-year rule ends (France 24)",
+          "url": "https://www.france24.com/en/europe/20261130-spain-snap-election-right-wing-win-pedro-sanchez"
+        },
+        {
+          "title": "Spain's PM Sanchez concedes defeat in snap election (RTE)",
+          "url": "https://www.rte.ie/news/2026/1129/1601031-spain-election/"
+        },
+        {
+          "title": "Spain's conservative party wins, but will need far-right to govern (NPR)",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Spain's prime minister, Pedro Sanchez, lost a national election on November 29, 2026. He leads the Socialists, the main party on the left, and had been in power for eight years. The [[turnout]], or share of people who voted, was above 79 percent, the highest in more than 40 years. The Popular Party, the main [[conservative]] party, won the most [[seats]], or places for lawmakers. In the weeks {{leading up to}} the vote, it had {{pulled ahead}} of the Socialists in [[opinion polls]].",
+          "verbs": [
+            {
+              "display": "leading up to",
+              "base": "lead up to",
+              "correct": "To come just before an event",
+              "wrong": "To make an event more important",
+              "correctFirst": false,
+              "why": "Stores get very busy in the days that lead up to Christmas. She often feels nervous in the hours that lead up to a test. In the weeks leading up to the vote, the Popular Party had pulled ahead in opinion polls."
+            },
+            {
+              "display": "pulled ahead",
+              "base": "pull ahead",
+              "correct": "To take the lead over a rival",
+              "wrong": "To join forces with a rival",
+              "correctFirst": true,
+              "why": "A fast runner often pulls ahead near the end of a race. One team sometimes pulls ahead in the second half of the game. The Popular Party had pulled ahead of the Socialists in opinion polls."
+            }
+          ]
+        },
+        {
+          "text": "Of the 350 seats in parliament, a party needs 176, more than half, for a [[majority]]. With almost all votes counted, the Popular Party had 132 seats, according to the official count. The Socialists {{came in}} second with 116. Vox, a [[far-right]] party, with views much further right than most, won 52, up from 33 in 2023. Together, the two parties have enough seats for a [[coalition]], a government of two or more parties. Vox wants to {{crack down on}} immigration and [[deport]] foreigners who commit crimes.",
+          "verbs": [
+            {
+              "display": "came in",
+              "base": "come in",
+              "correct": "To finish a contest in a certain position",
+              "wrong": "To demand a new count of all the votes",
+              "correctFirst": true,
+              "why": "Our school team usually comes in third at the state meet. A new runner sometimes comes in first by a few seconds. The Socialists came in second with 116 seats."
+            },
+            {
+              "display": "crack down on",
+              "base": "crack down on",
+              "correct": "To use strict rules to stop something",
+              "wrong": "To pay for something with tax money",
+              "correctFirst": false,
+              "why": "Many cities crack down on drivers who park in bus lanes. The school cracks down on students who use phones in class. Vox wants to crack down on immigration and deport foreigners who commit crimes."
+            }
+          ]
+        },
+        {
+          "text": "The prime minister called this [[snap election]], a vote held earlier than planned, in October 2026. He acted after parliament {{voted down}} his [[emergency measures]] on housing. Rents and home prices have {{shot up}}. In late September, an 87-year-old woman's [[eviction]] from her home led to protests across the country. Other problems {{piled up}}, including [[corruption scandals]] and two deadly train crashes.",
+          "verbs": [
+            {
+              "display": "voted down",
+              "base": "vote down",
+              "correct": "To reject a plan in a vote",
+              "wrong": "To count how many people voted",
+              "correctFirst": true,
+              "why": "The city council often votes down plans for new parking lots. Members of the club sometimes vote down an increase in fees. Parliament voted down his emergency measures on housing."
+            },
+            {
+              "display": "shot up",
+              "base": "shoot up",
+              "correct": "To rise very fast in a short time",
+              "wrong": "To be split into many small parts",
+              "correctFirst": false,
+              "why": "Gas prices sometimes shoot up in the summer. Ticket prices shoot up when a famous band comes to town. Rents and home prices have shot up."
+            },
+            {
+              "display": "piled up",
+              "base": "pile up",
+              "correct": "To become more and more in number",
+              "wrong": "To be written into a new law",
+              "correctFirst": true,
+              "why": "Bills pile up when a family has no income. Emails pile up when I take a week off from work. Other problems piled up, including corruption scandals and two deadly train crashes."
+            }
+          ]
+        },
+        {
+          "text": "During the [[campaign]], parties on the right asked voters to {{push him out}} of office. They also wanted to {{roll back}} some of his policies. On election night, the prime minister [[conceded]] defeat and called the Popular Party's leader to [[congratulate]] him. The conservative leader promised not to {{let voters down}}. To [[form a government]], his party must now {{hammer out}} a [[deal]] with Vox.",
+          "verbs": [
+            {
+              "display": "push him out",
+              "base": "push out",
+              "correct": "To force someone to leave a job",
+              "wrong": "To praise someone in a speech",
+              "correctFirst": false,
+              "why": "Some company owners push out managers who lose money. Club members sometimes push out a leader they do not trust. Parties on the right asked voters to push him out of office."
+            },
+            {
+              "display": "roll back",
+              "base": "roll back",
+              "correct": "To cancel a rule or change made earlier",
+              "wrong": "To copy a rule from another country",
+              "correctFirst": true,
+              "why": "New leaders often roll back rules they do not like. Some stores roll back a price increase when sales fall. Parties on the right also wanted to roll back some of his policies."
+            },
+            {
+              "display": "let voters down",
+              "base": "let down",
+              "correct": "To disappoint someone who trusts you",
+              "wrong": "To send someone a new voting card",
+              "correctFirst": true,
+              "why": "A good friend never lets you down. Players feel bad when they let their fans down. The conservative leader promised not to let voters down."
+            },
+            {
+              "display": "hammer out",
+              "base": "hammer out",
+              "correct": "To reach a deal after long talks",
+              "wrong": "To announce the final vote count",
+              "correctFirst": false,
+              "why": "Workers and owners often hammer out a new contract over many weeks. Two neighbors sometimes hammer out a plan for a shared fence. To form a government, his party must now hammer out a deal with Vox."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Lead up to",
+          "def": "To come just before an event",
+          "ipa": "/lid ʌp tu/",
+          "ex": [
+            "We were very busy in the days leading up to the wedding.",
+            "In the months leading up to the trip, she saved every dollar.",
+            "Prices rose in the weeks leading up to Thanksgiving."
+          ]
+        },
+        {
+          "verb": "Pull ahead",
+          "def": "To take the lead over a rival",
+          "ipa": "/pʊl əˈhɛd/",
+          "ex": [
+            "The home team pulled ahead in the last minute.",
+            "She pulled ahead of the other runners on the final hill.",
+            "The new phone pulled ahead of its rivals in sales."
+          ]
+        },
+        {
+          "verb": "Come in",
+          "def": "To finish a contest in a certain position",
+          "ipa": "/kʌm ɪn/",
+          "ex": [
+            "She came in first in the spelling contest.",
+            "Our horse came in last, but it finished the race.",
+            "He came in second, only one point behind the winner."
+          ]
+        },
+        {
+          "verb": "Crack down on",
+          "def": "To use strict rules to stop something",
+          "ipa": "/kræk daʊn ɑn/",
+          "ex": [
+            "Police are cracking down on speeding near the school.",
+            "The state cracked down on stores that sold fake medicine.",
+            "The new mayor promised to crack down on illegal dumping."
+          ]
+        },
+        {
+          "verb": "Vote down",
+          "def": "To reject a plan in a vote",
+          "ipa": "/voʊt daʊn/",
+          "ex": [
+            "Lawmakers voted down the new tax.",
+            "The members voted down the plan to close the pool.",
+            "Residents voted down a proposal for a new mall."
+          ]
+        },
+        {
+          "verb": "Shoot up",
+          "def": "To rise very fast in a short time",
+          "ipa": "/ʃut ʌp/",
+          "ex": [
+            "The price of eggs shot up last winter.",
+            "Hotel prices shot up during the big festival.",
+            "Her blood pressure shot up when she heard the news."
+          ]
+        },
+        {
+          "verb": "Pile up",
+          "def": "To become more and more in number",
+          "ipa": "/paɪl ʌp/",
+          "ex": [
+            "The dishes piled up while we were on vacation.",
+            "His medical bills piled up after the accident.",
+            "Complaints piled up after the new app was released."
+          ]
+        },
+        {
+          "verb": "Push out",
+          "def": "To force someone to leave a job",
+          "ipa": "/pʊʃ aʊt/",
+          "ex": [
+            "The board pushed out the company's boss after a bad year.",
+            "Members pushed the coach out after ten losses in a row.",
+            "She was pushed out of her job by a new manager."
+          ]
+        },
+        {
+          "verb": "Roll back",
+          "def": "To cancel a rule or change made earlier",
+          "ipa": "/roʊl bæk/",
+          "ex": [
+            "The new governor rolled back the tax on gas.",
+            "The city rolled back parking fees after many complaints.",
+            "Congress voted to roll back the old rule."
+          ]
+        },
+        {
+          "verb": "Let down",
+          "def": "To disappoint someone who trusts you",
+          "ipa": "/lɛt daʊn/",
+          "ex": [
+            "I promised to help, and I don't want to let her down.",
+            "The team let its fans down with another loss.",
+            "He felt that his best friend had let him down."
+          ]
+        },
+        {
+          "verb": "Hammer out",
+          "def": "To reach a deal after long talks",
+          "ipa": "/ˈhæmər aʊt/",
+          "ex": [
+            "The two companies hammered out a deal late at night.",
+            "Union leaders hammered out a new contract with the city.",
+            "The countries hammered out a trade agreement after months of talks."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "turnout",
+          "def": "The number of people who vote in an election",
+          "ipa": "/ˈtɝnˌaʊt/",
+          "ex": [
+            "Turnout was low because of the heavy rain.",
+            "The city hopes for a high turnout in the spring vote.",
+            "Young voters helped raise turnout this time."
+          ]
+        },
+        {
+          "word": "seats",
+          "def": "Places for elected lawmakers in a parliament or congress",
+          "ipa": "/sits/",
+          "ex": [
+            "The party won ten more seats than last time.",
+            "The state has 52 seats in the House of Representatives.",
+            "The two parties won 20 seats on the city council."
+          ]
+        },
+        {
+          "word": "opinion polls",
+          "def": "Surveys that ask people what they think or how they will vote",
+          "ipa": "/əˈpɪnjən poʊlz/",
+          "ex": [
+            "Opinion polls showed a close race in the state.",
+            "Opinion polls are not always right.",
+            "The newspaper paid for two opinion polls in October."
+          ]
+        },
+        {
+          "word": "conservative",
+          "def": "Wanting to keep traditional ways and to change things slowly",
+          "ipa": "/kənˈsɝvətɪv/",
+          "ex": [
+            "My grandfather has conservative views about money.",
+            "The conservative candidate wants lower taxes.",
+            "The state usually elects conservative lawmakers."
+          ]
+        },
+        {
+          "word": "majority",
+          "def": "More than half of the total",
+          "ipa": "/məˈdʒɔrəti/",
+          "ex": [
+            "A majority of the students voted for the new rule.",
+            "The bill passed with a small majority.",
+            "The party lost its majority in the Senate."
+          ]
+        },
+        {
+          "word": "far-right",
+          "def": "Holding political views much further to the right than most parties",
+          "ipa": "/ˌfɑr ˈraɪt/",
+          "ex": [
+            "A far-right group held a march in the capital.",
+            "The far-right candidate won many votes in rural areas.",
+            "Some voters moved from the center to far-right parties."
+          ]
+        },
+        {
+          "word": "coalition",
+          "def": "A government made of two or more parties working together",
+          "ipa": "/ˌkoʊəˈlɪʃən/",
+          "ex": [
+            "Three parties formed a coalition after the vote.",
+            "The coalition held a majority in parliament.",
+            "Small parties sometimes join a coalition to have a voice."
+          ]
+        },
+        {
+          "word": "deport",
+          "def": "To force someone from another country to leave",
+          "ipa": "/dɪˈpɔrt/",
+          "ex": [
+            "The government can deport people who enter without visas.",
+            "He was afraid the authorities would deport him.",
+            "The court decided not to deport the young student."
+          ]
+        },
+        {
+          "word": "snap election",
+          "def": "An election held earlier than planned",
+          "ipa": "/snæp ɪˈlɛkʃən/",
+          "ex": [
+            "The leader called a snap election to get more support.",
+            "A snap election can surprise smaller parties.",
+            "Voters went to the polls in a snap election in June."
+          ]
+        },
+        {
+          "word": "emergency measures",
+          "def": "Quick actions a government takes to deal with a crisis",
+          "ipa": "/ɪˈmɝdʒənsi ˈmɛʒərz/",
+          "ex": [
+            "The state took emergency measures during the drought.",
+            "Emergency measures closed schools for a week.",
+            "Lawmakers approved emergency measures to help farmers."
+          ]
+        },
+        {
+          "word": "eviction",
+          "def": "Forcing someone to leave the home they rent",
+          "ipa": "/ɪˈvɪkʃən/",
+          "ex": [
+            "The family faced eviction after missing three rent payments.",
+            "A lawyer helped her stop the eviction.",
+            "Evictions rose when rents went higher."
+          ]
+        },
+        {
+          "word": "corruption scandals",
+          "def": "Public stories about leaders who use power in dishonest ways",
+          "ipa": "/kəˈrʌpʃən ˈskændəlz/",
+          "ex": [
+            "Two corruption scandals hurt the mayor's popularity.",
+            "Corruption scandals often make voters angry.",
+            "The newspaper reported on several corruption scandals."
+          ]
+        },
+        {
+          "word": "campaign",
+          "def": "The time before an election when candidates try to win votes",
+          "ipa": "/kæmˈpeɪn/",
+          "ex": [
+            "The campaign lasted six weeks.",
+            "She visited many towns during her campaign.",
+            "The campaign focused on jobs and schools."
+          ]
+        },
+        {
+          "word": "conceded",
+          "def": "Admitted that he had lost",
+          "ipa": "/kənˈsidɪd/",
+          "ex": [
+            "The candidate conceded the race late at night.",
+            "She conceded defeat and thanked her supporters.",
+            "He conceded only after all the votes were counted."
+          ]
+        },
+        {
+          "word": "congratulate",
+          "def": "To tell someone you are happy about their success",
+          "ipa": "/kənˈɡrætʃəˌleɪt/",
+          "ex": [
+            "I called my sister to congratulate her on the new job.",
+            "The coach walked across the field to congratulate the other team.",
+            "Friends wrote to congratulate him on his wedding."
+          ]
+        },
+        {
+          "word": "form a government",
+          "def": "To bring together enough lawmakers to lead the country",
+          "ipa": "/fɔrm ə ˈɡʌvərnmənt/",
+          "ex": [
+            "The largest party failed to form a government.",
+            "Three parties agreed to form a government together.",
+            "It took the country six months to form a government."
+          ]
+        },
+        {
+          "word": "deal",
+          "def": "An agreement between two or more sides",
+          "ipa": "/dil/",
+          "ex": [
+            "The two companies signed a deal on Monday.",
+            "The workers accepted the deal and went back to their jobs.",
+            "Both sides said the deal was fair."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "Spain's Socialist government lost an early national vote held after a housing crisis. The Popular Party won the most seats, and with Vox it now has enough to lead the country.",
+          "a": true,
+          "why": "Pedro Sanchez called the snap election after parliament voted down his housing measures. The Popular Party won 132 seats and Vox won 52, more than the 176 needed."
+        },
+        {
+          "s": "Turnout was the highest in over 40 years as the Socialists lost power in Spain. The Popular Party won a clear majority on its own, so it can govern without any other party.",
+          "a": false,
+          "why": "Close, but the Popular Party won 132 seats, short of the 176 needed. It needs Vox, and the two parties must hammer out a deal first."
+        },
+        {
+          "s": "Millions of renters in Spain refused to pay rent for a month to protest high costs. Leaders of the strike asked lawmakers for new limits on how fast landlords can raise prices.",
+          "a": false,
+          "why": "This story is about a national election. The prime minister lost, and the Popular Party must now hammer out a deal with Vox to form a government."
+        }
+      ],
+      "tf": [
+        {
+          "s": "The Popular Party had pulled ahead in opinion polls before the vote.",
+          "a": true,
+          "why": "In the weeks leading up to the election, polls showed the Popular Party in front of the Socialists."
+        },
+        {
+          "s": "The Socialists came in first and won a majority of seats.",
+          "a": false,
+          "why": "The Popular Party won the most seats, and the Socialists came in second with 116."
+        },
+        {
+          "s": "The prime minister called the early vote after parliament voted down his housing plan.",
+          "a": true,
+          "why": "Parliament rejected his emergency measures on housing, so he called a snap election."
+        },
+        {
+          "s": "Rents and home prices in Spain have fallen in recent years.",
+          "a": false,
+          "why": "Rents and home prices have shot up, and an eviction led to protests across the country."
+        },
+        {
+          "s": "The prime minister refused to accept that he had lost.",
+          "a": false,
+          "why": "He conceded defeat after voters pushed him out of office, and he called the Popular Party's leader to congratulate him."
+        },
+        {
+          "s": "The Popular Party still needs to hammer out a deal with Vox.",
+          "a": true,
+          "why": "Together the two parties have more than 176 seats, but they must agree before a government can be formed."
+        }
+      ]
+    },
+    {
       "id": "cruise-pianist-rescued-2026",
       "number": 273,
       "headline": "Fishermen rescue a cruise ship pianist at sea",
