@@ -1,6 +1,462 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "stories": [
+    {
+      "id": "villa-vie-ship-seized-2026",
+      "number": 276,
+      "headline": "A ship people lived on is seized in Singapore",
+      "badge": "World",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n276-villa-vie-ship-seized-2026-flat.webp",
+      "position": "center 55%",
+      "sources": [
+        {
+          "title": "'Cruise for life' ship seized in Singapore (BBC News)",
+          "url": "https://www.bbc.co.uk/news/articles/cqr7y7myer53o"
+        },
+        {
+          "title": "U.S. cruise ship departs Cambodia with no passengers after abruptly forcing everyone to disembark (CBS News)",
+          "url": "https://www.cbsnews.com/news/us-cruise-ship-odyssey-leaves-cambodia-no-passengers/"
+        },
+        {
+          "title": "Residential Cruise Ship Arrested When It Arrived in Singapore (The Maritime Executive)",
+          "url": "https://maritime-executive.com/article/residential-cruise-ship-arrested-when-it-arrived-in-singapore"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "On November 8, 2026, a cruise ship that people lived on was [[seized]], or taken and held, when it reached Singapore. News of the arrest {{came out}} soon after. Singapore's [[port authority]] said a [[court order]] had put the ship, the Odyssey, \"[[under arrest]].\" A court can hold it until its owner's [[debts]] to [[creditors]], the people the owner owes money, are {{paid off}}. The authority said the crew on board are well.",
+          "verbs": [
+            {
+              "display": "came out",
+              "base": "come out",
+              "correct": "To become known to the public",
+              "wrong": "To be sold to a new owner",
+              "correctFirst": true,
+              "why": "Election results come out late at night. Secrets often come out when people get angry. News of the arrest came out soon after the ship reached Singapore on November 8, 2026."
+            },
+            {
+              "display": "paid off",
+              "base": "pay off",
+              "correct": "To pay all of the money you owe",
+              "wrong": "To request more time to pay",
+              "correctFirst": false,
+              "why": "Many students pay off their loans in about ten years. She pays off her credit card every month. A court can hold the ship until its owner's debts are paid off."
+            }
+          ]
+        },
+        {
+          "text": "The Odyssey left Belfast, Northern Ireland, in October 2024 for a trip to 150 countries. People paid 120,000 to 440,000 dollars to buy a [[cabin]], or [[rented]] one from 3,500 dollars a month. In late October 2026, the plan {{fell apart}}. The American company that [[operated]] the ship {{ran out of}} money, and about 200 [[residents]] had to leave the ship in Cambodia. The company said fuel prices had {{shot up}}, to as much as 8,000 dollars a month for each cabin in parts of Asia, up from 1,800.",
+          "verbs": [
+            {
+              "display": "fell apart",
+              "base": "fall apart",
+              "correct": "To fail completely",
+              "wrong": "To sail around the world",
+              "correctFirst": true,
+              "why": "Many plans fall apart when there is no money. Some business deals fall apart before anyone signs them. The plan fell apart in late October 2026, when the company ran out of money."
+            },
+            {
+              "display": "ran out of",
+              "base": "run out of",
+              "correct": "To have no more of something",
+              "wrong": "To count something carefully",
+              "correctFirst": false,
+              "why": "We always run out of milk on Fridays. Many families run out of money before the end of the month. The American company that operated the ship ran out of money in late October 2026."
+            },
+            {
+              "display": "shot up",
+              "base": "shoot up",
+              "correct": "To rise very quickly",
+              "wrong": "To change from day to day",
+              "correctFirst": true,
+              "why": "Hotel prices shoot up during big events. Rents shoot up when a city becomes popular. The company said fuel prices had shot up, so fuel for each cabin cost much more."
+            }
+          ]
+        },
+        {
+          "text": "An American TV network reported that the company warned residents about its [[finances]] in August 2026. It asked them to {{chip in}} more money. It also {{brought up}} the risk that the ship could be held in port. The network also reported that a food [[supplier]] in Vietnam refused to deliver because it was owed money. Crew members bought food at [[grocery stores]] instead. Reports say [[unpaid bills]] {{piled up}}.",
+          "verbs": [
+            {
+              "display": "chip in",
+              "base": "chip in",
+              "correct": "To give money toward a shared cost",
+              "wrong": "To move money to another bank",
+              "correctFirst": false,
+              "why": "Friends often chip in for a birthday gift. Each worker chips in five dollars for the office coffee. In August 2026, the company asked residents to chip in more money."
+            },
+            {
+              "display": "brought up",
+              "base": "bring up",
+              "correct": "To mention a subject",
+              "wrong": "To pay a bill late",
+              "correctFirst": true,
+              "why": "My mom often brings up my grades at dinner. He never brings up money with his friends. In August 2026, the company also brought up the risk that the ship could be held in port."
+            },
+            {
+              "display": "piled up",
+              "base": "pile up",
+              "correct": "To grow into a large amount",
+              "wrong": "To be sent to the wrong place",
+              "correctFirst": true,
+              "why": "Dirty dishes pile up when nobody washes them. Emails pile up when I am away from work. Reports say the company's unpaid bills piled up."
+            }
+          ]
+        },
+        {
+          "text": "According to a message to residents, the company's [[lender]], which had loaned it money, {{took over}} the ship. The ship sailed to Singapore with only crew on board. Reports say it could be sold at an [[auction]]. Some former residents tried to buy the ship but could not find the money. The company's founder hopes to {{get the ship back}} by {{teaming up}} with a new partner.",
+          "verbs": [
+            {
+              "display": "took over",
+              "base": "take over",
+              "correct": "To take control of something",
+              "wrong": "To paint something a new color",
+              "correctFirst": false,
+              "why": "A bigger company often takes over a small one. When the manager is sick, her assistant takes over the store. The company's lender took over the ship, according to a message to residents."
+            },
+            {
+              "display": "get the ship back",
+              "base": "get back",
+              "correct": "To have something returned to you",
+              "wrong": "To fix something that is broken",
+              "correctFirst": false,
+              "why": "Most people get their money back when a flight is canceled. You get your keys back when you return the car. The company's founder said he hopes to get the ship back."
+            },
+            {
+              "display": "teaming up",
+              "base": "team up",
+              "correct": "To join someone to work together",
+              "wrong": "To pay someone to leave a job",
+              "correctFirst": true,
+              "why": "Small shops often team up with each other to save money. Students team up with a partner for the science project. The company's founder hopes to get the ship back by teaming up with a new partner."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Come out",
+          "def": "To become known to the public",
+          "ipa": "/kʌm aʊt/",
+          "ex": [
+            "The truth came out after the trial.",
+            "News of their wedding came out on Monday.",
+            "When the real reason came out, many people were surprised."
+          ]
+        },
+        {
+          "verb": "Pay off",
+          "def": "To pay all of the money you owe",
+          "ipa": "/peɪ ɔf/",
+          "ex": [
+            "It took my parents thirty years to pay off the house.",
+            "I want to pay off this loan before I buy a new car.",
+            "She finally paid off all her school debt last spring."
+          ]
+        },
+        {
+          "verb": "Fall apart",
+          "def": "To fail completely",
+          "ipa": "/fɔl əˈpɑrt/",
+          "ex": [
+            "Our trip to the beach fell apart when the car broke.",
+            "The deal fell apart because the two sides could not agree.",
+            "Their wedding plans fell apart after the hall closed."
+          ]
+        },
+        {
+          "verb": "Run out of",
+          "def": "To have no more of something",
+          "ipa": "/rʌn aʊt ʌv/",
+          "ex": [
+            "The printer ran out of paper in the middle of my report.",
+            "Don't run out of gas on the highway.",
+            "The small shop ran out of cash and had to close."
+          ]
+        },
+        {
+          "verb": "Shoot up",
+          "def": "To rise very quickly",
+          "ipa": "/ʃut ʌp/",
+          "ex": [
+            "The price of eggs shot up last winter.",
+            "Sales of umbrellas shoot up when it rains.",
+            "His heart rate shot up during the race."
+          ]
+        },
+        {
+          "verb": "Chip in",
+          "def": "To give money toward a shared cost",
+          "ipa": "/tʃɪp ɪn/",
+          "ex": [
+            "We all chipped in to buy pizza for the team.",
+            "Can you chip in ten dollars for the teacher's gift?",
+            "My brothers chip in to pay our mother's rent."
+          ]
+        },
+        {
+          "verb": "Bring up",
+          "def": "To mention a subject",
+          "ipa": "/brɪŋ ʌp/",
+          "ex": [
+            "Don't bring up politics at the family party.",
+            "She brought up a good point in the meeting.",
+            "I plan to bring up the problem with my boss tomorrow."
+          ]
+        },
+        {
+          "verb": "Pile up",
+          "def": "To grow into a large amount",
+          "ipa": "/paɪl ʌp/",
+          "ex": [
+            "Doctor bills piled up after his surgery.",
+            "Work piles up fast when someone on the team is sick.",
+            "Don't let your homework pile up over the weekend."
+          ]
+        },
+        {
+          "verb": "Take over",
+          "def": "To take control of something",
+          "ipa": "/teɪk ˈoʊvər/",
+          "ex": [
+            "The city took over the old bus company.",
+            "A new owner took over the restaurant in June.",
+            "Her daughter will take over the family farm."
+          ]
+        },
+        {
+          "verb": "Get back",
+          "def": "To have something returned to you",
+          "ipa": "/ɡɛt bæk/",
+          "ex": [
+            "I lent him my bike, and I never got it back.",
+            "Did you get your phone back from the repair shop?",
+            "She got her old job back after a year away."
+          ]
+        },
+        {
+          "verb": "Team up",
+          "def": "To join someone to work together",
+          "ipa": "/tim ʌp/",
+          "ex": [
+            "The school teamed up with a local hospital for a health fair.",
+            "I teamed up with my neighbor to clean the park.",
+            "The singer will team up with a famous band for one song."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "seized",
+          "def": "Taken and held by people in power, often by law",
+          "ipa": "/sizd/",
+          "ex": [
+            "Police seized the stolen cars.",
+            "The bank seized the house when the family could not pay.",
+            "Customs officers seized the fake watches at the airport."
+          ]
+        },
+        {
+          "word": "port authority",
+          "def": "The government group that runs a port and its ships",
+          "ipa": "/pɔrt əˈθɔrəti/",
+          "ex": [
+            "The port authority closed the harbor during the storm.",
+            "Ships need permission from the port authority to dock.",
+            "He works for the port authority as an inspector."
+          ]
+        },
+        {
+          "word": "court order",
+          "def": "An official decision from a judge that people must obey",
+          "ipa": "/kɔrt ˈɔrdər/",
+          "ex": [
+            "A court order made the company stop building.",
+            "She got a court order to keep her ex-husband away.",
+            "The landlord needs a court order to remove a tenant."
+          ]
+        },
+        {
+          "word": "under arrest",
+          "def": "Held by law and not free to leave",
+          "ipa": "/ˈʌndər əˈrɛst/",
+          "ex": [
+            "The driver was under arrest after the crash.",
+            "Police put two men under arrest at the airport.",
+            "The suspect is under arrest at the police station."
+          ]
+        },
+        {
+          "word": "creditors",
+          "def": "People or companies that are owed money",
+          "ipa": "/ˈkrɛdɪtərz/",
+          "ex": [
+            "The store could not pay its creditors.",
+            "Creditors called him every day about his debts.",
+            "The company sold its trucks to pay its creditors."
+          ]
+        },
+        {
+          "word": "residents",
+          "def": "People who live in a place",
+          "ipa": "/ˈrɛzɪdənts/",
+          "ex": [
+            "The residents of our building share a laundry room.",
+            "Many residents of the town work at the hospital.",
+            "The city asked residents to save water."
+          ]
+        },
+        {
+          "word": "operated",
+          "def": "Ran a business or a machine",
+          "ipa": "/ˈɑpəˌreɪtɪd/",
+          "ex": [
+            "Her family operated a small hotel for forty years.",
+            "The city operated the buses until 2010.",
+            "He operated a crane at the building site."
+          ]
+        },
+        {
+          "word": "debts",
+          "def": "Money that a person or company owes",
+          "ipa": "/dɛts/",
+          "ex": [
+            "They sold their car to pay their debts.",
+            "Many young people have large student debts.",
+            "The farm had too many debts to stay open."
+          ]
+        },
+        {
+          "word": "cabin",
+          "def": "A small room where you sleep on a ship",
+          "ipa": "/ˈkæbɪn/",
+          "ex": [
+            "Our cabin on the ferry had two small beds.",
+            "The cabin had a round window with a view of the sea.",
+            "She booked a cabin near the top of the ship."
+          ]
+        },
+        {
+          "word": "rented",
+          "def": "Paid money to use something that belongs to someone else",
+          "ipa": "/ˈrɛntɪd/",
+          "ex": [
+            "We rented a car for the trip.",
+            "They rented a small apartment near the college.",
+            "He rented a boat for the afternoon."
+          ]
+        },
+        {
+          "word": "finances",
+          "def": "The money that a person or company has and owes",
+          "ipa": "/ˈfaɪnænsɪz/",
+          "ex": [
+            "She keeps careful records of her finances.",
+            "The school's finances are in good shape.",
+            "Losing his job hurt the family's finances."
+          ]
+        },
+        {
+          "word": "grocery stores",
+          "def": "Stores that sell food and things for the home",
+          "ipa": "/ˈɡroʊsəri stɔrz/",
+          "ex": [
+            "Most grocery stores in my town open at 7 a.m.",
+            "Prices at grocery stores went up again.",
+            "Some grocery stores deliver food to your door."
+          ]
+        },
+        {
+          "word": "supplier",
+          "def": "A company that sells goods to another business",
+          "ipa": "/səˈplaɪər/",
+          "ex": [
+            "The bakery found a new flour supplier.",
+            "Our supplier was late with the paper order.",
+            "The restaurant pays its meat supplier every Friday."
+          ]
+        },
+        {
+          "word": "unpaid bills",
+          "def": "Bills that someone has not paid yet",
+          "ipa": "/ʌnˈpeɪd bɪlz/",
+          "ex": [
+            "He hid his unpaid bills in a drawer.",
+            "Unpaid bills can hurt your credit score.",
+            "The hospital sent a letter about her unpaid bills."
+          ]
+        },
+        {
+          "word": "lender",
+          "def": "A bank or company that loans money",
+          "ipa": "/ˈlɛndər/",
+          "ex": [
+            "The lender agreed to give us a home loan.",
+            "Talk to more than one lender before you choose a loan.",
+            "Our lender lowered the interest rate."
+          ]
+        },
+        {
+          "word": "auction",
+          "def": "A sale where people offer money and the highest offer wins",
+          "ipa": "/ˈɔkʃən/",
+          "ex": [
+            "My uncle bought an old tractor at an auction.",
+            "The painting sold at an auction for a high price.",
+            "The city holds an auction for its used police cars."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "A ship where people lived while sailing the world is being held by a court in Singapore. Its U.S. owner ran out of money in October, and a lender it owes now controls the vessel.",
+          "a": true,
+          "why": "A court order put the ship under arrest in Singapore. The operator ran out of money, and its lender took over the ship."
+        },
+        {
+          "s": "Officials in Singapore stopped a floating home for breaking local port rules. Its residents must remain on board the vessel until the owner pays a large fine to the city.",
+          "a": false,
+          "why": "Close, but the ship was arrested because its owner owes money to creditors. The residents had already left the ship in Cambodia."
+        },
+        {
+          "s": "A new cruise line in Singapore is selling cabins to people who want to live at sea. Its first ship will leave next spring and visit more than 100 countries in four years.",
+          "a": false,
+          "why": "This story is about a ship people lived on that was seized in Singapore. Its owner ran out of money, and a lender took over."
+        }
+      ],
+      "tf": [
+        {
+          "s": "A court order put the cruise ship under arrest in Singapore.",
+          "a": true,
+          "why": "The ship was arrested when it reached Singapore on November 8, 2026. News of the arrest came out soon after."
+        },
+        {
+          "s": "The port authority said the crew on board were in danger.",
+          "a": false,
+          "why": "It said the crew on board are well. A court can hold the ship until its owner's debts are paid off."
+        },
+        {
+          "s": "The company stopped the trip after it ran out of money.",
+          "a": true,
+          "why": "The plan fell apart in late October 2026, and about 200 residents had to leave the ship in Cambodia."
+        },
+        {
+          "s": "The company said fuel prices had fallen in parts of Asia.",
+          "a": false,
+          "why": "It said fuel prices had shot up. Fuel for each cabin cost much more than before."
+        },
+        {
+          "s": "The company's lender took over the ship.",
+          "a": true,
+          "why": "A message to residents said the lender, which had loaned the company money, took over the ship."
+        },
+        {
+          "s": "The company's founder says he does not want the ship anymore.",
+          "a": false,
+          "why": "He hopes to get the ship back. He wants to team up with a new partner."
+        }
+      ]
+    },
     {
       "id": "thailand-mining-chemicals-ban-2026",
       "number": 275,
