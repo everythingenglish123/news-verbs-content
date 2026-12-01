@@ -2,6 +2,492 @@
   "updated": "2026-12-01",
   "stories": [
     {
+      "id": "duterte-icc-trial-begins-2026",
+      "number": 278,
+      "headline": "Former Philippine president Duterte goes on trial",
+      "badge": "Politics",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n278-duterte-icc-trial-begins-2026-flat.webp",
+      "position": "center 50%",
+      "sources": [
+        {
+          "title": "Philippines former leader Duterte goes on trial at ICC for crimes against humanity (CNN)",
+          "url": "https://www.cnn.com/2026/11/30/asia/philippines-duterte-icc-intl-hnk"
+        },
+        {
+          "title": "Ex-Philippine leader Duterte pleads not guilty at ICC trial (Al Jazeera)",
+          "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial"
+        },
+        {
+          "title": "Rodrigo Duterte pleads not guilty in ICC trial (GMA News)",
+          "url": "https://www.gmanetwork.com/news/topstories/nation/1011150/rodrigo-duterte-pleads-not-guilty-in-icc-trial/story/"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "A former president of the Philippines [[went on trial]] on November 30, 2026. The trial is at the International Criminal Court in the Netherlands, a world court for the worst crimes. Three judges {{read out}} the [[charges]], the crimes he is accused of. The former president, who is 81, said, \"I [[plead not guilty]].\" He is the first former leader from Asia on trial at this court.",
+          "verbs": [
+            {
+              "display": "read out",
+              "base": "read out",
+              "correct": "To read something aloud to others",
+              "wrong": "To change the words of a charge",
+              "correctFirst": true,
+              "why": "The teacher reads out the names of the winners at the end of the year. My dad reads out the news to my grandmother every morning. At the start of the trial, the judges read out the charges against the former president."
+            }
+          ]
+        },
+        {
+          "text": "The charges are [[crimes against humanity]], serious crimes in a wide attack on ordinary people. They are linked to the former president's \"war on drugs,\" a [[campaign]] he promised would {{stamp out}} illegal drugs. As president from 2016, he {{ramped up}} the campaign nationwide. The case {{zeroes in on}} 56 [[incidents]] from 2011 to 2019, his years as a city mayor and president. [[Prosecutors]], the lawyers who argue against him, say 85 people were killed in them. [[Rights groups]] [[estimate]] that up to 30,000 people were killed, while police counted 6,252 deaths.",
+          "verbs": [
+            {
+              "display": "stamp out",
+              "base": "stamp out",
+              "correct": "To end something bad completely",
+              "wrong": "To count how often a crime happens",
+              "correctFirst": false,
+              "why": "Many schools try to stamp out bullying. The city spends money every year to stamp out graffiti. The former president promised that his war on drugs would stamp out illegal drugs."
+            },
+            {
+              "display": "ramped up",
+              "base": "ramp up",
+              "correct": "To make something bigger or stronger",
+              "wrong": "To give a campaign a new name",
+              "correctFirst": true,
+              "why": "Stores ramp up their hiring before Christmas. Many farms ramp up work in the spring. As president from 2016, he ramped up the campaign nationwide."
+            },
+            {
+              "display": "zeroes in on",
+              "base": "zero in on",
+              "correct": "To give close attention to certain things",
+              "wrong": "To add new cases to the court's list",
+              "correctFirst": false,
+              "why": "Many teachers zero in on reading in the first grade. The evening news often zeroes in on one big story. The case against the former president zeroes in on 56 incidents."
+            }
+          ]
+        },
+        {
+          "text": "Prosecutors say the former president created, paid and [[armed]] groups that killed [[suspected]] drug users and dealers. His lawyers say the campaign was legal and the killings were not crimes against humanity. They say prosecutors {{singled out}} his harshest speeches. They say other speeches told police to use [[deadly force]] only in [[self-defense]]. They also asked judges to {{put off}} the case because of his health. In October 2026, judges ruled he could [[stand trial]].",
+          "verbs": [
+            {
+              "display": "singled out",
+              "base": "single out",
+              "correct": "To choose certain ones from a group",
+              "wrong": "To write a speech for a leader to give",
+              "correctFirst": true,
+              "why": "A teacher sometimes singles out one student for extra praise. The coach often singles out the best player after a game. His lawyers say prosecutors singled out his harshest speeches."
+            },
+            {
+              "display": "put off",
+              "base": "put off",
+              "correct": "To delay something until a later time",
+              "wrong": "To film a court case for the news",
+              "correctFirst": false,
+              "why": "Many people put off big decisions until the new year. Schools sometimes put off exams after a big snowstorm. The former president's lawyers asked the judges to put off the case because of his health."
+            }
+          ]
+        },
+        {
+          "text": "Police [[arrested]] the former president in March 2025, when his plane {{touched down}} in the Philippine capital. The Philippine government {{turned him over}} to the court. Many people in the Philippines still {{stick by}} him. His [[supporters]] call the trial [[politically motivated]], or driven by politics. The trial could {{play out}} over months or years. No [[verdict]], or final decision, is expected before 2028. If [[found guilty]], he could be {{locked up}} for life.",
+          "verbs": [
+            {
+              "display": "touched down",
+              "base": "touch down",
+              "correct": "To land safely at the end of a flight",
+              "wrong": "To take passengers to another country",
+              "correctFirst": true,
+              "why": "Planes touch down at this airport every few minutes. Passengers often clap when the plane touches down safely. Police arrested the former president when his plane touched down in the Philippine capital."
+            },
+            {
+              "display": "turned him over",
+              "base": "turn over",
+              "correct": "To give someone to the police or a court",
+              "wrong": "To pay money so a prisoner is freed",
+              "correctFirst": false,
+              "why": "A shop owner usually turns a thief over to the police. Some countries turn suspects over to other countries for trial. The Philippine government turned the former president over to the court in the Netherlands."
+            },
+            {
+              "display": "stick by",
+              "base": "stick by",
+              "correct": "To remain loyal to someone during hard times",
+              "wrong": "To give someone a new name or title",
+              "correctFirst": true,
+              "why": "Good friends stick by you when life is hard. Many fans stick by their team after a bad season. Many people in the Philippines still stick by the former president."
+            },
+            {
+              "display": "play out",
+              "base": "play out",
+              "correct": "To slowly happen and develop",
+              "wrong": "To be moved to a bigger room",
+              "correctFirst": false,
+              "why": "A big court case often plays out over many months. Some long stories play out on TV over several seasons. The former president's trial could play out over months or years."
+            },
+            {
+              "display": "locked up",
+              "base": "lock up",
+              "correct": "To send someone to jail or prison",
+              "wrong": "To make someone pay a large fine",
+              "correctFirst": true,
+              "why": "Judges lock up people who commit serious crimes. Police sometimes lock up drunk drivers for the night. If found guilty, the former president could be locked up for life."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Read out",
+          "def": "To read something aloud to others",
+          "ipa": "/rid aʊt/",
+          "ex": [
+            "The coach read out the list of players for Saturday.",
+            "Can you read out the address for me?",
+            "At the wedding, her brother read out a short poem."
+          ]
+        },
+        {
+          "verb": "Stamp out",
+          "def": "To end something bad completely",
+          "ipa": "/stæmp aʊt/",
+          "ex": [
+            "The school wants to stamp out cheating on tests.",
+            "Doctors helped stamp out the disease in many countries.",
+            "The mayor promised to stamp out illegal dumping."
+          ]
+        },
+        {
+          "verb": "Ramp up",
+          "def": "To make something bigger or stronger",
+          "ipa": "/ræmp ʌp/",
+          "ex": [
+            "The factory ramped up production to meet demand.",
+            "The city is ramping up efforts to fix old roads.",
+            "The team ramped up its training before the big game."
+          ]
+        },
+        {
+          "verb": "Zero in on",
+          "def": "To give close attention to certain things",
+          "ipa": "/ˈzɪroʊ ɪn ɑn/",
+          "ex": [
+            "This year the school is zeroing in on math skills.",
+            "Our meeting zeroed in on the budget for next year.",
+            "The report zeroes in on three problems at the factory."
+          ]
+        },
+        {
+          "verb": "Single out",
+          "def": "To choose certain ones from a group",
+          "ipa": "/ˈsɪŋɡəl aʊt/",
+          "ex": [
+            "The teacher singled out two students for their hard work.",
+            "The report singled out one hospital for its short wait times.",
+            "Why did the manager single me out?"
+          ]
+        },
+        {
+          "verb": "Put off",
+          "def": "To delay something until a later time",
+          "ipa": "/pʊt ɔf/",
+          "ex": [
+            "The team put off the game because of rain.",
+            "We put off our trip until spring.",
+            "The court put off the hearing until May."
+          ]
+        },
+        {
+          "verb": "Touch down",
+          "def": "To land safely at the end of a flight",
+          "ipa": "/tʌtʃ daʊn/",
+          "ex": [
+            "Our plane touched down in Chicago at noon.",
+            "The helicopter touched down on the hospital roof.",
+            "Everyone clapped when the plane finally touched down."
+          ]
+        },
+        {
+          "verb": "Turn over",
+          "def": "To give someone to the police or a court",
+          "ipa": "/tɝn ˈoʊvər/",
+          "ex": [
+            "The store owner turned the thief over to the police.",
+            "His own family turned him over to the police.",
+            "The country agreed to turn the suspect over to the U.S."
+          ]
+        },
+        {
+          "verb": "Stick by",
+          "def": "To remain loyal to someone during hard times",
+          "ipa": "/stɪk baɪ/",
+          "ex": [
+            "Her friends stuck by her when she lost her job.",
+            "He stuck by his wife during her long illness.",
+            "A good team sticks by its coach in a bad season."
+          ]
+        },
+        {
+          "verb": "Play out",
+          "def": "To slowly happen and develop",
+          "ipa": "/pleɪ aʊt/",
+          "ex": [
+            "We will have to see how the story plays out.",
+            "The fight over the new park played out over two years.",
+            "The court fight played out over three long years."
+          ]
+        },
+        {
+          "verb": "Lock up",
+          "def": "To send someone to jail or prison",
+          "ipa": "/lɑk ʌp/",
+          "ex": [
+            "The man was locked up for ten years for robbery.",
+            "Police locked him up for the night.",
+            "Judges can lock up people who are a danger to others."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "went on trial",
+          "def": "Started being judged in a court of law",
+          "ipa": "/wɛnt ɑn ˈtraɪəl/",
+          "ex": [
+            "The bank manager went on trial for stealing money.",
+            "Two men went on trial in Chicago last spring.",
+            "The doctor went on trial after a patient died."
+          ]
+        },
+        {
+          "word": "charges",
+          "def": "Official statements that say someone did a crime",
+          "ipa": "/ˈtʃɑrdʒɪz/",
+          "ex": [
+            "Police dropped the charges against the young driver.",
+            "She faces charges of stealing from her boss.",
+            "The charges were read in court on Tuesday."
+          ]
+        },
+        {
+          "word": "plead not guilty",
+          "def": "To tell a court that you did not do the crime",
+          "ipa": "/plid nɑt ˈɡɪlti/",
+          "ex": [
+            "Both men plead not guilty to the robbery.",
+            "Her lawyer told her to plead not guilty.",
+            "Many people plead not guilty and wait for a trial."
+          ]
+        },
+        {
+          "word": "crimes against humanity",
+          "def": "Very serious crimes that are part of a large attack on ordinary people",
+          "ipa": "/kraɪmz əˈɡɛnst hjuˈmænəti/",
+          "ex": [
+            "World courts can try people for crimes against humanity.",
+            "The general was charged with crimes against humanity.",
+            "Crimes against humanity have no time limit in many countries."
+          ]
+        },
+        {
+          "word": "campaign",
+          "def": "A planned set of actions to reach a goal",
+          "ipa": "/kæmˈpeɪn/",
+          "ex": [
+            "The city started a campaign to keep the river clean.",
+            "Her campaign against smoking reached many teens.",
+            "The health campaign gave free flu shots to families."
+          ]
+        },
+        {
+          "word": "incidents",
+          "def": "Single events, often bad or violent ones",
+          "ipa": "/ˈɪnsɪdənts/",
+          "ex": [
+            "The school reported three incidents of fighting this month.",
+            "Police are looking at two incidents on the same street.",
+            "There were no incidents at the concert."
+          ]
+        },
+        {
+          "word": "Prosecutors",
+          "def": "Lawyers who try to prove in court that someone did a crime",
+          "ipa": "/ˈprɑsɪˌkjutərz/",
+          "ex": [
+            "Prosecutors said the man stole three cars.",
+            "The prosecutors asked the judge for a long sentence.",
+            "Prosecutors need strong proof to win a case."
+          ]
+        },
+        {
+          "word": "Rights groups",
+          "def": "Groups that work to protect people's basic freedoms",
+          "ipa": "/raɪts ɡrups/",
+          "ex": [
+            "Rights groups asked the government to free the reporters.",
+            "Several rights groups wrote a report on the prisons.",
+            "Rights groups say the new law is unfair to workers."
+          ]
+        },
+        {
+          "word": "estimate",
+          "def": "To guess a number using the facts you have",
+          "ipa": "/ˈɛstəˌmeɪt/",
+          "ex": [
+            "Experts estimate that the bridge will cost $2 million.",
+            "I estimate that the trip takes about four hours.",
+            "Doctors estimate that one in ten adults has the problem."
+          ]
+        },
+        {
+          "word": "armed",
+          "def": "Gave guns or other weapons to",
+          "ipa": "/ɑrmd/",
+          "ex": [
+            "The army armed the guards at the border.",
+            "The ranchers armed themselves against wolves.",
+            "The company armed its night guards with pepper spray."
+          ]
+        },
+        {
+          "word": "suspected",
+          "def": "Believed to have done something wrong, without proof yet",
+          "ipa": "/səˈspɛktɪd/",
+          "ex": [
+            "Police stopped a suspected car thief on Main Street.",
+            "The suspected robber was found hiding in a garage.",
+            "Two suspected spies were sent home."
+          ]
+        },
+        {
+          "word": "deadly force",
+          "def": "Strong action, often with a gun, that can kill someone",
+          "ipa": "/ˈdɛdli fɔrs/",
+          "ex": [
+            "Police may use deadly force only when lives are in danger.",
+            "The new law limits when officers can use deadly force.",
+            "The guard said he had no choice but to use deadly force."
+          ]
+        },
+        {
+          "word": "self-defense",
+          "def": "Using force to protect yourself from an attack",
+          "ipa": "/ˌsɛlf dɪˈfɛns/",
+          "ex": [
+            "She took a class in self-defense.",
+            "The man said he hit the robber in self-defense.",
+            "The jury agreed that it was self-defense."
+          ]
+        },
+        {
+          "word": "stand trial",
+          "def": "To be judged in a court of law",
+          "ipa": "/stænd ˈtraɪəl/",
+          "ex": [
+            "The driver will stand trial in March.",
+            "He was too sick to stand trial last year.",
+            "Three officials must stand trial for taking money."
+          ]
+        },
+        {
+          "word": "arrested",
+          "def": "Took someone to the police station because of a crime",
+          "ipa": "/əˈrɛstɪd/",
+          "ex": [
+            "Police arrested two men outside the bank.",
+            "She was arrested for driving too fast.",
+            "The officer arrested the thief after a short chase."
+          ]
+        },
+        {
+          "word": "supporters",
+          "def": "People who like and help a leader or group",
+          "ipa": "/səˈpɔrtərz/",
+          "ex": [
+            "The senator thanked her supporters after the vote.",
+            "Thousands of supporters came to the rally.",
+            "The team's supporters sang during the whole game."
+          ]
+        },
+        {
+          "word": "politically motivated",
+          "def": "Done for political reasons, not for fair or honest ones",
+          "ipa": "/pəˈlɪtɪkli ˈmoʊtəˌveɪtɪd/",
+          "ex": [
+            "The mayor called the report politically motivated.",
+            "Some voters think the new tax is politically motivated.",
+            "He says the arrest was politically motivated."
+          ]
+        },
+        {
+          "word": "verdict",
+          "def": "The final decision in a court case",
+          "ipa": "/ˈvɝdɪkt/",
+          "ex": [
+            "The jury gave its verdict after two days.",
+            "Everyone waited quietly for the verdict.",
+            "The family was happy with the verdict."
+          ]
+        },
+        {
+          "word": "found guilty",
+          "def": "Officially decided by a court to have done a crime",
+          "ipa": "/faʊnd ˈɡɪlti/",
+          "ex": [
+            "The man was found guilty of robbery.",
+            "If she is found guilty, she must pay a fine.",
+            "Two of the three drivers were found guilty."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "A former Philippine president faces a world court over his war on drugs and says he is not guilty. Prosecutors blame him for many killings, while his lawyers call the campaign legal.",
+          "a": true,
+          "why": "The former president pleaded not guilty to crimes against humanity. Prosecutors say he armed groups that killed suspects, and his lawyers say his campaign was lawful."
+        },
+        {
+          "s": "The former leader of the Philippines told judges in the Netherlands that he did nothing wrong. His own defense team accepts that the deaths were crimes against humanity but blames police.",
+          "a": false,
+          "why": "Close, but his lawyers say the killings were not crimes against humanity. They also say prosecutors singled out his harshest speeches."
+        },
+        {
+          "s": "Voters in the Philippines chose a new mayor for one of the largest cities in the south. The winner says she will build more schools and lower the price of rice for poor families.",
+          "a": false,
+          "why": "This story is about a trial. A former president of the Philippines pleaded not guilty at a world court, and the trial could play out for years."
+        }
+      ],
+      "tf": [
+        {
+          "s": "The former president pleaded not guilty to the charges against him.",
+          "a": true,
+          "why": "After the judges read out the charges, he told the court that he pleads not guilty."
+        },
+        {
+          "s": "The charges are linked to a campaign to stamp out illegal drugs.",
+          "a": true,
+          "why": "The charges are tied to his war on drugs, which he promised would stamp out illegal drugs."
+        },
+        {
+          "s": "His lawyers agree that the killings were crimes against humanity.",
+          "a": false,
+          "why": "His lawyers say the killings were not crimes against humanity, and that prosecutors singled out his harshest speeches."
+        },
+        {
+          "s": "Judges ruled that the former president was too sick to stand trial.",
+          "a": false,
+          "why": "His lawyers asked the judges to put off the case, but in October 2026 judges ruled that he was well enough to stand trial."
+        },
+        {
+          "s": "The Philippine government turned the former president over to the court.",
+          "a": true,
+          "why": "Police arrested him in March 2025, and the government then turned him over to the court in the Netherlands."
+        },
+        {
+          "s": "The court is expected to reach a verdict within a few weeks.",
+          "a": false,
+          "why": "The trial could play out over months or years, and no verdict is expected before 2028."
+        }
+      ]
+    },
+    {
       "id": "black-friday-online-record-2026",
       "number": 277,
       "headline": "Shoppers ask AI for help on a record Black Friday",
