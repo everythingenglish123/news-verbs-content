@@ -2,6 +2,532 @@
   "updated": "2026-12-02",
   "stories": [
     {
+      "id": "warren-buffett-dies-2026",
+      "number": 280,
+      "headline": "Famous investor Warren Buffett dies at 96",
+      "badge": "Money",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n280-warren-buffett-dies-2026-flat.webp",
+      "position": "center 60%",
+      "sources": [
+        {
+          "title": "Legendary investor Warren Buffett dies (NPR)",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway"
+        },
+        {
+          "title": "Warren Buffett, investing titan who appealed to the masses, dies at 96 (Reuters, via CNA)",
+          "url": "https://www.channelnewsasia.com/business/warren-buffett-investing-titan-who-appealed-masses-dies-96-6597636"
+        },
+        {
+          "title": "Warren Buffett, billionaire investor who built Berkshire Hathaway, dies at 96 (Fox Business)",
+          "url": "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96"
+        },
+        {
+          "title": "Buffett's big bet on Japan trading companies helped launch world-beating Nikkei rally (CNA)",
+          "url": "https://www.channelnewsasia.com/business/buffett-big-bet-japan-trading-companies-nikkei-rally-6597881"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Warren Buffett, one of the world's best-known [[investors]], {{passed away}} on December 1, 2026, at age 96. An investor buys things such as stocks to make money. A [[stock]], or share, is a small part of a company. Buffett {{grew up}} in Omaha, Nebraska, and bought his first stock at 11. In 1958, he bought a house there. He {{held on to}} it and lived there even after he became a [[billionaire]].",
+          "verbs": [
+            {
+              "display": "passed away",
+              "base": "pass away",
+              "correct": "To die, said in a gentle way",
+              "wrong": "To become rich very quickly",
+              "correctFirst": true,
+              "why": "Many people feel sad when a pet passes away. When a neighbor passes away, we bring food to the family. Warren Buffett passed away on December 1, 2026, at age 96."
+            },
+            {
+              "display": "grew up",
+              "base": "grow up",
+              "correct": "To be a child and then become an adult",
+              "wrong": "To teach at a school for many years",
+              "correctFirst": false,
+              "why": "Many children grow up in small towns. Some kids grow up with two languages at home. Buffett grew up in Omaha, Nebraska, and bought his first stock at 11."
+            },
+            {
+              "display": "held on to",
+              "base": "hold on to",
+              "correct": "To keep something you have",
+              "wrong": "To plan to buy something",
+              "correctFirst": true,
+              "why": "My mother holds on to old family photos. Some people hold on to the same car for 20 years. Buffett held on to his house and lived there even after he became a billionaire."
+            }
+          ]
+        },
+        {
+          "text": "In the early 1960s, Buffett invested in Berkshire Hathaway, a [[struggling]] [[textile]], or cloth, company. Its managers offered to {{buy back}} his shares, but at a lower price than they had promised. Buffett was angry, so he {{bought up}} as much stock as he could. He took control in 1965. Berkshire later {{branched out}} into [[insurance]], railroads, and ice cream. It became worth more than one trillion dollars.",
+          "verbs": [
+            {
+              "display": "buy back",
+              "base": "buy back",
+              "correct": "To pay to own again what you sold",
+              "wrong": "To move a business to another city",
+              "correctFirst": false,
+              "why": "The car company buys back cars with bad engines. Our college bookstore buys back used books every May. Berkshire's managers offered to buy back Buffett's shares."
+            },
+            {
+              "display": "bought up",
+              "base": "buy up",
+              "correct": "To buy all or most of something",
+              "wrong": "To lend something to a friend",
+              "correctFirst": true,
+              "why": "Before a big storm, people buy up all the bottled water. Some companies buy up old houses and fix them. Buffett bought up as much stock as he could."
+            },
+            {
+              "display": "branched out",
+              "base": "branch out",
+              "correct": "To start doing new kinds of business",
+              "wrong": "To leave one city for a smaller town",
+              "correctFirst": false,
+              "why": "Many coffee shops branch out and sell lunch. Some singers branch out into acting. Berkshire branched out into insurance, railroads, and ice cream."
+            }
+          ]
+        },
+        {
+          "text": "Buffett was known for his [[simple tastes]], such as burgers and soda. In later years, about 40,000 people {{showed up}} at Berkshire's [[annual meeting]] in Omaha. In 2020, Berkshire said it had spent six billion dollars on shares in five Japanese [[trading companies]], which buy and sell [[goods]] such as fuel and food. The [[bet]] {{paid off}}, with an [[average]] [[gain]] of more than 500 percent in six years. Experts say it also helped foreign investors {{warm up to}} Japan.",
+          "verbs": [
+            {
+              "display": "showed up",
+              "base": "show up",
+              "correct": "To arrive at a place or event",
+              "wrong": "To give a speech at an event",
+              "correctFirst": true,
+              "why": "Our teacher always shows up early. Many fans show up at the stadium hours before the game. In later years, about 40,000 people showed up at Berkshire's annual meeting."
+            },
+            {
+              "display": "paid off",
+              "base": "pay off",
+              "correct": "To bring a good result",
+              "wrong": "To be kept secret for years",
+              "correctFirst": false,
+              "why": "Hard work usually pays off. Extra practice pays off when the big game comes. The bet on five Japanese trading companies paid off."
+            },
+            {
+              "display": "warm up to",
+              "base": "warm up to",
+              "correct": "To begin to like someone or something",
+              "wrong": "To warn others about a possible danger",
+              "correctFirst": true,
+              "why": "Shy children warm up to new teachers slowly. Some cats take weeks to warm up to a new owner. Experts say Buffett's bet also helped foreign investors warm up to Japan."
+            }
+          ]
+        },
+        {
+          "text": "Buffett led Berkshire for six [[decades]]. He {{stepped down}} as [[chief executive]], or top manager, at the end of 2025. He {{stayed on}} as [[chairman]], the head of its [[board of directors]], until September 2026. He {{gave away}} more than 76 billion dollars of Berkshire stock to [[charity]]. In 2010, he {{teamed up}} with Bill Gates to [[encourage]] other billionaires to give more. The next chief executive said Buffett trusted his three children to use his shares to help others.",
+          "verbs": [
+            {
+              "display": "stepped down",
+              "base": "step down",
+              "correct": "To leave an important job",
+              "wrong": "To study for an important job",
+              "correctFirst": false,
+              "why": "A mayor sometimes steps down because of poor health. Some coaches step down after a bad season. Buffett stepped down as chief executive at the end of 2025."
+            },
+            {
+              "display": "stayed on",
+              "base": "stay on",
+              "correct": "To continue working somewhere",
+              "wrong": "To ask for a new job title",
+              "correctFirst": true,
+              "why": "Some workers stay on after they reach 65. A few coaches stay on after the season to help. Buffett stayed on as chairman until September 2026."
+            },
+            {
+              "display": "gave away",
+              "base": "give away",
+              "correct": "To give something for free",
+              "wrong": "To store something in a bank",
+              "correctFirst": false,
+              "why": "My aunt gives away vegetables from her garden. The library gives away old books each summer. Buffett gave away more than 76 billion dollars of Berkshire stock."
+            },
+            {
+              "display": "teamed up",
+              "base": "team up",
+              "correct": "To work together for a goal",
+              "wrong": "To ask a bank for a big loan",
+              "correctFirst": true,
+              "why": "Two schools team up to clean the park every spring. Doctors and nurses team up to help patients. Buffett teamed up with Bill Gates to encourage other billionaires to give more."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Pass away",
+          "def": "To die, said in a gentle way",
+          "ipa": "/pæs əˈweɪ/",
+          "ex": [
+            "Her grandfather passed away last winter.",
+            "He passed away at home with his family near him.",
+            "Their old dog passed away in March."
+          ]
+        },
+        {
+          "verb": "Grow up",
+          "def": "To be a child and then become an adult",
+          "ipa": "/ɡroʊ ʌp/",
+          "ex": [
+            "I grew up on a farm in Ohio.",
+            "Where did you grow up?",
+            "They grew up in the same neighborhood."
+          ]
+        },
+        {
+          "verb": "Hold on to",
+          "def": "To keep something you have",
+          "ipa": "/hoʊld ɑn tu/",
+          "ex": [
+            "Hold on to your receipt in case you return the shoes.",
+            "She held on to all her old letters.",
+            "He wants to hold on to his grandfather's watch."
+          ]
+        },
+        {
+          "verb": "Buy back",
+          "def": "To pay to own again what you sold",
+          "ipa": "/baɪ bæk/",
+          "ex": [
+            "He sold his guitar and bought it back a year later.",
+            "The store will buy back your old phone.",
+            "The family bought back the farm they once owned."
+          ]
+        },
+        {
+          "verb": "Buy up",
+          "def": "To buy all or most of something",
+          "ipa": "/baɪ ʌp/",
+          "ex": [
+            "Fans bought up every ticket in an hour.",
+            "A large company bought up the land near the lake.",
+            "Shoppers bought up all the toys in December."
+          ]
+        },
+        {
+          "verb": "Branch out",
+          "def": "To start doing new kinds of business",
+          "ipa": "/bræntʃ aʊt/",
+          "ex": [
+            "The bakery branched out into wedding cakes.",
+            "The shoe company wants to branch out into sports clothes.",
+            "Her small business branched out and began selling furniture."
+          ]
+        },
+        {
+          "verb": "Show up",
+          "def": "To arrive at a place or event",
+          "ipa": "/ʃoʊ ʌp/",
+          "ex": [
+            "Only five people showed up for the class.",
+            "He showed up late to dinner.",
+            "What time did the guests show up?"
+          ]
+        },
+        {
+          "verb": "Pay off",
+          "def": "To bring a good result",
+          "ipa": "/peɪ ɔf/",
+          "ex": [
+            "All her studying paid off when she passed the test.",
+            "His idea paid off, and sales went higher.",
+            "The long trip paid off when we saw the beach."
+          ]
+        },
+        {
+          "verb": "Warm up to",
+          "def": "To begin to like someone or something",
+          "ipa": "/wɔrm ʌp tu/",
+          "ex": [
+            "It took me a month to warm up to my new boss.",
+            "The neighbors slowly warmed up to the idea of a new park.",
+            "Our dog warmed up to the baby very quickly."
+          ]
+        },
+        {
+          "verb": "Step down",
+          "def": "To leave an important job",
+          "ipa": "/stɛp daʊn/",
+          "ex": [
+            "The bank's president stepped down in June.",
+            "She plans to step down as head of the school.",
+            "He stepped down after ten years as coach."
+          ]
+        },
+        {
+          "verb": "Stay on",
+          "def": "To continue working somewhere",
+          "ipa": "/steɪ ɑn/",
+          "ex": [
+            "The new owner asked the cook to stay on.",
+            "She stayed on as a volunteer after she retired.",
+            "He will stay on for one more year."
+          ]
+        },
+        {
+          "verb": "Give away",
+          "def": "To give something for free",
+          "ipa": "/ɡɪv əˈweɪ/",
+          "ex": [
+            "We gave away our old couch.",
+            "The shop is giving away free coffee today.",
+            "She gave away most of her books when she moved."
+          ]
+        },
+        {
+          "verb": "Team up",
+          "def": "To work together for a goal",
+          "ipa": "/tim ʌp/",
+          "ex": [
+            "The two singers teamed up to make a song.",
+            "Let's team up and finish this project.",
+            "Local shops teamed up to help families in need."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "investors",
+          "def": "People who put money into something to make more money",
+          "ipa": "/ɪnˈvɛstərz/",
+          "ex": [
+            "The young company needs new investors.",
+            "Investors paid for the new hotel.",
+            "Some investors lost money on the project."
+          ]
+        },
+        {
+          "word": "stock",
+          "def": "A small part of a company that people can buy",
+          "ipa": "/stɑk/",
+          "ex": [
+            "She bought stock in a toy company.",
+            "He sold his stock to pay for college.",
+            "The price of the airline's stock went higher."
+          ]
+        },
+        {
+          "word": "billionaire",
+          "def": "A person who has at least one billion dollars",
+          "ipa": "/ˌbɪljəˈnɛr/",
+          "ex": [
+            "The billionaire bought a soccer team.",
+            "She became a billionaire by selling software.",
+            "A billionaire paid for the new hospital."
+          ]
+        },
+        {
+          "word": "struggling",
+          "def": "Having serious problems and trying hard to continue",
+          "ipa": "/ˈstrʌɡəlɪŋ/",
+          "ex": [
+            "The struggling restaurant cut its prices.",
+            "Volunteers help struggling students with math.",
+            "The town gave money to struggling shops."
+          ]
+        },
+        {
+          "word": "textile",
+          "def": "Used to describe the business of making cloth",
+          "ipa": "/ˈtɛkˌstaɪl/",
+          "ex": [
+            "My grandmother worked in a textile factory.",
+            "The city had many textile jobs years ago.",
+            "He studied textile design in college."
+          ]
+        },
+        {
+          "word": "insurance",
+          "def": "A service you pay for that gives you money if something bad happens",
+          "ipa": "/ɪnˈʃʊrəns/",
+          "ex": [
+            "You need car insurance to drive here.",
+            "Our insurance paid for the broken window.",
+            "Good health insurance can cost a lot."
+          ]
+        },
+        {
+          "word": "simple tastes",
+          "def": "A liking for plain, ordinary things",
+          "ipa": "/ˈsɪmpəl teɪsts/",
+          "ex": [
+            "My uncle has simple tastes and eats soup every day.",
+            "People with simple tastes often spend less.",
+            "Her simple tastes make gifts easy to choose."
+          ]
+        },
+        {
+          "word": "annual meeting",
+          "def": "A meeting that happens once a year",
+          "ipa": "/ˈænjuəl ˈmitɪŋ/",
+          "ex": [
+            "The club holds its annual meeting in May.",
+            "Teachers talked about safety at the annual meeting.",
+            "We elect a new leader at the annual meeting."
+          ]
+        },
+        {
+          "word": "trading companies",
+          "def": "Businesses that buy and sell things, often between countries",
+          "ipa": "/ˈtreɪdɪŋ ˈkʌmpəniz/",
+          "ex": [
+            "Trading companies bring coffee to our port.",
+            "He worked for trading companies in Asia.",
+            "Many trading companies have offices near the harbor."
+          ]
+        },
+        {
+          "word": "goods",
+          "def": "Things that are made or grown to be sold",
+          "ipa": "/ɡʊdz/",
+          "ex": [
+            "Trucks carry goods to stores.",
+            "The shop sells goods from local farms.",
+            "The price of many goods rose in spring."
+          ]
+        },
+        {
+          "word": "bet",
+          "def": "A risk someone takes because they expect a good result",
+          "ipa": "/bɛt/",
+          "ex": [
+            "Opening a second shop was a big bet.",
+            "Hiring the young coach was a smart bet.",
+            "The studio's bet on a new actor worked."
+          ]
+        },
+        {
+          "word": "average",
+          "def": "Found by adding amounts and dividing by how many there are",
+          "ipa": "/ˈævərɪdʒ/",
+          "ex": [
+            "The average age in our class is 25.",
+            "The average price of a ticket is 40 dollars.",
+            "Our average score was higher this time."
+          ]
+        },
+        {
+          "word": "gain",
+          "def": "An increase in value or amount",
+          "ipa": "/ɡeɪn/",
+          "ex": [
+            "The house had a gain of 50,000 dollars in value.",
+            "The store reported a gain in sales.",
+            "Her savings showed a small gain."
+          ]
+        },
+        {
+          "word": "decades",
+          "def": "Periods of ten years",
+          "ipa": "/ˈdɛkeɪdz/",
+          "ex": [
+            "My parents have lived here for three decades.",
+            "The bridge stood for decades.",
+            "She taught music for four decades."
+          ]
+        },
+        {
+          "word": "chief executive",
+          "def": "The person with the top job in a company",
+          "ipa": "/tʃif ɪɡˈzɛkjətɪv/",
+          "ex": [
+            "The chief executive spoke to all the workers.",
+            "The airline hired a new chief executive.",
+            "She became chief executive at age 40."
+          ]
+        },
+        {
+          "word": "chairman",
+          "def": "The person who leads a board or a meeting",
+          "ipa": "/ˈtʃɛrmən/",
+          "ex": [
+            "The chairman opened the meeting at nine.",
+            "The museum's chairman thanked the visitors.",
+            "He was chairman of the school board."
+          ]
+        },
+        {
+          "word": "board of directors",
+          "def": "The group of people who make the main decisions for a company",
+          "ipa": "/bɔrd ʌv dəˈrɛktərz/",
+          "ex": [
+            "The board of directors meets every month.",
+            "She joined the hospital's board of directors.",
+            "The board of directors approved the new plan."
+          ]
+        },
+        {
+          "word": "charity",
+          "def": "Groups or money that help people in need",
+          "ipa": "/ˈtʃærəti/",
+          "ex": [
+            "She gives part of her pay to charity.",
+            "We raised 500 dollars for charity.",
+            "The old clothes went to charity."
+          ]
+        },
+        {
+          "word": "encourage",
+          "def": "To give someone support to do something",
+          "ipa": "/ɪnˈkɜrɪdʒ/",
+          "ex": [
+            "Good teachers encourage students to ask questions.",
+            "My friends encourage me to exercise.",
+            "Parents can encourage children to read."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "A famous American investor who built a failing cloth maker into a giant business has died at 96. He lived simply and donated billions of dollars of company stock to charity.",
+          "a": true,
+          "why": "He took control of the textile company in 1965 and led it for six decades. He gave away more than 76 billion dollars of its stock."
+        },
+        {
+          "s": "A rich businessman closed a textile firm when its managers upset him, then invested only in Japan. Nearly all of his fortune came from fuel and food before his death.",
+          "a": false,
+          "why": "Close, but he bought control of the textile company and kept it. It then branched out into many other kinds of business."
+        },
+        {
+          "s": "A U.S. investment company has chosen a young manager as its next leader after a long search. She plans to hire more workers and offer cheaper services to small investors.",
+          "a": false,
+          "why": "This story is about the death of a famous investor. He built a textile company into one worth more than one trillion dollars."
+        }
+      ],
+      "tf": [
+        {
+          "s": "Buffett held on to his house and lived there even after he became very rich.",
+          "a": true,
+          "why": "He bought the house in 1958 and held on to it even after he became a billionaire."
+        },
+        {
+          "s": "Buffett first bought stock after he finished college.",
+          "a": false,
+          "why": "Buffett grew up in Omaha and bought his first stock at 11."
+        },
+        {
+          "s": "Berkshire Hathaway was already a huge success when Buffett took control.",
+          "a": false,
+          "why": "It was a struggling textile company. It later branched out into insurance, railroads, and ice cream."
+        },
+        {
+          "s": "Berkshire's bet on Japanese trading companies paid off.",
+          "a": true,
+          "why": "The shares had an average gain of more than 500 percent in six years."
+        },
+        {
+          "s": "Buffett gave away billions of dollars of Berkshire stock to charity.",
+          "a": true,
+          "why": "He gave away more than 76 billion dollars of Berkshire stock during his life."
+        },
+        {
+          "s": "Buffett told his children to spend his money on themselves.",
+          "a": false,
+          "why": "He trusted his three children to use his shares to help others. He also teamed up with Bill Gates to encourage giving."
+        }
+      ]
+    },
+    {
       "id": "mccartney-billionaire-2026",
       "number": 279,
       "headline": "Forbes says Paul McCartney is a billionaire",
