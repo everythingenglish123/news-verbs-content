@@ -1,6 +1,480 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "stories": [
+    {
+      "id": "mccartney-billionaire-2026",
+      "number": 279,
+      "headline": "Forbes says Paul McCartney is a billionaire",
+      "badge": "Money",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n279-mccartney-billionaire-2026-flat.webp",
+      "position": "center 50%",
+      "sources": [
+        {
+          "title": "Paul McCartney becomes a billionaire and world's third richest musician (The Guardian)",
+          "url": "https://www.theguardian.com/music/2026/nov/09/paul-mccartney-billionaire"
+        },
+        {
+          "title": "Paul McCartney achieves billionaire status, becomes world's third-richest musician (CNN)",
+          "url": "https://www.cnn.com/2026/11/10/entertainment/paul-mccartney-billionaire-forbes-scli-intl"
+        },
+        {
+          "title": "The $1.4 billion Beatle: How Paul McCartney became the world's third-richest musician (Forbes)",
+          "url": "https://www.forbes.com.au/?p=213766"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Forbes now says Paul McCartney, the 84-year-old [[former]] Beatle, is a billionaire. On November 9, 2026, the business magazine said he is [[worth]] 1.4 billion dollars. That makes him the world's [[third-richest]] musician, after the rapper Jay-Z and the pop star Taylor Swift. McCartney {{grew up}} in a [[working-class]] family in Liverpool, England. When the Beatles {{started out}}, their first [[record deal]] paid them less than a penny per album, Forbes says.",
+          "verbs": [
+            {
+              "display": "grew up",
+              "base": "grow up",
+              "correct": "To spend your childhood somewhere",
+              "wrong": "To become famous in a new city",
+              "correctFirst": true,
+              "why": "Many children grow up near the ocean. Kids who grow up on farms often learn to drive early. McCartney grew up in a working-class family in Liverpool, England."
+            },
+            {
+              "display": "started out",
+              "base": "start out",
+              "correct": "To begin a career or activity",
+              "wrong": "To change the name of a band",
+              "correctFirst": false,
+              "why": "Many doctors start out as nurses. Most singers start out in small clubs. When the Beatles started out, their first record deal paid them less than a penny per album."
+            }
+          ]
+        },
+        {
+          "text": "A music [[publisher]], not the band, controlled the rights to their songs. These [[song rights]] are legal rights to earn money when a song is sold or played. So the Beatles {{missed out on}} most of the money from their [[huge success]]. In 1969, months before the band {{broke up}}, McCartney started his own music company. It gave him a bigger [[share]] of his [[royalties]], payments that song owners get each time a song is used.",
+          "verbs": [
+            {
+              "display": "missed out on",
+              "base": "miss out on",
+              "correct": "To lose the chance to get something",
+              "wrong": "To spend money faster than you earn",
+              "correctFirst": true,
+              "why": "Kids who stay home sick miss out on the class trip. People who sleep late miss out on the best part of the day. The Beatles missed out on most of the money from their huge success."
+            },
+            {
+              "display": "broke up",
+              "base": "break up",
+              "correct": "To stop being together as a group",
+              "wrong": "To share one big house together",
+              "correctFirst": false,
+              "why": "Many school bands break up after graduation. Some groups break up when one member wants to work alone. The Beatles broke up a few months after McCartney started his company in 1969."
+            }
+          ]
+        },
+        {
+          "text": "His company also {{snapped up}} the rights to other artists' songs. It bought songs by the early rock star Buddy Holly, music from Broadway shows like Grease, and [[Christmas classics]]. Now money {{comes in}} every time someone [[streams]] one of its songs, like Blue Suede Shoes, or a high school performs Grease. The plan {{paid off}}. Forbes says the company is worth at least 250 million dollars.",
+          "verbs": [
+            {
+              "display": "snapped up",
+              "base": "snap up",
+              "correct": "To buy something quickly and eagerly",
+              "wrong": "To write new songs for other artists",
+              "correctFirst": false,
+              "why": "Shoppers snap up cheap TVs on Black Friday. Fans snap up concert tickets in minutes. McCartney's company snapped up the rights to other artists' songs."
+            },
+            {
+              "display": "comes in",
+              "base": "come in",
+              "correct": "To be received or earned",
+              "wrong": "To be owed to a bank",
+              "correctFirst": true,
+              "why": "In my family, most of the money comes in from my mom's job. Extra cash comes in when we sell old clothes online. Money comes in for McCartney every time someone streams Blue Suede Shoes."
+            },
+            {
+              "display": "paid off",
+              "base": "pay off",
+              "correct": "To be successful after some effort",
+              "wrong": "To be forgotten after a short time",
+              "correctFirst": false,
+              "why": "Hard work usually pays off in the end. Practice pays off when a player makes the team. McCartney's plan to buy song rights paid off."
+            }
+          ]
+        },
+        {
+          "text": "McCartney gets 25 percent of the [[earnings]] of Apple Corps, the Beatles' own company. It is not Apple, the [[tech company]]. Apple Corps {{brings in}} about 50 million dollars a year from streams, records and [[merchandise]]. After [[legal fights]] over two decades, he {{won back}} the U.S. rights to the Beatles songs he wrote. His songs, tours, homes and art {{make up}} a fortune of at least 1.4 billion dollars. He has not {{slowed down}}. He {{put out}} a new album in May 2026.",
+          "verbs": [
+            {
+              "display": "brings in",
+              "base": "bring in",
+              "correct": "To earn money for someone",
+              "wrong": "To borrow money from a bank",
+              "correctFirst": true,
+              "why": "A summer job brings in extra money for college. The bake sale brings in money for the school. Apple Corps brings in about 50 million dollars a year."
+            },
+            {
+              "display": "won back",
+              "base": "win back",
+              "correct": "To have something again after losing it",
+              "wrong": "To give something to a family member",
+              "correctFirst": false,
+              "why": "Sometimes a team wins back the title the next year. Good service helps a store win back lost customers. After two decades of legal fights, McCartney won back the American rights to the Beatles songs he wrote."
+            },
+            {
+              "display": "make up",
+              "base": "make up",
+              "correct": "To be the parts that form a whole",
+              "wrong": "To be split between many people",
+              "correctFirst": true,
+              "why": "Students make up most of the town in the fall. Small farms make up half the land in this state. McCartney's songs, tours, homes and art make up his fortune of at least 1.4 billion dollars."
+            },
+            {
+              "display": "slowed down",
+              "base": "slow down",
+              "correct": "To become less active",
+              "wrong": "To start making music",
+              "correctFirst": false,
+              "why": "Many people slow down after they retire. My grandfather slows down in the winter. At 84, McCartney has not slowed down."
+            },
+            {
+              "display": "put out",
+              "base": "put out",
+              "correct": "To release a record or book",
+              "wrong": "To lend a record or book to someone",
+              "correctFirst": true,
+              "why": "My favorite band puts out a new album every two years. The author puts out one book each fall. McCartney put out a new album in May 2026."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Grow up",
+          "def": "To spend your childhood somewhere",
+          "ipa": "/ɡroʊ ʌp/",
+          "ex": [
+            "I grew up in a small town in Ohio.",
+            "Where did your parents grow up?",
+            "She grew up speaking two languages at home."
+          ]
+        },
+        {
+          "verb": "Start out",
+          "def": "To begin a career or activity",
+          "ipa": "/stɑrt aʊt/",
+          "ex": [
+            "He started out as a waiter and now owns the restaurant.",
+            "We started out with only three workers.",
+            "Most actors start out with very small roles."
+          ]
+        },
+        {
+          "verb": "Miss out on",
+          "def": "To lose the chance to get something",
+          "ipa": "/mɪs aʊt ɑn/",
+          "ex": [
+            "Don't miss out on the free pizza at lunch.",
+            "She missed out on the job because she applied too late.",
+            "I hate to miss out on time with my friends."
+          ]
+        },
+        {
+          "verb": "Break up",
+          "def": "To stop being together as a group",
+          "ipa": "/breɪk ʌp/",
+          "ex": [
+            "My favorite band broke up when I was in high school.",
+            "The team broke up after the coach left.",
+            "Fans were sad when the group broke up."
+          ]
+        },
+        {
+          "verb": "Snap up",
+          "def": "To buy something quickly and eagerly",
+          "ipa": "/snæp ʌp/",
+          "ex": [
+            "Buyers snapped up every house on the street.",
+            "The best seats were snapped up in an hour.",
+            "Collectors snap up old records at yard sales."
+          ]
+        },
+        {
+          "verb": "Come in",
+          "def": "To be received or earned",
+          "ipa": "/kʌm ɪn/",
+          "ex": [
+            "Not much money comes in during the slow months.",
+            "When the first paychecks came in, we paid our bills.",
+            "Orders came in all day after the ad ran."
+          ]
+        },
+        {
+          "verb": "Pay off",
+          "def": "To be successful after some effort",
+          "ipa": "/peɪ ɔf/",
+          "ex": [
+            "All those hours of study paid off on the test.",
+            "Her careful saving paid off when she bought a house.",
+            "The risk paid off, and the shop did well."
+          ]
+        },
+        {
+          "verb": "Bring in",
+          "def": "To earn money for someone",
+          "ipa": "/brɪŋ ɪn/",
+          "ex": [
+            "The new restaurant brings in a lot of money on weekends.",
+            "How much does your side job bring in?",
+            "The movie brought in 20 million dollars on its first weekend."
+          ]
+        },
+        {
+          "verb": "Win back",
+          "def": "To have something again after losing it",
+          "ipa": "/wɪn bæk/",
+          "ex": [
+            "She worked hard to win back her old job.",
+            "The mayor wants to win back the voters' trust.",
+            "Our team won back the cup this year."
+          ]
+        },
+        {
+          "verb": "Make up",
+          "def": "To be the parts that form a whole",
+          "ipa": "/meɪk ʌp/",
+          "ex": [
+            "Women make up half of the workers at the factory.",
+            "Rice and beans make up most of their meals.",
+            "Young people make up a large part of the city."
+          ]
+        },
+        {
+          "verb": "Slow down",
+          "def": "To become less active",
+          "ipa": "/sloʊ daʊn/",
+          "ex": [
+            "The doctor told him to slow down and rest more.",
+            "Business slows down after New Year's Day.",
+            "She slowed down a little after her first child was born."
+          ]
+        },
+        {
+          "verb": "Put out",
+          "def": "To release a record or book",
+          "ipa": "/pʊt aʊt/",
+          "ex": [
+            "The singer put out her first album at 19.",
+            "The band puts out a Christmas album every few years.",
+            "They put out a short book about the town's history."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "former",
+          "def": "Having a certain job or role in the past",
+          "ipa": "/ˈfɔrmər/",
+          "ex": [
+            "She is a former teacher who now writes books.",
+            "The former mayor still lives in our town.",
+            "He met a former classmate at the airport."
+          ]
+        },
+        {
+          "word": "worth",
+          "def": "Having a value of a certain amount of money",
+          "ipa": "/wɜrθ/",
+          "ex": [
+            "This old watch is worth about 300 dollars.",
+            "Their house is worth more than they paid for it.",
+            "How much is your car worth today?"
+          ]
+        },
+        {
+          "word": "working-class",
+          "def": "Of people who do physical jobs that do not pay much",
+          "ipa": "/ˈwɜrkɪŋ klæs/",
+          "ex": [
+            "She comes from a working-class neighborhood in Chicago.",
+            "His working-class parents both worked in a factory.",
+            "Many working-class families save for years to buy a home."
+          ]
+        },
+        {
+          "word": "record deal",
+          "def": "A business agreement to make and sell a musician's music",
+          "ipa": "/ˈrɛkərd dil/",
+          "ex": [
+            "The young singer signed a record deal at 17.",
+            "A record deal can change a band's life.",
+            "Without a record deal, she sells her songs online."
+          ]
+        },
+        {
+          "word": "publisher",
+          "def": "A company that owns and sells songs, books or magazines",
+          "ipa": "/ˈpʌblɪʃər/",
+          "ex": [
+            "The publisher paid the writer for her new book.",
+            "A music publisher collects money when songs are played.",
+            "She sent her story to three publishers."
+          ]
+        },
+        {
+          "word": "song rights",
+          "def": "The legal right to earn money each time a song is used",
+          "ipa": "/sɔŋ raɪts/",
+          "ex": [
+            "The singer sold her song rights for millions of dollars.",
+            "Whoever owns the song rights gets paid when it plays on the radio.",
+            "Young artists should know who owns their song rights."
+          ]
+        },
+        {
+          "word": "huge success",
+          "def": "Something that does very, very well",
+          "ipa": "/hjudʒ səkˈsɛs/",
+          "ex": [
+            "The school play was a huge success.",
+            "Her first restaurant was a huge success.",
+            "The new phone was a huge success in Asia."
+          ]
+        },
+        {
+          "word": "share",
+          "def": "A part of something that is divided among people",
+          "ipa": "/ʃɛr/",
+          "ex": [
+            "Each worker gets a share of the profits.",
+            "She paid her share of the dinner bill.",
+            "My share of the rent is 600 dollars."
+          ]
+        },
+        {
+          "word": "royalties",
+          "def": "Money paid to an owner each time a song or book is used or sold",
+          "ipa": "/ˈrɔɪəltiz/",
+          "ex": [
+            "The writer still gets royalties from a book she wrote in 1990.",
+            "Royalties from his old hits pay for his house.",
+            "Radio stations pay royalties to play songs."
+          ]
+        },
+        {
+          "word": "Christmas classics",
+          "def": "Old, well-loved songs or movies about Christmas",
+          "ipa": "/ˈkrɪsməs ˈklæsɪks/",
+          "ex": [
+            "Stores play Christmas classics all December.",
+            "We watch Christmas classics with my grandparents.",
+            "The choir sang three Christmas classics at the concert."
+          ]
+        },
+        {
+          "word": "streams",
+          "def": "Plays music or video over the internet",
+          "ipa": "/strimz/",
+          "ex": [
+            "My brother streams movies on his laptop every night.",
+            "She streams her favorite songs on the bus to work.",
+            "Our family streams the big game on TV."
+          ]
+        },
+        {
+          "word": "earnings",
+          "def": "Money that a person or business makes",
+          "ipa": "/ˈɜrnɪŋz/",
+          "ex": [
+            "The company's earnings went up by 10 percent.",
+            "Her earnings from the second job help pay the rent.",
+            "Workers pay taxes on their earnings."
+          ]
+        },
+        {
+          "word": "tech company",
+          "def": "A business that makes computers, phones or software",
+          "ipa": "/tɛk ˈkʌmpəni/",
+          "ex": [
+            "My sister works for a tech company in Seattle.",
+            "The tech company sells a new laptop every year.",
+            "A big tech company opened an office downtown."
+          ]
+        },
+        {
+          "word": "merchandise",
+          "def": "Things for sale, like T-shirts and posters with a name on them",
+          "ipa": "/ˈmɜrtʃənˌdaɪz/",
+          "ex": [
+            "The band sells merchandise after every concert.",
+            "The team's merchandise is popular with kids.",
+            "We bought some merchandise at the museum shop."
+          ]
+        },
+        {
+          "word": "legal fights",
+          "def": "Arguments that are decided in a court of law",
+          "ipa": "/ˈliɡəl faɪts/",
+          "ex": [
+            "The two companies had legal fights for years.",
+            "Legal fights can cost a lot of money.",
+            "The family ended its legal fights over the house."
+          ]
+        },
+        {
+          "word": "third-richest",
+          "def": "In third place on a list of the people with the most money",
+          "ipa": "/θɜrd ˈrɪtʃəst/",
+          "ex": [
+            "He is the third-richest man in the state.",
+            "She was named the third-richest woman in Asia.",
+            "The third-richest family in town owns two hotels."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "Forbes now says the former Beatle is worth 1.4 billion dollars. Much of that fortune is from owning the rights to songs, including many by other artists that his company bought.",
+          "a": true,
+          "why": "He started his own music company in 1969, and it snapped up other artists' songs. Money comes in every time those songs are used."
+        },
+        {
+          "s": "A business magazine says the singer became a billionaire mostly from the band's early record contract. That first deal paid each Beatle a large amount for every album they sold.",
+          "a": false,
+          "why": "Close, but the first record deal paid less than a penny per album. The band missed out on most of the money, so he started his own company."
+        },
+        {
+          "s": "A famous British rock star has sold the rights to all his old hits to a large music firm. He told fans he plans to stop touring and spend more time at home with his family.",
+          "a": false,
+          "why": "The former Beatle is now a billionaire. He has not slowed down, and he put out a new album in May 2026."
+        }
+      ],
+      "tf": [
+        {
+          "s": "Forbes says McCartney is now one of the three richest musicians in the world.",
+          "a": true,
+          "why": "His songs, tours, homes and art make up a fortune of 1.4 billion dollars, behind only Jay-Z and Taylor Swift."
+        },
+        {
+          "s": "The Beatles' first record deal made the band members very rich.",
+          "a": false,
+          "why": "The deal paid them less than a penny per album, so the band missed out on most of the money."
+        },
+        {
+          "s": "McCartney started his own music company before the Beatles broke up.",
+          "a": true,
+          "why": "He started the company in 1969, a few months before the band broke up."
+        },
+        {
+          "s": "McCartney's company only owns songs that he wrote himself.",
+          "a": false,
+          "why": "His company also snapped up the rights to songs by other artists, like Buddy Holly."
+        },
+        {
+          "s": "Apple Corps is the tech company that makes phones and computers.",
+          "a": false,
+          "why": "Apple Corps is the Beatles' own company. It brings in money from streams, records and merchandise."
+        },
+        {
+          "s": "McCartney still makes new music and has not slowed down.",
+          "a": true,
+          "why": "At 84, he has not slowed down. He put out a new album in May 2026."
+        }
+      ]
+    },
     {
       "id": "duterte-icc-trial-begins-2026",
       "number": 278,
