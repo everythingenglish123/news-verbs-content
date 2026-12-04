@@ -2,6 +2,476 @@
   "updated": "2026-12-04",
   "stories": [
     {
+      "id": "amazon-global-strike-2026",
+      "number": 285,
+      "headline": "Amazon workers protest in more than 20 countries",
+      "badge": "Money",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n285-amazon-global-strike-2026-flat.webp",
+      "position": "center 45%",
+      "sources": [
+        {
+          "title": "Map Shows Where Amazon Targeted by Strikes, Protests on Black Friday Weekend (Newsweek)",
+          "url": "https://www.newsweek.com/map-shows-where-amazon-targeted-by-strikes-protests-on-black-friday-weekend-12773547"
+        },
+        {
+          "title": "Amazon workers rally for global labor strike across 20 countries (Euronews)",
+          "url": "https://www.euronews.com/2026/11/28/amazon-workers-rally-for-global-labo%75r-strike-across-20-countries-on-black-friday"
+        },
+        {
+          "title": "Amazon Workers Strike, Protest In Over 20 Countries On Black Friday (Bernama, from Anadolu Agency)",
+          "url": "https://bernama.com/en/world/news.php?id=2640473"
+        },
+        {
+          "title": "Amazon workers around the world plan strikes and protests on Black Friday and Cyber Monday (Engadget)",
+          "url": "https://www.engadget.com/2329231/amazon-workers-plan-protests-on-black-friday-and-cyber-monday/"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Amazon workers in more than 20 countries joined [[strikes]] and protests from Black Friday, November 27, 2026, to Cyber Monday, November 30. In a strike, workers stop working to [[demand]] better pay or conditions. Black Friday, the day after Thanksgiving in the U.S., brings big [[discounts]]. Cyber Monday, the next Monday, brings [[online shopping]] deals. Worker groups {{kicked off}} the \"Make Amazon Pay\" campaign on Friday. They {{came together}} for the seventh year [[in a row]].",
+          "verbs": [
+            {
+              "display": "kicked off",
+              "base": "kick off",
+              "correct": "To start an event or activity",
+              "wrong": "To pay for an event or activity",
+              "correctFirst": true,
+              "why": "The school year kicks off in late August. Our town's summer festival kicks off with a big parade. Worker groups kicked off the \"Make Amazon Pay\" campaign on Friday."
+            },
+            {
+              "display": "came together",
+              "base": "come together",
+              "correct": "To join with others for a shared goal",
+              "wrong": "To compete against each other for jobs",
+              "correctFirst": false,
+              "why": "Neighbors come together to clean the park every spring. People often come together to help families after a fire. Workers came together for the seventh year in a row."
+            }
+          ]
+        },
+        {
+          "text": "In Germany, a [[union]], a group of workers who act together for better pay, called strikes at 11 Amazon [[warehouses]]. At one site, about 150 workers {{walked off}} the job for 24 hours. The union said many workers could not {{get by}} on the pay. It also said the hard [[physical work]] {{wore employees down}}. In India, workers {{stood up for}} their rights at [[rallies]] in at least 23 places. They asked for protection from heat and limits on being [[tracked]] at work.",
+          "verbs": [
+            {
+              "display": "walked off",
+              "base": "walk off",
+              "correct": "To stop working and leave as a protest",
+              "wrong": "To earn extra pay for night work",
+              "correctFirst": true,
+              "why": "Sometimes the kitchen staff walks off the job when the pay is late. Some nurses walk off the job when their hospital has too few workers. At one site in Germany, about 150 workers walked off the job for 24 hours."
+            },
+            {
+              "display": "get by",
+              "base": "get by",
+              "correct": "To have just enough money to live",
+              "wrong": "To finish a work shift on time",
+              "correctFirst": false,
+              "why": "Many students get by on a small part-time salary. Some families get by on one paycheck. The union said many workers could not get by on the pay."
+            },
+            {
+              "display": "wore employees down",
+              "base": "wear down",
+              "correct": "To make someone tired and weak over time",
+              "wrong": "To give someone a lower job title",
+              "correctFirst": true,
+              "why": "Long night shifts wear nurses down. A heavy load of homework wears many students down. The union said the hard physical work wore employees down."
+            },
+            {
+              "display": "stood up for",
+              "base": "stand up for",
+              "correct": "To defend your rights or beliefs",
+              "wrong": "To leave a job for a better one",
+              "correctFirst": false,
+              "why": "Many workers stand up for their right to a lunch break. Some students stand up for their beliefs in class. In India, workers stood up for their rights at rallies in at least 23 places."
+            }
+          ]
+        },
+        {
+          "text": "On November 13, two weeks before the protests, an [[arbitrator]], a person chosen to settle a disagreement, {{handed down}} a decision for about 800 workers at a warehouse in western Canada. It gave them a [[collective agreement]], a written contract between a company and a union about pay and work. It is Amazon's first such deal in North America, and it {{runs out}} in 2029. Amazon called the process unfair and said it might go to court.",
+          "verbs": [
+            {
+              "display": "handed down",
+              "base": "hand down",
+              "correct": "To officially give a decision",
+              "wrong": "To vote on a plan at a meeting",
+              "correctFirst": true,
+              "why": "A judge usually hands down a decision after the trial ends. The state court hands down several rulings each week. On November 13, two weeks before the protests, an arbitrator handed down a decision for about 800 workers at a warehouse in western Canada."
+            },
+            {
+              "display": "runs out",
+              "base": "run out",
+              "correct": "To come to an end after a set time",
+              "wrong": "To be read aloud at a meeting",
+              "correctFirst": false,
+              "why": "My phone contract runs out in June. A parking permit usually runs out after one year. The agreement runs out in 2029."
+            }
+          ]
+        },
+        {
+          "text": "Amazon {{played down}} the protests and said they did not {{hold up}} its operations. Amazon {{stood by}} its record. It said it offers great pay and [[benefits]] from the first day. In Germany, it said its [[average]] [[starting pay]] was above the [[minimum wage]], the lowest pay allowed by law. By November 30, organizers had given no total of how many workers [[took part]].",
+          "verbs": [
+            {
+              "display": "played down",
+              "base": "play down",
+              "correct": "To say something is less important",
+              "wrong": "To film an event for the news",
+              "correctFirst": false,
+              "why": "Some coaches play down a loss after a bad game. Many people play down their own health problems. Amazon played down the protests."
+            },
+            {
+              "display": "hold up",
+              "base": "hold up",
+              "correct": "To make something slow or late",
+              "wrong": "To make workers sign a contract",
+              "correctFirst": true,
+              "why": "Heavy snow often holds up trains in the winter. A long line at the store holds up everyone behind it. Amazon said the protests did not hold up its operations."
+            },
+            {
+              "display": "stood by",
+              "base": "stand by",
+              "correct": "To keep supporting what you said or did",
+              "wrong": "To pay workers for their extra hours",
+              "correctFirst": false,
+              "why": "Good leaders stand by their decisions. My friend always stands by her promises. Amazon stood by its record."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Kick off",
+          "def": "To start an event or activity",
+          "ipa": "/kɪk ɔf/",
+          "ex": [
+            "The concert kicked off at eight o'clock.",
+            "Let's kick off the meeting with some good news.",
+            "The holiday sale kicks off next week."
+          ]
+        },
+        {
+          "verb": "Come together",
+          "def": "To join with others for a shared goal",
+          "ipa": "/kʌm təˈɡɛðər/",
+          "ex": [
+            "The whole town came together to rebuild the school.",
+            "Fans came together to raise money for the team's driver.",
+            "Parents and teachers came together to plan the event."
+          ]
+        },
+        {
+          "verb": "Walk off",
+          "def": "To stop working and leave as a protest",
+          "ipa": "/wɔk ɔf/",
+          "ex": [
+            "Bus drivers walked off the job over unpaid hours.",
+            "Hundreds of factory workers walked off the job at noon.",
+            "The cooks walked off the job and stood outside with signs."
+          ]
+        },
+        {
+          "verb": "Get by",
+          "def": "To have just enough money to live",
+          "ipa": "/ɡɛt baɪ/",
+          "ex": [
+            "It is hard to get by on minimum wage in a big city.",
+            "We got by on very little money when I was a child.",
+            "He works two jobs just to get by."
+          ]
+        },
+        {
+          "verb": "Wear down",
+          "def": "To make someone tired and weak over time",
+          "ipa": "/wɛr daʊn/",
+          "ex": [
+            "The long drive wore us down.",
+            "Months of caring for her father wore her down.",
+            "Loud noise all day can wear you down."
+          ]
+        },
+        {
+          "verb": "Stand up for",
+          "def": "To defend your rights or beliefs",
+          "ipa": "/stænd ʌp fɔr/",
+          "ex": [
+            "She stood up for her rights at work.",
+            "You should stand up for what you believe.",
+            "The nurses stood up for safer hours."
+          ]
+        },
+        {
+          "verb": "Hand down",
+          "def": "To officially give a decision",
+          "ipa": "/hænd daʊn/",
+          "ex": [
+            "The judge handed down a ruling on Tuesday.",
+            "The court will hand down its decision next month.",
+            "The board handed down a decision in favor of the teachers."
+          ]
+        },
+        {
+          "verb": "Run out",
+          "def": "To come to an end after a set time",
+          "ipa": "/rʌn aʊt/",
+          "ex": [
+            "Our lease runs out at the end of May.",
+            "His work visa ran out last year.",
+            "The free trial runs out in 30 days."
+          ]
+        },
+        {
+          "verb": "Play down",
+          "def": "To say something is less important",
+          "ipa": "/pleɪ daʊn/",
+          "ex": [
+            "The mayor played down the problem with the water.",
+            "She played down her injury so she could keep playing.",
+            "The team played down talk of a championship."
+          ]
+        },
+        {
+          "verb": "Hold up",
+          "def": "To make something slow or late",
+          "ipa": "/hoʊld ʌp/",
+          "ex": [
+            "An accident held up traffic for an hour.",
+            "Bad weather held up our flight.",
+            "Sorry I'm late, I got held up at work."
+          ]
+        },
+        {
+          "verb": "Stand by",
+          "def": "To keep supporting what you said or did",
+          "ipa": "/stænd baɪ/",
+          "ex": [
+            "The newspaper stood by its report.",
+            "I stand by what I said yesterday.",
+            "The coach stood by his choice of players."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "strikes",
+          "def": "Times when workers stop working to make an employer listen",
+          "ipa": "/straɪks/",
+          "ex": [
+            "Teachers in the city hold strikes when talks fail.",
+            "Bus strikes make it hard to get to work.",
+            "The union planned two strikes in December."
+          ]
+        },
+        {
+          "word": "discounts",
+          "def": "Lower prices than usual",
+          "ipa": "/ˈdɪsˌkaʊnts/",
+          "ex": [
+            "The store gives discounts to students.",
+            "Many hotels offer discounts in the winter.",
+            "I only buy shoes when there are good discounts."
+          ]
+        },
+        {
+          "word": "online shopping",
+          "def": "Buying things on the internet",
+          "ipa": "/ˈɑnˌlaɪn ˈʃɑpɪŋ/",
+          "ex": [
+            "Online shopping saves me a trip to the mall.",
+            "My grandmother started online shopping last year.",
+            "Online shopping is easy, but returns can be hard."
+          ]
+        },
+        {
+          "word": "in a row",
+          "def": "One after another, with no break",
+          "ipa": "/ɪn ə roʊ/",
+          "ex": [
+            "Our team won five games in a row.",
+            "It rained for three days in a row.",
+            "She was late to class two days in a row."
+          ]
+        },
+        {
+          "word": "demand",
+          "def": "To ask for something strongly",
+          "ipa": "/dɪˈmænd/",
+          "ex": [
+            "The parents demand a safer road near the school.",
+            "Customers demand their money back.",
+            "The players demand more time to rest."
+          ]
+        },
+        {
+          "word": "union",
+          "def": "A group of workers who join together to ask for better pay and conditions",
+          "ipa": "/ˈjunjən/",
+          "ex": [
+            "My uncle joined the teachers' union.",
+            "The union met with the company on Monday.",
+            "Workers voted to form a union at the factory."
+          ]
+        },
+        {
+          "word": "warehouses",
+          "def": "Large buildings where goods are stored before they go to customers",
+          "ipa": "/ˈwɛrˌhaʊsɪz/",
+          "ex": [
+            "The company has two warehouses near the airport.",
+            "The warehouses are full before the holidays.",
+            "Trucks come and go from the warehouses all night."
+          ]
+        },
+        {
+          "word": "physical work",
+          "def": "Work that uses the body, like lifting and carrying",
+          "ipa": "/ˈfɪzɪkəl wɜrk/",
+          "ex": [
+            "Farming is hard physical work.",
+            "After a day of physical work, he sleeps well.",
+            "Moving furniture is physical work."
+          ]
+        },
+        {
+          "word": "rallies",
+          "def": "Large public meetings to show support or protest",
+          "ipa": "/ˈræliz/",
+          "ex": [
+            "Thousands of people went to the rallies downtown.",
+            "The students held rallies for cleaner air.",
+            "Both candidates held rallies in the state."
+          ]
+        },
+        {
+          "word": "tracked",
+          "def": "Watched closely to see where someone is or what they do",
+          "ipa": "/trækt/",
+          "ex": [
+            "Some workers are tracked by cameras all day.",
+            "My steps are tracked by an app on my phone.",
+            "Delivery drivers are tracked by GPS on every trip."
+          ]
+        },
+        {
+          "word": "arbitrator",
+          "def": "A person chosen to settle a disagreement between two sides",
+          "ipa": "/ˈɑrbəˌtreɪtər/",
+          "ex": [
+            "The arbitrator listened to both sides for two days.",
+            "The team and the player agreed to use an arbitrator.",
+            "An arbitrator decided how much the company must pay."
+          ]
+        },
+        {
+          "word": "collective agreement",
+          "def": "A written contract between a company and a union about pay and work",
+          "ipa": "/kəˈlɛktɪv əˈɡrimənt/",
+          "ex": [
+            "The new collective agreement gives teachers more sick days.",
+            "The bus drivers signed a collective agreement last spring.",
+            "Each collective agreement lasts a few years."
+          ]
+        },
+        {
+          "word": "benefits",
+          "def": "Extra things a job gives, like health insurance and paid vacation",
+          "ipa": "/ˈbɛnəfɪts/",
+          "ex": [
+            "The job pays well and has good benefits.",
+            "Part-time workers often get fewer benefits.",
+            "She took the job because of the health benefits."
+          ]
+        },
+        {
+          "word": "average",
+          "def": "Usual or typical, found by adding numbers and dividing",
+          "ipa": "/ˈævərɪdʒ/",
+          "ex": [
+            "The average price of a house here is high.",
+            "Our average class size is 25 students.",
+            "The average age of the players is 24."
+          ]
+        },
+        {
+          "word": "starting pay",
+          "def": "The money a worker earns when they first begin a job",
+          "ipa": "/ˈstɑrtɪŋ peɪ/",
+          "ex": [
+            "The starting pay at the store is 16 dollars an hour.",
+            "Nurses ask for higher starting pay.",
+            "The bank's starting pay is better than the cafe's."
+          ]
+        },
+        {
+          "word": "minimum wage",
+          "def": "The lowest pay for each hour that a law allows",
+          "ipa": "/ˈmɪnəməm weɪdʒ/",
+          "ex": [
+            "The state raised the minimum wage in January.",
+            "Many teenagers earn minimum wage at their first job.",
+            "It is hard to pay rent on minimum wage."
+          ]
+        },
+        {
+          "word": "took part",
+          "def": "Was one of the people in an activity",
+          "ipa": "/tʊk pɑrt/",
+          "ex": [
+            "Twenty students took part in the science fair.",
+            "My father took part in the city marathon.",
+            "Everyone in the class took part in the game."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "Amazon workers in over 20 countries held strikes and rallies during busy shopping days. The action followed a first union contract in Canada, and Amazon defended its pay.",
+          "a": true,
+          "why": "Workers came together from Black Friday to Cyber Monday. An arbitrator handed down a decision in Canada, and Amazon stood by its record."
+        },
+        {
+          "s": "A global strike stopped most Amazon deliveries over the holiday sales weekend. After a ruling in Canada, the company promised to raise pay for workers everywhere.",
+          "a": false,
+          "why": "Close, but Amazon played down the protests and said they did not hold up its operations. It called the Canadian process unfair and did not promise new pay."
+        },
+        {
+          "s": "Amazon said it will hire thousands of extra workers for the holiday season. The company plans to open new warehouses so it can deliver orders faster in December.",
+          "a": false,
+          "why": "This story is about strikes and protests against Amazon. Workers in many countries stood up for better pay and safer work."
+        }
+      ],
+      "tf": [
+        {
+          "s": "Amazon workers in many countries came together for strikes and protests.",
+          "a": true,
+          "why": "Workers in more than 20 countries joined the campaign from Black Friday to Cyber Monday."
+        },
+        {
+          "s": "The campaign kicked off only in the United States.",
+          "a": false,
+          "why": "It kicked off in more than 20 countries, including Germany and India."
+        },
+        {
+          "s": "A German union said the hard work wore employees down.",
+          "a": true,
+          "why": "The union said the physical work made workers tired and weak, and that many could not get by on the pay."
+        },
+        {
+          "s": "In Canada, an arbitrator refused to give workers a union contract.",
+          "a": false,
+          "why": "The arbitrator handed down a decision that gave about 800 workers their first collective agreement."
+        },
+        {
+          "s": "Amazon said the protests were holding up its operations around the world.",
+          "a": false,
+          "why": "Amazon played down the protests and said they were not slowing its operations."
+        },
+        {
+          "s": "Amazon stood by its pay and benefits for workers.",
+          "a": true,
+          "why": "The company said it offers great pay and benefits from the first day."
+        }
+      ]
+    },
+    {
       "id": "thailand-clean-air-law-2026",
       "number": 284,
       "headline": "Thailand's Senate passes a clean air bill",
