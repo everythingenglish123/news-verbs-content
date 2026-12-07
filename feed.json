@@ -2,6 +2,468 @@
   "updated": "2026-12-07",
   "stories": [
     {
+      "id": "mh370-search-resumes-2026",
+      "number": 292,
+      "headline": "The search for missing flight MH370 starts again",
+      "badge": "World",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n292-mh370-search-resumes-2026-flat.webp",
+      "position": "center 50%",
+      "sources": [
+        {
+          "title": "Search for missing MH370 plane resumes, families say (Reuters, via Otago Daily Times)",
+          "url": "https://www.odt.co.nz/news/world/search-for-missing-mh370-plane-resumes-families-say-cwhdzhng"
+        },
+        {
+          "title": "Transport ministry confirms MH370 search resumed for 3rd phase (Free Malaysia Today)",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/07/transport-ministry-confirms-mh370-search-resumed-for-3rd-phase"
+        },
+        {
+          "title": "Malaysia confirms MH370 search has resumed in the southern Indian Ocean (The Thursday Times)",
+          "url": "https://thursdaytimes.com/2026/12/07/news/international/malaysia-confirms-mh370-search-resumed-southern-indian-ocean/"
+        },
+        {
+          "title": "Renewed search for missing Flight MH370 comes up empty 12 years later as families press for answers (AP, via PBS News)",
+          "url": "https://www.pbs.org/newshour/world/renewed-search-for-missing-flight-mh370-comes-up-empty-12-years-later-as-families-press-for-answers"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "More than 12 years after a passenger plane from Malaysia's [[national airline]] [[disappeared]], the search for it began again on December 6, 2026. A [[deep-sea]] search ship was sent to the area where, according to the government, the plane is most likely to be. Malaysia's [[transport ministry]] {{put out}} a [[statement]] about the search on December 7. A group for the families of the people [[on board]] said they were {{holding out}} hope.",
+          "verbs": [
+            {
+              "display": "put out",
+              "base": "put out",
+              "correct": "To share news with the public",
+              "wrong": "To repair something that is broken",
+              "correctFirst": true,
+              "why": "The team puts out an injury report before every game. The city puts out a report on the roads each spring. Malaysia's transport ministry put out a statement about the search on December 7."
+            },
+            {
+              "display": "holding out",
+              "base": "hold out",
+              "correct": "To continue to have hope",
+              "wrong": "To borrow something",
+              "correctFirst": false,
+              "why": "Many fans hold out hope for a win in the last minute. Some families hold out hope for years when a person goes missing. The families of the people on board were holding out hope."
+            }
+          ]
+        },
+        {
+          "text": "The plane {{took off}} from Malaysia's capital on March 8, 2014, on its way to China. It carried 227 passengers and 12 [[crew members]]. It lost contact with [[air traffic control]] less than an hour later. Data from [[satellites]] showed that it left its [[planned route]] and flew far to the south. It is believed that it crashed in the southern Indian Ocean. The [[mystery]] has {{dragged on}} ever since.",
+          "verbs": [
+            {
+              "display": "took off",
+              "base": "take off",
+              "correct": "To leave the ground and fly",
+              "wrong": "To make a loud noise",
+              "correctFirst": true,
+              "why": "Our plane takes off at seven in the morning. Small planes take off from the field behind the farm. The plane took off from Malaysia's capital on March 8, 2014."
+            },
+            {
+              "display": "dragged on",
+              "base": "drag on",
+              "correct": "To continue for too long",
+              "wrong": "To be shown in a movie",
+              "correctFirst": true,
+              "why": "Some meetings drag on for hours. Court cases often drag on for years. The mystery of the missing plane has dragged on since 2014."
+            }
+          ]
+        },
+        {
+          "text": "Several large searches failed to {{turn up}} the plane. One search by 26 countries used 60 ships and 50 aircraft, and it ended in 2017. Some [[debris]] from the plane [[washed ashore]] in east Africa and on islands in the Indian Ocean. A [[private]] ocean search company {{took on}} the job in 2018 and again in 2025. That second search {{wrapped up}} in January 2026 without finding the [[wreckage]].",
+          "verbs": [
+            {
+              "display": "turn up",
+              "base": "turn up",
+              "correct": "To find something after a search",
+              "wrong": "To give a ship or plane a name",
+              "correctFirst": false,
+              "why": "A careful search of the house often turns up lost keys. Police dogs sometimes turn up important clues. Several large searches failed to turn up the plane."
+            },
+            {
+              "display": "took on",
+              "base": "take on",
+              "correct": "To agree to do a job",
+              "wrong": "To share a job with a friend",
+              "correctFirst": true,
+              "why": "My brother takes on extra work in December. Good managers take on hard projects with a smile. A private ocean search company took on the job in 2018 and again in 2025."
+            },
+            {
+              "display": "wrapped up",
+              "base": "wrap up",
+              "correct": "To finish or be completed",
+              "wrong": "To be given a new name",
+              "correctFirst": false,
+              "why": "Most school plays wrap up before nine. The meeting usually wraps up with a short question time. The company's second search wrapped up in January 2026 without finding the wreckage."
+            }
+          ]
+        },
+        {
+          "text": "The same company is doing the new search under a \"no find, no fee\" [[deal]]. It will get 70 million U.S. dollars only if it finds the wreckage. If it finds nothing, Malaysia {{ends up}} paying nothing. In June 2026, Malaysia [[extended]] the deal until June 30, 2027. The ministry said the new search will happen [[in stages]] over a total of 60 days. In March 2026, a families' group {{called on}} the government to keep the search going. The group said it would never {{give up}}.",
+          "verbs": [
+            {
+              "display": "ends up",
+              "base": "end up",
+              "correct": "To finally do something",
+              "wrong": "To forget to do something",
+              "correctFirst": true,
+              "why": "People who skip breakfast often end up eating too much at lunch. Many shoppers end up paying more online. If the company finds nothing, Malaysia ends up paying nothing."
+            },
+            {
+              "display": "called on",
+              "base": "call on",
+              "correct": "To ask a person or group to act",
+              "wrong": "To thank a person or group",
+              "correctFirst": false,
+              "why": "Teachers call on parents to read with their children. Doctors call on people to wash their hands often. In March 2026, a families' group called on the government to keep the search going."
+            },
+            {
+              "display": "give up",
+              "base": "give up",
+              "correct": "To stop trying to do something",
+              "wrong": "To speak a foreign language",
+              "correctFirst": true,
+              "why": "Some runners give up before the end of a long race. Good students do not give up when a math problem is hard. The families' group said it would never give up."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Put out",
+          "def": "To share news with the public",
+          "ipa": "/pʊt aʊt/",
+          "ex": [
+            "The city put out a warning about the storm.",
+            "The school put out a letter about the snow day.",
+            "The police put out a photo of the stolen car."
+          ]
+        },
+        {
+          "verb": "Hold out",
+          "def": "To continue to have hope",
+          "ipa": "/hoʊld aʊt/",
+          "ex": [
+            "She holds out hope that her lost cat will come home.",
+            "Fans held out hope until the final whistle.",
+            "His parents held out hope for good news from the doctor."
+          ]
+        },
+        {
+          "verb": "Take off",
+          "def": "To leave the ground and fly",
+          "ipa": "/teɪk ɔf/",
+          "ex": [
+            "The flight took off an hour late.",
+            "We watched the planes take off from the airport roof.",
+            "Fasten your seat belt before the plane takes off."
+          ]
+        },
+        {
+          "verb": "Drag on",
+          "def": "To continue for too long",
+          "ipa": "/dræɡ ɑn/",
+          "ex": [
+            "The talks dragged on until midnight.",
+            "I hope this cold doesn't drag on much longer.",
+            "The movie dragged on for three hours."
+          ]
+        },
+        {
+          "verb": "Turn up",
+          "def": "To find something after a search",
+          "ipa": "/tɝn ʌp/",
+          "ex": [
+            "The search turned up a wallet under the seat.",
+            "Did the search turn up anything new?",
+            "A quick check turned up two mistakes in the report."
+          ]
+        },
+        {
+          "verb": "Take on",
+          "def": "To agree to do a job",
+          "ipa": "/teɪk ɑn/",
+          "ex": [
+            "She took on the job of team leader.",
+            "I can't take on any more work this week.",
+            "He took on a second job to pay the rent."
+          ]
+        },
+        {
+          "verb": "Wrap up",
+          "def": "To finish or be completed",
+          "ipa": "/ræp ʌp/",
+          "ex": [
+            "The concert wrapped up at eleven.",
+            "The game wrapped up just before ten.",
+            "The tour wraps up in Chicago next month."
+          ]
+        },
+        {
+          "verb": "End up",
+          "def": "To finally do something",
+          "ipa": "/ɛnd ʌp/",
+          "ex": [
+            "We got lost and ended up asking for directions.",
+            "She ended up buying the cheaper phone.",
+            "If you leave late, you end up sitting in traffic."
+          ]
+        },
+        {
+          "verb": "Call on",
+          "def": "To ask a person or group to act",
+          "ipa": "/kɔl ɑn/",
+          "ex": [
+            "The mayor called on drivers to drive carefully near schools.",
+            "The union called on the company to raise pay.",
+            "Leaders called on everyone to save water."
+          ]
+        },
+        {
+          "verb": "Give up",
+          "def": "To stop trying to do something",
+          "ipa": "/ɡɪv ʌp/",
+          "ex": [
+            "Don't give up. You're almost at the top of the hill.",
+            "He gave up after three tries and asked his sister.",
+            "She never gives up when a puzzle is hard."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "national airline",
+          "def": "The main airline of a country, often owned by its government",
+          "ipa": "/ˈnæʃənəl ˈɛrlaɪn/",
+          "ex": [
+            "The country's national airline flies to 40 cities.",
+            "We flew with the national airline because it was cheaper.",
+            "The national airline added new flights to Asia."
+          ]
+        },
+        {
+          "word": "disappeared",
+          "def": "Could not be seen or found anymore",
+          "ipa": "/ˌdɪsəˈpɪrd/",
+          "ex": [
+            "My keys disappeared from the kitchen table.",
+            "The sun disappeared behind the clouds.",
+            "The cat disappeared for two days and then came home."
+          ]
+        },
+        {
+          "word": "deep-sea",
+          "def": "In or about the deepest parts of the ocean",
+          "ipa": "/ˌdipˈsi/",
+          "ex": [
+            "Deep-sea fish live in total darkness.",
+            "The museum has a show about deep-sea animals.",
+            "Deep-sea divers need special training."
+          ]
+        },
+        {
+          "word": "transport ministry",
+          "def": "The government office in charge of roads, trains, planes and ships",
+          "ipa": "/ˈtrænspɔrt ˈmɪnəstri/",
+          "ex": [
+            "The transport ministry announced new train lines.",
+            "The transport ministry wants safer roads.",
+            "A transport ministry worker checked the new bridge."
+          ]
+        },
+        {
+          "word": "statement",
+          "def": "Something written or said in public, often by an official group",
+          "ipa": "/ˈsteɪtmənt/",
+          "ex": [
+            "The school sent a statement to all parents.",
+            "The singer's statement thanked her fans.",
+            "The company gave a short statement to reporters."
+          ]
+        },
+        {
+          "word": "on board",
+          "def": "On a plane, ship, bus or train",
+          "ipa": "/ɑn bɔrd/",
+          "ex": [
+            "There were 50 people on board the bus.",
+            "Please show your ticket once you are on board.",
+            "The captain welcomed everyone on board the ship."
+          ]
+        },
+        {
+          "word": "crew members",
+          "def": "People who work on a plane or ship",
+          "ipa": "/kru ˈmɛmbərz/",
+          "ex": [
+            "The crew members served drinks during the flight.",
+            "Two crew members helped the old man with his bag.",
+            "The ship has 30 crew members."
+          ]
+        },
+        {
+          "word": "air traffic control",
+          "def": "The people who guide planes from the ground by radio",
+          "ipa": "/ɛr ˈtræfɪk kənˈtroʊl/",
+          "ex": [
+            "Air traffic control told the pilot to wait.",
+            "The pilot talked to air traffic control before landing.",
+            "A problem at air traffic control delayed many flights."
+          ]
+        },
+        {
+          "word": "satellites",
+          "def": "Machines that move around the Earth in space and send information",
+          "ipa": "/ˈsætəlaɪts/",
+          "ex": [
+            "Satellites help your phone find where you are.",
+            "TV signals often come from satellites.",
+            "Weather satellites take photos of storms."
+          ]
+        },
+        {
+          "word": "planned route",
+          "def": "The way someone planned to travel from one place to another",
+          "ipa": "/plænd raʊt/",
+          "ex": [
+            "The bus left its planned route because of a road closure.",
+            "Our planned route goes through three states.",
+            "The hikers kept to their planned route."
+          ]
+        },
+        {
+          "word": "mystery",
+          "def": "Something that nobody can explain or understand",
+          "ipa": "/ˈmɪstəri/",
+          "ex": [
+            "How the dog got out is a mystery.",
+            "The cause of the fire is still a mystery.",
+            "Who wrote the letter is a mystery to everyone."
+          ]
+        },
+        {
+          "word": "debris",
+          "def": "Broken pieces left after something is destroyed",
+          "ipa": "/dəˈbri/",
+          "ex": [
+            "The storm left debris all over the street.",
+            "Workers cleared the debris from the road.",
+            "Debris from the old bridge fell into the river."
+          ]
+        },
+        {
+          "word": "washed ashore",
+          "def": "Was carried by the sea onto land",
+          "ipa": "/wɑʃt əˈʃɔr/",
+          "ex": [
+            "A dead whale washed ashore on the beach.",
+            "Plastic bottles washed ashore after the storm.",
+            "A small boat washed ashore near the town."
+          ]
+        },
+        {
+          "word": "private",
+          "def": "Owned by people or businesses, not the government",
+          "ipa": "/ˈpraɪvət/",
+          "ex": [
+            "She goes to a private school.",
+            "The park is on private land.",
+            "A private hospital opened near my house."
+          ]
+        },
+        {
+          "word": "wreckage",
+          "def": "The broken parts of a plane, car or ship after a crash",
+          "ipa": "/ˈrɛkɪdʒ/",
+          "ex": [
+            "Firefighters searched the wreckage of the car.",
+            "The wreckage of the ship lies at the bottom of the lake.",
+            "Police moved the wreckage off the highway."
+          ]
+        },
+        {
+          "word": "deal",
+          "def": "An agreement between two or more people or groups",
+          "ipa": "/dil/",
+          "ex": [
+            "The two companies made a deal to work together.",
+            "The city made a deal with the bus company.",
+            "The players signed a new deal with the club."
+          ]
+        },
+        {
+          "word": "extended",
+          "def": "Made something last longer",
+          "ipa": "/ɪkˈstɛndɪd/",
+          "ex": [
+            "The library extended its hours for exam week.",
+            "My boss extended the deadline by two days.",
+            "They extended their trip because the weather was nice."
+          ]
+        },
+        {
+          "word": "in stages",
+          "def": "In separate parts, one after another",
+          "ipa": "/ɪn ˈsteɪdʒɪz/",
+          "ex": [
+            "The city will build the new park in stages.",
+            "We paid for the car in stages.",
+            "The team learned the new system in stages."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "Malaysia has started a new deep-sea search for a passenger plane that vanished in 2014. A search company is paid only if it finds the wreckage, and families hope for answers.",
+          "a": true,
+          "why": "The search began again in December 2026 under a no find, no fee deal. Families of the people on board are holding out hope."
+        },
+        {
+          "s": "A private company received 70 million dollars before its ship began a new search of the ocean floor. Relatives of those on the lost flight hope this will end the mystery.",
+          "a": false,
+          "why": "Close, but the company has not been paid. It gets the money only if it finds the wreckage, so Malaysia ends up paying nothing otherwise."
+        },
+        {
+          "s": "Malaysia has opened a large new airport near its capital to handle more flights to China. Officials say it should cut waiting times and attract more tourists next year.",
+          "a": false,
+          "why": "This story is not about an airport. It is about a new search for a plane that was lost over the Indian Ocean in 2014."
+        }
+      ],
+      "tf": [
+        {
+          "s": "The search for the missing plane has started again.",
+          "a": true,
+          "why": "A deep-sea search ship was sent to the area, and Malaysia's transport ministry put out a statement about the search."
+        },
+        {
+          "s": "Families of the people on board have lost all hope.",
+          "a": false,
+          "why": "The families' group said they were holding out hope and would never give up."
+        },
+        {
+          "s": "Earlier searches failed to turn up the plane.",
+          "a": true,
+          "why": "A big search by 26 countries and later private searches all ended without finding the wreckage."
+        },
+        {
+          "s": "Malaysia pays the search company even if it finds nothing.",
+          "a": false,
+          "why": "Under the no find, no fee deal, Malaysia ends up paying nothing if the company finds nothing."
+        },
+        {
+          "s": "The plane is believed to have crashed in the Indian Ocean.",
+          "a": true,
+          "why": "The plane took off for China, but data from satellites showed it flew far to the south, where it is believed it crashed."
+        },
+        {
+          "s": "The search in early 2026 wrapped up after the company found some wreckage.",
+          "a": false,
+          "why": "The second search wrapped up in January 2026 without finding the wreckage."
+        }
+      ]
+    },
+    {
       "id": "lg-battery-cyberattack-2026",
       "number": 291,
       "headline": "A cyberattack stopped LG's battery factories worldwide",
