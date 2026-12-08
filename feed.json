@@ -2,6 +2,472 @@
   "updated": "2026-12-08",
   "stories": [
     {
+      "id": "roman-telescope-first-images-2026",
+      "number": 294,
+      "headline": "NASA's new space telescope shows its first pictures",
+      "badge": "World",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n294-roman-telescope-first-images-2026-flat.webp",
+      "position": "center 50%",
+      "sources": [
+        {
+          "title": "First images from NASA's Roman Space Telescope capture the universe like never before (NPR)",
+          "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos"
+        },
+        {
+          "title": "Nasa publishes first images of the Universe from new space telescope (BBC News)",
+          "url": "https://www.bbc.com/news/articles/cq782zn2p104o"
+        },
+        {
+          "title": "NASA unveils stunning \"first light\" images from the Roman Space Telescope. See the photos. (CBS News)",
+          "url": "https://www.cbsnews.com/news/nasa-first-images-roman-space-telescope/"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "On December 7, 2026, NASA {{showed off}} the first pictures from its newest space [[telescope]], called Roman. A telescope helps people see things far away. Scientists shared the pictures at a meeting in San Francisco. NASA's leader said no screen on Earth can show them [[at full size]]. The telescope {{lifted off}} on a rocket from Florida on August 30, 2026. It sits about one million miles from Earth.",
+          "verbs": [
+            {
+              "display": "showed off",
+              "base": "show off",
+              "correct": "To show something with pride",
+              "wrong": "To lose something by mistake",
+              "correctFirst": true,
+              "why": "Kids show off their new shoes at school. Proud parents show off photos of their new baby. NASA showed off the first pictures from its new telescope on December 7, 2026."
+            },
+            {
+              "display": "lifted off",
+              "base": "lift off",
+              "correct": "To leave the ground and rise",
+              "wrong": "To be painted a bright color",
+              "correctFirst": false,
+              "why": "Rockets lift off with a loud roar. The plane lifts off at six in the morning. The telescope lifted off on a rocket from Florida on August 30, 2026."
+            }
+          ]
+        },
+        {
+          "text": "One picture {{jumps out}}. It covers a huge part of a [[cloud of gas and dust]] where new stars form. It has about 1.3 billion [[pixels]], the tiny dots of color in a [[digital image]]. It shows about 2.5 million stars. The telescope {{pieced the picture together}} from smaller pictures in nine hours. NASA says older telescopes would need more than a month. Another picture shows the center of our [[galaxy]], a huge group of stars.",
+          "verbs": [
+            {
+              "display": "jumps out",
+              "base": "jump out",
+              "correct": "To be very easy to notice",
+              "wrong": "To move quickly across a screen",
+              "correctFirst": true,
+              "why": "Bright colors jump out on a gray wall. A spelling mistake often jumps out at a teacher. One picture from the new telescope jumps out."
+            },
+            {
+              "display": "pieced the picture together",
+              "base": "piece together",
+              "correct": "To make something by joining parts",
+              "wrong": "To make something look older",
+              "correctFirst": true,
+              "why": "Kids piece together a puzzle on the floor. Editors piece together a video from short clips. The telescope pieced the picture together from smaller pictures in nine hours."
+            }
+          ]
+        },
+        {
+          "text": "Roman sees at least 100 times more sky at once than NASA's best-known older space telescope. Scientists want to {{figure out}} what [[dark energy]] is. It is an [[unseen force]] that makes the universe grow. Because of it, the growth of the universe seems to be {{speeding up}}. Another [[mystery]] is dark matter, an [[invisible]] material that {{holds galaxies together}}. Roman will also look for planets around other stars.",
+          "verbs": [
+            {
+              "display": "figure out",
+              "base": "figure out",
+              "correct": "To understand something",
+              "wrong": "To give something a name",
+              "correctFirst": false,
+              "why": "Students figure out the answer in a few minutes. Doctors try to figure out the cause of a pain. Scientists want to figure out what dark energy is."
+            },
+            {
+              "display": "speeding up",
+              "base": "speed up",
+              "correct": "To become faster",
+              "wrong": "To become louder",
+              "correctFirst": true,
+              "why": "Traffic speeds up after the bridge. The music speeds up near the end of the song. The growth of the universe seems to be speeding up."
+            },
+            {
+              "display": "holds galaxies together",
+              "base": "hold together",
+              "correct": "To keep things joined as one",
+              "wrong": "To make things look brighter",
+              "correctFirst": false,
+              "why": "Glue holds the pieces together. Strong roots hold the soil together. Dark matter is an invisible material that holds galaxies together."
+            }
+          ]
+        },
+        {
+          "text": "Roman is testing a tool that blocks a star's light. It should let scientists {{pick out}} a [[faint]] planet next to the star. The telescope {{sends back}} [[huge amounts]] of [[data]] every day. Scientists will {{sort through}} it for years. The [[mission]] should last five years. The launch was so [[precise]] that it saved [[fuel]]. NASA says the telescope should not {{run out}} of fuel for at least 22 years. Roman was the last name of NASA's first chief [[astronomer]], a woman who studied stars.",
+          "verbs": [
+            {
+              "display": "pick out",
+              "base": "pick out",
+              "correct": "To see one thing among others",
+              "wrong": "To make something spin faster",
+              "correctFirst": true,
+              "why": "She picks out her friend's face in a big crowd. Hungry birds pick out small bugs in the tall grass. The new tool should let scientists pick out a faint planet next to a bright star."
+            },
+            {
+              "display": "sends back",
+              "base": "send back",
+              "correct": "To send information home",
+              "wrong": "To keep information secret",
+              "correctFirst": false,
+              "why": "Weather balloons send back data about the air. Weather satellites send back pictures of storms. The telescope sends back huge amounts of data every day."
+            },
+            {
+              "display": "sort through",
+              "base": "sort through",
+              "correct": "To check many things carefully",
+              "wrong": "To print many things on paper",
+              "correctFirst": true,
+              "why": "Teachers sort through piles of homework every night. She sorts through her old emails on Sundays. Scientists will sort through the telescope's data for years."
+            },
+            {
+              "display": "run out",
+              "base": "run out",
+              "correct": "To use all of something",
+              "wrong": "To share something with others",
+              "correctFirst": false,
+              "why": "Our printer runs out of ink every month. Some small towns run out of water in dry summers. NASA says the telescope should not run out of fuel for at least 22 years."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Show off",
+          "def": "To show something with pride",
+          "ipa": "/ʃoʊ ɔf/",
+          "ex": [
+            "She showed off her new car to the neighbors.",
+            "The chef loves to show off his best dishes.",
+            "We showed off our garden to our guests."
+          ]
+        },
+        {
+          "verb": "Lift off",
+          "def": "To leave the ground and rise",
+          "ipa": "/lɪft ɔf/",
+          "ex": [
+            "The helicopter lifted off from the roof.",
+            "Our flight lifted off an hour late.",
+            "Crowds cheered as the balloon lifted off."
+          ]
+        },
+        {
+          "verb": "Jump out",
+          "def": "To be very easy to notice",
+          "ipa": "/dʒʌmp aʊt/",
+          "ex": [
+            "Her bright red coat jumps out in the photo.",
+            "The big headline jumped out at me.",
+            "One word in the letter jumped out at her."
+          ]
+        },
+        {
+          "verb": "Piece together",
+          "def": "To make something by joining parts",
+          "ipa": "/pis təˈɡɛðər/",
+          "ex": [
+            "He pieced together a quilt from old shirts.",
+            "The kids pieced together a map from paper squares.",
+            "She pieced together a short movie from her phone videos."
+          ]
+        },
+        {
+          "verb": "Figure out",
+          "def": "To understand something",
+          "ipa": "/ˈfɪɡjər aʊt/",
+          "ex": [
+            "I can't figure out this new phone.",
+            "We finally figured out how the machine works.",
+            "Can you figure out why the light keeps blinking?"
+          ]
+        },
+        {
+          "verb": "Speed up",
+          "def": "To become faster",
+          "ipa": "/spid ʌp/",
+          "ex": [
+            "The car sped up on the highway.",
+            "My heart speeds up when I run.",
+            "The train speeds up after it leaves the station."
+          ]
+        },
+        {
+          "verb": "Hold together",
+          "def": "To keep things joined as one",
+          "ipa": "/hoʊld təˈɡɛðər/",
+          "ex": [
+            "A few nails hold the old fence together.",
+            "Tape held the broken box together.",
+            "Thick sauce holds the rice together."
+          ]
+        },
+        {
+          "verb": "Pick out",
+          "def": "To see one thing among others",
+          "ipa": "/pɪk aʊt/",
+          "ex": [
+            "I picked out my sister's voice in the noisy room.",
+            "Can you pick out the mistake in this sentence?",
+            "He picked out his car in the busy parking lot."
+          ]
+        },
+        {
+          "verb": "Send back",
+          "def": "To send information home",
+          "ipa": "/sɛnd bæk/",
+          "ex": [
+            "The reporter sent back photos from the storm.",
+            "Our camera on the mountain sends back a picture every hour.",
+            "The drone sent back video of the flooded roads."
+          ]
+        },
+        {
+          "verb": "Sort through",
+          "def": "To check many things carefully",
+          "ipa": "/sɔrt θru/",
+          "ex": [
+            "I sorted through my closet and found old letters.",
+            "The team sorted through hundreds of job applications.",
+            "We need to sort through these photos before the party."
+          ]
+        },
+        {
+          "verb": "Run out",
+          "def": "To use all of something",
+          "ipa": "/rʌn aʊt/",
+          "ex": [
+            "We ran out of milk this morning.",
+            "My phone ran out of battery on the train.",
+            "The store ran out of bread by noon."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "telescope",
+          "def": "A tool that makes things far away look closer",
+          "ipa": "/ˈtɛləˌskoʊp/",
+          "ex": [
+            "My son got a small telescope for his birthday.",
+            "We looked at the moon through a telescope.",
+            "The school keeps a telescope on its roof."
+          ]
+        },
+        {
+          "word": "at full size",
+          "def": "As big as something really is, not made smaller",
+          "ipa": "/æt fʊl saɪz/",
+          "ex": [
+            "Print the poster at full size.",
+            "The museum shows the dinosaur at full size.",
+            "On my phone, I can't see the map at full size."
+          ]
+        },
+        {
+          "word": "cloud of gas and dust",
+          "def": "A huge area in space filled with gas and tiny bits of matter",
+          "ipa": "/klaʊd əv ɡæs ænd dʌst/",
+          "ex": [
+            "Stars are born inside a cloud of gas and dust.",
+            "The photo shows a red cloud of gas and dust.",
+            "Our sun formed from a cloud of gas and dust."
+          ]
+        },
+        {
+          "word": "pixels",
+          "def": "The tiny dots of color that form a picture on a screen",
+          "ipa": "/ˈpɪksəlz/",
+          "ex": [
+            "This camera takes photos with 12 million pixels.",
+            "When you get too close, you can see the pixels.",
+            "More pixels usually means a sharper picture."
+          ]
+        },
+        {
+          "word": "digital image",
+          "def": "A picture stored on a computer or phone",
+          "ipa": "/ˈdɪdʒətəl ˈɪmədʒ/",
+          "ex": [
+            "She sent me a digital image of the contract.",
+            "You can make a digital image bigger on your screen.",
+            "Every digital image on my phone has a date."
+          ]
+        },
+        {
+          "word": "galaxy",
+          "def": "A huge group of stars, gas and dust in space",
+          "ipa": "/ˈɡæləksi/",
+          "ex": [
+            "Our sun is one star in a galaxy.",
+            "The nearest big galaxy is very far from us.",
+            "Some galaxy photos look like spinning wheels."
+          ]
+        },
+        {
+          "word": "dark energy",
+          "def": "An unseen force that makes the universe grow faster",
+          "ipa": "/dɑrk ˈɛnərdʒi/",
+          "ex": [
+            "Nobody knows exactly what dark energy is.",
+            "Dark energy is a big question for space scientists.",
+            "The class read a short article about dark energy."
+          ]
+        },
+        {
+          "word": "unseen force",
+          "def": "A power that acts on things but cannot be seen",
+          "ipa": "/ʌnˈsin fɔrs/",
+          "ex": [
+            "Gravity is an unseen force that keeps us on the ground.",
+            "Wind is an unseen force that moves the trees.",
+            "A magnet uses an unseen force to pull metal."
+          ]
+        },
+        {
+          "word": "mystery",
+          "def": "Something that people do not understand or cannot explain",
+          "ipa": "/ˈmɪstəri/",
+          "ex": [
+            "How the cat got on the roof is a mystery.",
+            "The cause of the noise is still a mystery.",
+            "Her quick success is a mystery to everyone."
+          ]
+        },
+        {
+          "word": "invisible",
+          "def": "Not possible to see",
+          "ipa": "/ɪnˈvɪzəbəl/",
+          "ex": [
+            "Air is invisible, but we can feel the wind.",
+            "The paint dries and becomes almost invisible.",
+            "Germs on your hands are invisible to the eye."
+          ]
+        },
+        {
+          "word": "faint",
+          "def": "Very hard to see or hear because it is weak",
+          "ipa": "/feɪnt/",
+          "ex": [
+            "I heard a faint knock at the door.",
+            "There is a faint pencil line on the page.",
+            "We saw the faint lights of a town in the distance."
+          ]
+        },
+        {
+          "word": "huge amounts",
+          "def": "Very large quantities of something",
+          "ipa": "/hjudʒ əˈmaʊnts/",
+          "ex": [
+            "The factory uses huge amounts of water.",
+            "Kids eat huge amounts of candy on Halloween.",
+            "Our phones store huge amounts of information."
+          ]
+        },
+        {
+          "word": "data",
+          "def": "Facts and numbers that are collected and studied",
+          "ipa": "/ˈdeɪtə/",
+          "ex": [
+            "The app collects data about your sleep.",
+            "Doctors studied the data from the test.",
+            "We lost some data when the computer crashed."
+          ]
+        },
+        {
+          "word": "mission",
+          "def": "An important trip or job with a clear goal",
+          "ipa": "/ˈmɪʃən/",
+          "ex": [
+            "The astronauts trained for their mission for two years.",
+            "The rescue mission lasted all night.",
+            "The space mission ended after ten years."
+          ]
+        },
+        {
+          "word": "precise",
+          "def": "Very exact and correct",
+          "ipa": "/prɪˈsaɪs/",
+          "ex": [
+            "The nurse gave me precise directions to the clinic.",
+            "We need precise numbers for the report.",
+            "His cuts were clean and precise."
+          ]
+        },
+        {
+          "word": "fuel",
+          "def": "Something such as gas or oil that is burned to make power",
+          "ipa": "/ˈfjuəl/",
+          "ex": [
+            "The truck needs fuel before the long drive.",
+            "Fuel prices rose in the summer.",
+            "Planes carry a lot of fuel for long flights."
+          ]
+        },
+        {
+          "word": "astronomer",
+          "def": "A scientist who studies stars, planets and space",
+          "ipa": "/əˈstrɑnəmər/",
+          "ex": [
+            "The astronomer showed us Saturn's rings.",
+            "She studied for years to become an astronomer.",
+            "An astronomer spoke at our school about comets."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "NASA has shared the first pictures from its new Roman telescope, which can photograph huge parts of the sky very quickly. Scientists hope it will help explain dark energy and look for new planets.",
+          "a": true,
+          "why": "The first pictures show millions of stars and were made fast. The telescope will study dark energy and dark matter and look for planets."
+        },
+        {
+          "s": "In its first pictures, NASA's new telescope has already found thousands of planets around other stars. These early images also prove what dark energy is, a question that puzzled experts for years.",
+          "a": false,
+          "why": "Close, but the first pictures show stars, a gas cloud and our galaxy. Scientists still want to figure out dark energy, and the planet search is only starting."
+        },
+        {
+          "s": "NASA has delayed the launch of a big space telescope after engineers found a problem with its main mirror. The agency now plans to send it into space from Florida at some point in the next year.",
+          "a": false,
+          "why": "This is not about a delay. The telescope lifted off on a rocket in August 2026, and NASA showed off its first pictures on December 7."
+        }
+      ],
+      "tf": [
+        {
+          "s": "NASA showed off the first pictures from its new space telescope.",
+          "a": true,
+          "why": "On December 7, 2026, scientists shared seven pictures from the new telescope at a science meeting."
+        },
+        {
+          "s": "The new pictures are small enough to show on any phone screen.",
+          "a": false,
+          "why": "NASA showed off pictures so big that no screen on Earth can show them at full size."
+        },
+        {
+          "s": "The telescope pieced a huge picture together much faster than older telescopes.",
+          "a": true,
+          "why": "It made one picture of millions of stars in nine hours. Older telescopes would need more than a month."
+        },
+        {
+          "s": "Roman sees a much smaller area of sky than older space telescopes.",
+          "a": false,
+          "why": "Roman sees at least 100 times more sky at once. It pieced one huge picture together in only nine hours."
+        },
+        {
+          "s": "Scientists hope the telescope will help them figure out dark energy.",
+          "a": true,
+          "why": "Dark energy is an unseen force that makes the universe grow, and scientists want to learn what it is."
+        },
+        {
+          "s": "The telescope will run out of fuel before its planned mission ends.",
+          "a": false,
+          "why": "The launch was so precise that the telescope saved fuel. NASA says it should not run out of fuel for at least 22 years."
+        }
+      ]
+    },
+    {
       "id": "qantas-jobs-india-2026",
       "number": 293,
       "headline": "Qantas cuts 850 office jobs and moves work to India",
