@@ -2,6 +2,458 @@
   "updated": "2026-12-08",
   "stories": [
     {
+      "id": "japan-games-huts-evacuees-2026",
+      "number": 295,
+      "headline": "Asian Games huts become homes for quake survivors",
+      "badge": "World",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n295-japan-games-huts-evacuees-2026-flat.webp",
+      "position": "center 50%",
+      "sources": [
+        {
+          "title": "Japan begins converting Asian Games huts into homes for quake evacuees (The Straits Times, AFP)",
+          "url": "https://www.straitstimes.com/asia/east-asia/japan-begins-converting-asian-games-huts-into-homes-for-quake-evacuees"
+        },
+        {
+          "title": "Japan's Asian Games huts to house earthquake evacuees (The Japan Times, AFP-Jiji)",
+          "url": "https://www.japantimes.co.jp/sports/2026/12/08/asian-games/asian-games-earthquake-housing/"
+        },
+        {
+          "title": "Athletes' container lodging heads to quake-hit area, Asian Games units to become housing in Kumamoto (Kyodo via Kumamoto Nichinichi Shimbun, in Japanese)",
+          "url": "https://kumanichi.com/articles/2057010"
+        },
+        {
+          "title": "Asian Games container units to go to Kumamoto as homes for quake survivors (Kyodo via Kumamoto Nichinichi Shimbun, in Japanese)",
+          "url": "https://kumanichi.com/articles/2050183"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "In Japan, wooden [[huts]] where athletes stayed during the Asian Games, a big sports event for countries across Asia, are becoming homes for [[earthquake survivors]]. On December 7, 2026, workers began [[installing]] the first [[housing units]] in a city in southwestern Japan. They will be [[temporary housing]], simple homes for a short time. They are for [[evacuees]], people who had to leave their homes after a strong earthquake. The event's organizers offered the huts, and the local government {{took up}} the offer. Some people were expected to {{move in}} before the end of 2026.",
+          "verbs": [
+            {
+              "display": "took up",
+              "base": "take up",
+              "correct": "To accept an offer that someone makes",
+              "wrong": "To print something in large letters",
+              "correctFirst": false,
+              "why": "Many workers take up the offer of free classes at work. Some students take up a teacher's offer of extra help. The local government took up the organizers' offer of the huts."
+            },
+            {
+              "display": "move in",
+              "base": "move in",
+              "correct": "To make a new place your home",
+              "wrong": "To take photos of a new home",
+              "correctFirst": true,
+              "why": "Many students move in a week before classes start. New neighbors often move in on the weekend. Some families were expected to move in before the end of 2026."
+            }
+          ]
+        },
+        {
+          "text": "Japan {{put on}} the Asian Games from September 19 to October 4, 2026. To {{keep costs down}}, the organizers {{did without}} an [[athletes' village]], buildings where athletes live together. More than 17,000 athletes and [[officials]] stayed in the huts, in hotels or on a [[cruise ship]]. Some teams {{spoke up}} about the [[cramped]] rooms.",
+          "verbs": [
+            {
+              "display": "put on",
+              "base": "put on",
+              "correct": "To organize and hold an event",
+              "wrong": "To pay to watch an event",
+              "correctFirst": false,
+              "why": "Our school puts on a play every spring. The town puts on a big fair each summer. Japan put on the Asian Games from September 19 to October 4, 2026."
+            },
+            {
+              "display": "keep costs down",
+              "base": "keep down",
+              "correct": "To stop something from growing",
+              "wrong": "To make something easy to see",
+              "correctFirst": true,
+              "why": "Many families keep costs down by cooking at home. Small stores keep prices down to get more customers. The organizers wanted to keep costs down, so they used huts instead of a village."
+            },
+            {
+              "display": "did without",
+              "base": "do without",
+              "correct": "To manage without having something",
+              "wrong": "To show something to many visitors",
+              "correctFirst": false,
+              "why": "Some people do without a car in big cities. Many campers do without electricity for a week. The organizers did without an athletes' village."
+            },
+            {
+              "display": "spoke up",
+              "base": "speak up",
+              "correct": "To say openly what you think",
+              "wrong": "To win a prize at an event",
+              "correctFirst": true,
+              "why": "Good workers speak up when something is not safe. Parents often speak up at school meetings. Some teams spoke up about the cramped rooms in the huts."
+            }
+          ]
+        },
+        {
+          "text": "The earthquake struck a region in southwestern Japan in July 2026. It had a [[magnitude]], or strength, of 7.1 and killed 38 people. It also destroyed homes and {{knocked out}} power for [[tens of thousands]] of people. On October 24, 2026, the organizers said some huts would go to the region. Later reports said 124 units would go there. On November 12, 2026, trucks carrying the huts {{headed out}} from a [[port]] in central Japan.",
+          "verbs": [
+            {
+              "display": "knocked out",
+              "base": "knock out",
+              "correct": "To make something stop working",
+              "wrong": "To make something cheaper",
+              "correctFirst": false,
+              "why": "Strong winds often knock out the lights in our town. A big storm knocks out phone service for hours. The earthquake knocked out power for tens of thousands of people."
+            },
+            {
+              "display": "headed out",
+              "base": "head out",
+              "correct": "To leave and start a trip",
+              "wrong": "To be painted a new color",
+              "correctFirst": false,
+              "why": "We head out early to miss the traffic. The fishing boats head out before sunrise. Trucks with the units headed out from a port in central Japan on November 12, 2026."
+            }
+          ]
+        },
+        {
+          "text": "The organizers said the huts were built to help in disasters too. They hold heat well and are easy to use in a [[wheelchair]]. Workers planned to {{fix up}} the units for family life. They would {{take out}} the beds and add a [[bathtub]] to each [[shower room]]. The larger huts are for families of four or more. The region's [[governor]] said the homes give hope to survivors waiting for a place to live.",
+          "verbs": [
+            {
+              "display": "fix up",
+              "base": "fix up",
+              "correct": "To repair or improve a place",
+              "wrong": "To guard a place during the night",
+              "correctFirst": true,
+              "why": "My uncle fixes up old houses and sells them. Young couples often fix up a cheap apartment. Workers planned to fix up the units for family life."
+            },
+            {
+              "display": "take out",
+              "base": "take out",
+              "correct": "To remove something from a place",
+              "wrong": "To give something a new name",
+              "correctFirst": false,
+              "why": "Cleaners take out the trash every night. Movers take out the old sofa before the new one arrives. Workers would take out the beds in each unit."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Take up",
+          "def": "To accept an offer that someone makes",
+          "ipa": "/teɪk ʌp/",
+          "ex": [
+            "She took up his offer of a free ride.",
+            "Many people take up the offer of a free flu shot.",
+            "Few shoppers took up the store's offer of free gift wrap."
+          ]
+        },
+        {
+          "verb": "Move in",
+          "def": "To make a new place your home",
+          "ipa": "/muv ɪn/",
+          "ex": [
+            "We move in on Saturday, so we are packing now.",
+            "My cousin moved in with us for the summer.",
+            "The new owners can move in next month."
+          ]
+        },
+        {
+          "verb": "Put on",
+          "def": "To organize and hold an event",
+          "ipa": "/pʊt ɑn/",
+          "ex": [
+            "The library puts on free concerts in the park.",
+            "Our club put on a dinner to raise money.",
+            "The city will put on a parade for the team."
+          ]
+        },
+        {
+          "verb": "Keep down",
+          "def": "To stop something from growing",
+          "ipa": "/kip daʊn/",
+          "ex": [
+            "Turn off the lights to keep your bill down.",
+            "We shop at a cheaper store to keep costs down.",
+            "The company kept prices down all year."
+          ]
+        },
+        {
+          "verb": "Do without",
+          "def": "To manage without having something",
+          "ipa": "/du wɪˈθaʊt/",
+          "ex": [
+            "I can't do without my morning coffee.",
+            "We did without a TV for a whole year.",
+            "The team had to do without its best player."
+          ]
+        },
+        {
+          "verb": "Speak up",
+          "def": "To say openly what you think",
+          "ipa": "/spik ʌp/",
+          "ex": [
+            "If something feels wrong, please speak up.",
+            "She spoke up when her boss made a mistake.",
+            "Nobody spoke up during the meeting."
+          ]
+        },
+        {
+          "verb": "Knock out",
+          "def": "To make something stop working",
+          "ipa": "/nɑk aʊt/",
+          "ex": [
+            "The storm knocked out power across the city.",
+            "A fire knocked out the subway for a day.",
+            "Heavy snow knocked out our internet."
+          ]
+        },
+        {
+          "verb": "Head out",
+          "def": "To leave and start a trip",
+          "ipa": "/hɛd aʊt/",
+          "ex": [
+            "We should head out before it gets dark.",
+            "They headed out for the lake at six.",
+            "I'm heading out to the store now."
+          ]
+        },
+        {
+          "verb": "Fix up",
+          "def": "To repair or improve a place",
+          "ipa": "/fɪks ʌp/",
+          "ex": [
+            "They fixed up the old barn and live in it.",
+            "We spent the summer fixing up the kitchen.",
+            "He wants to fix up his grandfather's cabin."
+          ]
+        },
+        {
+          "verb": "Take out",
+          "def": "To remove something from a place",
+          "ipa": "/teɪk aʊt/",
+          "ex": [
+            "Please take out the old batteries first.",
+            "The dentist took out two of my teeth.",
+            "We took out the carpet and found wood floors."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "huts",
+          "def": "Small, simple buildings with one or a few rooms",
+          "ipa": "/hʌts/",
+          "ex": [
+            "The hikers slept in wooden huts on the mountain.",
+            "The beach has small huts where you can change clothes.",
+            "The farm built huts for its summer workers."
+          ]
+        },
+        {
+          "word": "earthquake survivors",
+          "def": "People who are still alive after an earthquake",
+          "ipa": "/ˈɝθˌkweɪk sərˈvaɪvərz/",
+          "ex": [
+            "Doctors helped earthquake survivors with their injuries.",
+            "Many earthquake survivors slept in their cars.",
+            "The charity gave blankets to earthquake survivors."
+          ]
+        },
+        {
+          "word": "installing",
+          "def": "Placing something so it is ready to use",
+          "ipa": "/ɪnˈstɔlɪŋ/",
+          "ex": [
+            "A man is installing a new air conditioner in our office.",
+            "We spent the morning installing the new shelves.",
+            "The city is installing cameras at busy corners."
+          ]
+        },
+        {
+          "word": "housing units",
+          "def": "Single homes, like apartments or small houses",
+          "ipa": "/ˈhaʊzɪŋ ˈjunɪts/",
+          "ex": [
+            "The new building has 80 housing units.",
+            "The city needs more housing units for young workers.",
+            "Some housing units are for older people only."
+          ]
+        },
+        {
+          "word": "temporary housing",
+          "def": "Simple homes where people live for a short time",
+          "ipa": "/ˈtɛmpəˌrɛri ˈhaʊzɪŋ/",
+          "ex": [
+            "After the flood, the family lived in temporary housing.",
+            "The company gave new workers temporary housing.",
+            "Students stayed in temporary housing while the dorm was repaired."
+          ]
+        },
+        {
+          "word": "evacuees",
+          "def": "People who must leave their homes because of danger",
+          "ipa": "/ɪˌvækjuˈiz/",
+          "ex": [
+            "The school gym was full of evacuees during the fire.",
+            "Evacuees waited for news about their homes.",
+            "Volunteers brought hot meals to the evacuees."
+          ]
+        },
+        {
+          "word": "athletes' village",
+          "def": "A group of buildings where athletes live during a big sports event",
+          "ipa": "/ˈæθlits ˈvɪlɪdʒ/",
+          "ex": [
+            "The athletes' village had its own dining hall.",
+            "Fans were not allowed inside the athletes' village.",
+            "After the event, the athletes' village became apartments."
+          ]
+        },
+        {
+          "word": "officials",
+          "def": "People with an important job in a group or government",
+          "ipa": "/əˈfɪʃəlz/",
+          "ex": [
+            "School officials closed the building because of snow.",
+            "Team officials met with the players after the game.",
+            "City officials want to build a new bridge."
+          ]
+        },
+        {
+          "word": "cruise ship",
+          "def": "A large ship where people travel and stay on vacation",
+          "ipa": "/kruz ʃɪp/",
+          "ex": [
+            "My parents went to Alaska on a cruise ship.",
+            "The cruise ship had three pools and a theater.",
+            "Thousands of tourists got off the cruise ship."
+          ]
+        },
+        {
+          "word": "cramped",
+          "def": "Too small for the people or things inside",
+          "ipa": "/kræmpt/",
+          "ex": [
+            "Our first apartment was cramped and dark.",
+            "Six people sat in the cramped car for hours.",
+            "The office feels cramped with all these desks."
+          ]
+        },
+        {
+          "word": "magnitude",
+          "def": "A number that shows how strong an earthquake is",
+          "ipa": "/ˈmæɡnəˌtud/",
+          "ex": [
+            "The quake had a magnitude of 5.2.",
+            "Scientists measured the magnitude within minutes.",
+            "A small magnitude quake shook the town at night."
+          ]
+        },
+        {
+          "word": "tens of thousands",
+          "def": "A very large number, between about 20,000 and 100,000",
+          "ipa": "/tɛnz əv ˈθaʊzəndz/",
+          "ex": [
+            "Tens of thousands of fans came to the concert.",
+            "The city planted tens of thousands of trees.",
+            "The video got tens of thousands of views."
+          ]
+        },
+        {
+          "word": "port",
+          "def": "A town or area where ships load and unload",
+          "ipa": "/pɔrt/",
+          "ex": [
+            "The ship arrived at the port early in the morning.",
+            "Many people in the town work at the port.",
+            "Cars from Asia arrive at this port every week."
+          ]
+        },
+        {
+          "word": "wheelchair",
+          "def": "A chair with wheels for a person who cannot walk easily",
+          "ipa": "/ˈwilˌtʃɛr/",
+          "ex": [
+            "The museum is easy to visit in a wheelchair.",
+            "After the accident, he used a wheelchair for a month.",
+            "The bus has a ramp for a wheelchair."
+          ]
+        },
+        {
+          "word": "bathtub",
+          "def": "A long container you fill with water to wash your body",
+          "ipa": "/ˈbæθˌtʌb/",
+          "ex": [
+            "The kids played with toy boats in the bathtub.",
+            "Our hotel room had a big bathtub.",
+            "She filled the bathtub with warm water."
+          ]
+        },
+        {
+          "word": "shower room",
+          "def": "A small room with a shower for washing",
+          "ipa": "/ˈʃaʊər rum/",
+          "ex": [
+            "The gym has a shower room for members.",
+            "There is one shower room for each floor.",
+            "Please clean the shower room after you use it."
+          ]
+        },
+        {
+          "word": "governor",
+          "def": "The elected leader of a state or region",
+          "ipa": "/ˈɡʌvərnər/",
+          "ex": [
+            "The governor signed the new law on Friday.",
+            "Our governor visited the school last week.",
+            "The governor asked people to stay home during the storm."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "Japan is turning wooden huts from the Asian Games into simple homes for people who lost theirs in a July earthquake. The organizers offered the huts, and the local government accepted.",
+          "a": true,
+          "why": "The local government took up the organizers' offer. Work began on December 7, 2026, and some people were expected to move in by the end of the year."
+        },
+        {
+          "s": "A regional government bought the athletes' huts after teams complained about them at the Games. It plans to sell them to quake survivors in Japan as their new permanent houses.",
+          "a": false,
+          "why": "Close, but the huts were offered by the Games' organizers, and the region took up the offer. They will be temporary housing, not homes for sale."
+        },
+        {
+          "s": "Japan says it will host a future Olympics in wooden container rooms instead of hotels. Officials believe this choice can save money, though many athletes say they dislike small beds.",
+          "a": false,
+          "why": "This story is not about a future Olympics. Huts from the Asian Games are becoming temporary homes for earthquake survivors in southwestern Japan."
+        }
+      ],
+      "tf": [
+        {
+          "s": "Huts used by Asian Games athletes are becoming homes for earthquake survivors.",
+          "a": true,
+          "why": "Workers began installing the units on December 7, 2026, and some people were expected to move in before the end of 2026."
+        },
+        {
+          "s": "Japan built a large athletes' village for the Asian Games.",
+          "a": false,
+          "why": "To keep costs down, the organizers did without an athletes' village. Athletes stayed in huts, hotels and a cruise ship."
+        },
+        {
+          "s": "Some teams spoke up about the small rooms in the huts.",
+          "a": true,
+          "why": "Some teams that stayed in the huts said the rooms were cramped, or too small."
+        },
+        {
+          "s": "The local government refused the organizers' offer of the huts.",
+          "a": false,
+          "why": "The local government took up the organizers' offer, and trucks with the units headed out in November 2026."
+        },
+        {
+          "s": "The huts will become permanent homes for the survivors.",
+          "a": false,
+          "why": "They will be temporary housing, simple homes for a short time. Some people were expected to move in before the end of 2026."
+        },
+        {
+          "s": "The organizers said the huts were also built to help in disasters.",
+          "a": true,
+          "why": "The huts hold heat well, and workers planned to fix up the units as homes for families."
+        }
+      ]
+    },
+    {
       "id": "roman-telescope-first-images-2026",
       "number": 294,
       "headline": "NASA's new space telescope shows its first pictures",
