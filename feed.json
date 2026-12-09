@@ -1,6 +1,472 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "stories": [
+    {
+      "id": "vader-lightsaber-record-2026",
+      "number": 296,
+      "headline": "Darth Vader's lightsaber sells for a record price",
+      "badge": "Money",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n296-vader-lightsaber-record-2026-flat.webp",
+      "position": "center 50%",
+      "sources": [
+        {
+          "title": "Darth Vader's 'I am your father' lightsaber sells for record $4.87 million (CNN)",
+          "url": "https://edition.cnn.com/2026/11/13/style/darth-vader-lightsaber-star-wars-auction-record"
+        },
+        {
+          "title": "Darth Vader's Lightsaber Sets 'Star Wars' Auction Record Selling for Nearly $5 Million (The Hollywood Reporter)",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/darth-vader-lightsaber-star-wars-auction-record-1236754848/"
+        },
+        {
+          "title": "Darth Vader's lightsaber, used in Star Wars movies The Empire Strikes Back and Return of the Jedi, sells for nearly $5m (The Guardian)",
+          "url": "https://www.theguardian.com/film/2026/nov/13/star-wars-darth-vader-lightsaber-sells-for-nearly-5m-auction"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "On November 12, 2026, a lightsaber used by Darth Vader {{came up}} for sale in Dallas, Texas. A lightsaber is the [[glowing sword]] from the Star Wars movies. The sale was an auction, where people keep offering more money until one [[bidder]] is left. Heritage Auctions, an [[auction house]], ran the sale. The [[final price]] {{ended up}} at 4,875,000 dollars. It is the most ever paid at auction for a Star Wars item.",
+          "verbs": [
+            {
+              "display": "came up",
+              "base": "come up",
+              "correct": "To become available to buy",
+              "wrong": "To be shown in a new movie",
+              "correctFirst": true,
+              "why": "Houses on this street rarely come up for sale. Good concert tickets often come up online on Fridays. On November 12, 2026, a lightsaber used by Darth Vader came up for sale in Dallas."
+            },
+            {
+              "display": "ended up",
+              "base": "end up",
+              "correct": "To reach a final amount",
+              "wrong": "To be kept a secret",
+              "correctFirst": false,
+              "why": "The final bill usually ends up at about 100 dollars. Home repairs often end up at twice the first price. The final price for the lightsaber ended up at 4,875,000 dollars."
+            }
+          ]
+        },
+        {
+          "text": "Darth Vader is the most famous [[villain]] of the films. He used this lightsaber in a [[duel]], or sword fight, in \"The Empire Strikes Back\" from 1980. In that fight, Vader {{cuts off}} the hand of the young [[hero]], Luke Skywalker. Luke {{finds out}} that Vader is his father. The same lightsaber was used again in \"Return of the Jedi\" in 1983.",
+          "verbs": [
+            {
+              "display": "cuts off",
+              "base": "cut off",
+              "correct": "To remove a part by cutting it",
+              "wrong": "To grab someone's weapon",
+              "correctFirst": true,
+              "why": "The cook cuts off the ends of the carrots. My dad cuts off the dead branches every spring. In the 1980 film, Vader cuts off the hand of the young hero, Luke Skywalker."
+            },
+            {
+              "display": "finds out",
+              "base": "find out",
+              "correct": "To learn a fact for the first time",
+              "wrong": "To write a fact in a diary",
+              "correctFirst": false,
+              "why": "Students find out their grades online. She finds out the news from her phone each morning. In the film, Luke finds out that Vader is his father."
+            }
+          ]
+        },
+        {
+          "text": "Like many early lightsabers, this one was once part of an old [[camera flash]]. [[Prop makers]], people who build objects for movies, {{turned it into}} a sword. The [[blades]] did not really glow. Artists added the glow later, one [[frame]], or single picture, at a time. The prop had to {{hold up}} in several [[fight scenes]]. It has [[scratches]] and a [[crack]], and a piece of the top has {{broken off}}. Part of the [[grip]] is broken.",
+          "verbs": [
+            {
+              "display": "turned it into",
+              "base": "turn into",
+              "correct": "To make something become a new thing",
+              "wrong": "To return something to its owner",
+              "correctFirst": true,
+              "why": "My aunt turns old jeans into bags. Many families turn the garage into an extra room. Prop makers turned part of an old camera flash into a sword."
+            },
+            {
+              "display": "hold up",
+              "base": "hold up",
+              "correct": "To stay strong and not break",
+              "wrong": "To be shown in a museum",
+              "correctFirst": false,
+              "why": "Good boots hold up for many winters. Cheap phone cases don't hold up very long. The prop had to hold up in several fight scenes."
+            },
+            {
+              "display": "broken off",
+              "base": "break off",
+              "correct": "To become a separate piece",
+              "wrong": "To grow a little longer",
+              "correctFirst": true,
+              "why": "The handle often breaks off cheap cups. Branches break off the trees in strong winds. A piece of the top of the lightsaber has broken off."
+            }
+          ]
+        },
+        {
+          "text": "Heritage {{put together}} a sale of almost 200 Star Wars [[props]] and pieces of art. Experts expected the Vader lightsaber to sell for over 1 million dollars, but bidders {{drove up}} the price. In September 2025, a Vader lightsaber from the same films set a [[record]] for a Star Wars prop at about 3.65 million dollars. In July 2026, Luke Skywalker's lightsaber beat that record with 3.75 million dollars. With this sale, the record {{went up}} again. A rifle from the 1980 film {{brought in}} 375,000 dollars.",
+          "verbs": [
+            {
+              "display": "put together",
+              "base": "put together",
+              "correct": "To plan and organize an event",
+              "wrong": "To paint things a new color",
+              "correctFirst": false,
+              "why": "The museum puts together a new show every year. Our club puts together a bake sale every fall. Heritage put together a sale of almost 200 Star Wars props and pieces of art."
+            },
+            {
+              "display": "drove up",
+              "base": "drive up",
+              "correct": "To make a price higher",
+              "wrong": "To print a price on paper",
+              "correctFirst": true,
+              "why": "Bad weather often drives up the price of fruit. Many buyers drive up the price of a popular house. Bidders drove up the price of the Vader lightsaber far above 1 million dollars."
+            },
+            {
+              "display": "went up",
+              "base": "go up",
+              "correct": "To become higher",
+              "wrong": "To be paid in cash",
+              "correctFirst": false,
+              "why": "Gas prices go up every summer. Our rent goes up a little each year. With this sale, the record for a Star Wars prop went up again."
+            },
+            {
+              "display": "brought in",
+              "base": "bring in",
+              "correct": "To earn an amount of money",
+              "wrong": "To borrow an amount of money",
+              "correctFirst": true,
+              "why": "Her small bakery brings in about 2,000 dollars a week. The school fair brings in money for new books. A rifle from the 1980 film brought in 375,000 dollars."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Come up",
+          "def": "To become available to buy",
+          "ipa": "/kʌm ʌp/",
+          "ex": [
+            "A house on our street rarely comes up for sale.",
+            "Two good seats came up for sale online this morning.",
+            "When a rare car comes up for sale, collectors act fast."
+          ]
+        },
+        {
+          "verb": "End up",
+          "def": "To reach a final amount",
+          "ipa": "/ɛnd ʌp/",
+          "ex": [
+            "The repair bill ended up at 900 dollars.",
+            "Our electric bill ended up much higher than we expected.",
+            "The total cost of the trip ended up at about 2,000 dollars."
+          ]
+        },
+        {
+          "verb": "Cut off",
+          "def": "To remove a part by cutting it",
+          "ipa": "/kʌt ɔf/",
+          "ex": [
+            "The chef cut off the ends of the beans.",
+            "He cut off a short piece of rope.",
+            "She cut off the brown leaves of the plant."
+          ]
+        },
+        {
+          "verb": "Find out",
+          "def": "To learn a fact for the first time",
+          "ipa": "/faɪnd aʊt/",
+          "ex": [
+            "I found out about the party from my sister.",
+            "We found out that the store was closed on Monday.",
+            "When did you find out the test results?"
+          ]
+        },
+        {
+          "verb": "Turn into",
+          "def": "To make something become a new thing",
+          "ipa": "/tɜrn ˈɪntu/",
+          "ex": [
+            "She turned an old shirt into a bag.",
+            "He turned the garage into a small office.",
+            "They turned the empty store into a cafe."
+          ]
+        },
+        {
+          "verb": "Hold up",
+          "def": "To stay strong and not break",
+          "ipa": "/hoʊld ʌp/",
+          "ex": [
+            "These boots held up for five winters.",
+            "The old bridge still holds up under heavy trucks.",
+            "Cheap chairs don't hold up well."
+          ]
+        },
+        {
+          "verb": "Break off",
+          "def": "To become a separate piece",
+          "ipa": "/breɪk ɔf/",
+          "ex": [
+            "A piece of the cup broke off when I dropped it.",
+            "The handle broke off my suitcase at the airport.",
+            "A large branch broke off the tree in the storm."
+          ]
+        },
+        {
+          "verb": "Put together",
+          "def": "To plan and organize an event",
+          "ipa": "/pʊt təˈɡɛðər/",
+          "ex": [
+            "The museum put together a show of old toys.",
+            "She put together a small party for her mom's birthday.",
+            "The town puts together a parade every July."
+          ]
+        },
+        {
+          "verb": "Drive up",
+          "def": "To make a price higher",
+          "ipa": "/draɪv ʌp/",
+          "ex": [
+            "A cold winter drove up the price of oil.",
+            "Many offers drove up the price of the house.",
+            "Fans drove up ticket prices for the final game."
+          ]
+        },
+        {
+          "verb": "Go up",
+          "def": "To become higher",
+          "ipa": "/ɡoʊ ʌp/",
+          "ex": [
+            "Gas prices went up again in June.",
+            "The rent goes up every year.",
+            "The value of the house went up after the new school opened."
+          ]
+        },
+        {
+          "verb": "Bring in",
+          "def": "To earn an amount of money",
+          "ipa": "/brɪŋ ɪn/",
+          "ex": [
+            "Her bakery brings in about 2,000 dollars a week.",
+            "The car wash brought in 600 dollars for the team.",
+            "How much does the shop bring in each month?"
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "glowing sword",
+          "def": "A sword that shines with bright light",
+          "ipa": "/ˈɡloʊɪŋ sɔrd/",
+          "ex": [
+            "The toy comes with a glowing sword that shines blue.",
+            "In the game, the knight carries a glowing sword.",
+            "My son wants a glowing sword for his birthday."
+          ]
+        },
+        {
+          "word": "bidder",
+          "def": "A person who offers money for something at a sale",
+          "ipa": "/ˈbɪdər/",
+          "ex": [
+            "The painting went to a bidder from Chicago.",
+            "Only one bidder wanted the old piano.",
+            "Each bidder raised a card to make an offer."
+          ]
+        },
+        {
+          "word": "auction house",
+          "def": "A company that sells things at public sales where people offer money",
+          "ipa": "/ˈɔkʃən haʊs/",
+          "ex": [
+            "The auction house sold a rare coin for 50,000 dollars.",
+            "She took her grandmother's ring to an auction house.",
+            "The auction house holds a big art sale every spring."
+          ]
+        },
+        {
+          "word": "final price",
+          "def": "The price that someone pays in the end",
+          "ipa": "/ˈfaɪnəl praɪs/",
+          "ex": [
+            "The final price of the car was lower than the ad said.",
+            "Taxes made the final price much higher.",
+            "We agreed on a final price after a long talk."
+          ]
+        },
+        {
+          "word": "villain",
+          "def": "A bad character in a movie or story",
+          "ipa": "/ˈvɪlən/",
+          "ex": [
+            "The villain in that cartoon is a green monster.",
+            "Kids love to boo the villain in the school play.",
+            "Every good adventure movie needs a strong villain."
+          ]
+        },
+        {
+          "word": "duel",
+          "def": "A fight between two people with weapons",
+          "ipa": "/ˈduəl/",
+          "ex": [
+            "The two pirates fight a duel on the ship.",
+            "In old stories, men fought a duel to settle an argument.",
+            "The movie ends with a long duel on a bridge."
+          ]
+        },
+        {
+          "word": "hero",
+          "def": "The main good character in a movie or story",
+          "ipa": "/ˈhɪroʊ/",
+          "ex": [
+            "The hero of the book is a young farmer.",
+            "In the end, the hero saves the town.",
+            "My favorite hero in cartoons is a brave dog."
+          ]
+        },
+        {
+          "word": "camera flash",
+          "def": "A small light on a camera that shines brightly when you take a picture",
+          "ipa": "/ˈkæmərə flæʃ/",
+          "ex": [
+            "The camera flash made everyone blink.",
+            "The museum does not allow a camera flash near the paintings.",
+            "Old cameras had a big camera flash on top."
+          ]
+        },
+        {
+          "word": "Prop makers",
+          "def": "People whose job is to build objects for films and plays",
+          "ipa": "/prɑp ˈmeɪkərz/",
+          "ex": [
+            "Prop makers built a fake wooden boat for the play.",
+            "Prop makers often use foam to make light swords.",
+            "Prop makers spent weeks on the giant robot head."
+          ]
+        },
+        {
+          "word": "blades",
+          "def": "The long, thin parts of swords",
+          "ipa": "/bleɪdz/",
+          "ex": [
+            "The swords in the museum have long steel blades.",
+            "Old swords often have rusty blades.",
+            "Toy swords usually have plastic blades."
+          ]
+        },
+        {
+          "word": "frame",
+          "def": "One of the many single pictures in a film",
+          "ipa": "/freɪm/",
+          "ex": [
+            "Each frame of the old cartoon was drawn by hand.",
+            "The editor stopped the video on one frame.",
+            "In one frame of the video, you can see a bird."
+          ]
+        },
+        {
+          "word": "fight scenes",
+          "def": "Parts of a movie where characters fight",
+          "ipa": "/faɪt sinz/",
+          "ex": [
+            "The actors practiced the fight scenes for weeks.",
+            "Some fight scenes are filmed with stunt workers.",
+            "The fight scenes in that movie are very long."
+          ]
+        },
+        {
+          "word": "scratches",
+          "def": "Thin marks or cuts on a surface",
+          "ipa": "/ˈskrætʃɪz/",
+          "ex": [
+            "My new phone already has scratches on the screen.",
+            "The cat left scratches on the door.",
+            "Small scratches on a car are easy to fix."
+          ]
+        },
+        {
+          "word": "crack",
+          "def": "A thin line where something has started to break",
+          "ipa": "/kræk/",
+          "ex": [
+            "There is a crack in my coffee cup.",
+            "Rain leaked through a crack in the wall.",
+            "He found a crack in the window after the storm."
+          ]
+        },
+        {
+          "word": "grip",
+          "def": "The part of a tool or object that you hold",
+          "ipa": "/ɡrɪp/",
+          "ex": [
+            "The grip on my tennis racket is worn.",
+            "This knife has a soft rubber grip.",
+            "The grip of the hammer is made of wood."
+          ]
+        },
+        {
+          "word": "props",
+          "def": "Objects that actors use in a film or play",
+          "ipa": "/prɑps/",
+          "ex": [
+            "The theater keeps its props in the basement.",
+            "Students made the props for the school play.",
+            "Fake food is one of the most common props on TV shows."
+          ]
+        },
+        {
+          "word": "record",
+          "def": "The best or highest result ever",
+          "ipa": "/ˈrɛkərd/",
+          "ex": [
+            "She set a school record in the long jump.",
+            "The team broke the record for most wins in a season.",
+            "The city set a record for the hottest day in July."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "A lightsaber from two Star Wars films sold for almost five million dollars, more than any other item from the series. The scratched prop began as part of an old camera.",
+          "a": true,
+          "why": "The final price ended up at 4,875,000 dollars, a Star Wars record. Prop makers turned part of an old camera flash into the sword."
+        },
+        {
+          "s": "An auction house in Dallas sold a famous sword from Star Wars for a record price. Fans paid so much for it because it looks almost new after years of careful storage.",
+          "a": false,
+          "why": "Close, but it does not look new. It has scratches, a crack and a broken grip because it had to hold up in fight scenes."
+        },
+        {
+          "s": "A museum in California has opened a new show of costumes and models from the Star Wars films. Visitors can see robots, helmets and small spaceships there until next summer.",
+          "a": false,
+          "why": "This story is about a lightsaber that came up for sale in Dallas. Its price ended up higher than for any other Star Wars item."
+        }
+      ],
+      "tf": [
+        {
+          "s": "The final price ended up higher than for any other Star Wars item.",
+          "a": true,
+          "why": "The price was 4,875,000 dollars, the most ever paid at an auction for a Star Wars item."
+        },
+        {
+          "s": "The prop is like new because it was never used in fight scenes.",
+          "a": false,
+          "why": "It had to hold up in several fight scenes, and it still has scratches and a crack."
+        },
+        {
+          "s": "The lightsaber was once part of an old camera flash.",
+          "a": true,
+          "why": "Prop makers turned it into a sword, like many early lightsabers."
+        },
+        {
+          "s": "Luke Skywalker's lightsaber still holds the record for a Star Wars prop.",
+          "a": false,
+          "why": "Vader's lightsaber beat that record when its price ended up at 4,875,000 dollars."
+        },
+        {
+          "s": "The record price for a Star Wars prop went up more than once.",
+          "a": true,
+          "why": "A Vader lightsaber set it in 2025, Luke's lightsaber beat it in July 2026, and this sale beat it again."
+        },
+        {
+          "s": "Bidders kept the price close to what the experts expected.",
+          "a": false,
+          "why": "Experts expected over 1 million dollars, but bidders drove up the price to 4,875,000 dollars."
+        }
+      ]
+    },
     {
       "id": "japan-games-huts-evacuees-2026",
       "number": 295,
