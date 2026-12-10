@@ -2,6 +2,478 @@
   "updated": "2026-12-10",
   "stories": [
     {
+      "id": "forbes-takaichi-top-woman-2026",
+      "number": 301,
+      "headline": "Japan's leader tops Forbes list of powerful women",
+      "badge": "Politics",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n301-forbes-takaichi-top-woman-2026-flat.webp",
+      "position": "center 50%",
+      "sources": [
+        {
+          "title": "Takaichi named world's most powerful woman by Forbes (The Japan Times)",
+          "url": "https://www.japantimes.co.jp/news/2026/12/08/japan/politics/takaichi-forbes-most-powerful-woman/"
+        },
+        {
+          "title": "Forbes World's Most Powerful Women of 2026 (Forbes)",
+          "url": "https://www.forbes.com/lists/power-women/"
+        },
+        {
+          "title": "Japan PM Takaichi Tops Forbes' 2026 Most Powerful Women List (Nippon.com / Jiji Press)",
+          "url": "https://www.nippon.com/en/articles/-/58536"
+        },
+        {
+          "title": "Japan's PM Takaichi tops Forbes list of world's most powerful women (Free Malaysia Today / Kyodo)",
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/08/japan-s-pm-takaichi-tops-forbes-list-of-world-s-most-powerful-women"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Forbes, an American [[business magazine]], has named Japan's leader the world's most powerful woman. Its list of the world's 100 most powerful women for 2026 {{came out}} on December 7, 2026. The list is a [[ranking]], which puts people in order. Japan's leader {{came in}} third on the 2025 list. She became Japan's first woman prime minister, or head of government, in October 2025. She often calls Britain's first woman prime minister a [[role model]], a person she {{looks up to}}.",
+          "verbs": [
+            {
+              "display": "came out",
+              "base": "come out",
+              "correct": "To be published or made public",
+              "wrong": "To be closed for repairs",
+              "correctFirst": true,
+              "why": "A new phone comes out every fall. Her new book comes out in March. Forbes' list of the world's 100 most powerful women came out on December 7, 2026."
+            },
+            {
+              "display": "came in",
+              "base": "come in",
+              "correct": "To reach a certain place in a ranking",
+              "wrong": "To choose the order of a ranking",
+              "correctFirst": false,
+              "why": "Our team usually comes in second at the spelling bee. The fastest runner comes in first. Japan's leader came in third on the 2025 list."
+            },
+            {
+              "display": "looks up to",
+              "base": "look up to",
+              "correct": "To admire and respect someone",
+              "wrong": "To hire someone as a worker",
+              "correctFirst": true,
+              "why": "Many kids look up to their older brothers and sisters. Young players look up to the team captain. Japan's leader often calls Britain's first woman prime minister a role model, a person she looks up to."
+            }
+          ]
+        },
+        {
+          "text": "The head of the European Union's [[executive body]], the group that runs the union's [[daily work]], is second. She was first on the 2025 list. Italy's prime minister is third, and Mexico's president {{rounds out}} the top four. The top leaders of large American companies {{make up}} the rest of the top 10. Their [[firms]] are in finance, technology and other industries.",
+          "verbs": [
+            {
+              "display": "rounds out",
+              "base": "round out",
+              "correct": "To complete a group or list",
+              "wrong": "To shorten a group or list",
+              "correctFirst": false,
+              "why": "A short dessert rounds out the meal. A new drummer rounds out the band. Mexico's president rounds out the top four."
+            },
+            {
+              "display": "make up",
+              "base": "make up",
+              "correct": "To form a group or part of it",
+              "wrong": "To name the winner of a prize",
+              "correctFirst": true,
+              "why": "Women make up half of the class. Small towns make up most of the state. The top leaders of large American companies make up the rest of the top 10."
+            }
+          ]
+        },
+        {
+          "text": "Forbes {{puts together}} the list using four [[measures]]: money, [[media attention]], [[impact]] and [[areas of influence]]. For political leaders, it also {{factors in}} the size of each country's economy and population. The magazine {{singled out}} the Japanese leader's plan for Japan's economy, which has [[artificial intelligence]] and [[computer chips]] at its center. Her party also won a [[landslide]], a win by a very large [[margin]], in February 2026. That vote was an [[early election]], held before the usual time.",
+          "verbs": [
+            {
+              "display": "puts together",
+              "base": "put together",
+              "correct": "To prepare by collecting information",
+              "wrong": "To give something a new name",
+              "correctFirst": false,
+              "why": "The coach puts together a list of the best players. My manager puts together a report every Friday. Forbes puts together the list using four measures."
+            },
+            {
+              "display": "factors in",
+              "base": "factor in",
+              "correct": "To include something when deciding",
+              "wrong": "To film something for television",
+              "correctFirst": true,
+              "why": "A smart shopper factors in the cost of shipping. Most families factor in school when they choose a home. For political leaders, Forbes also factors in the size of each country's economy and population."
+            },
+            {
+              "display": "singled out",
+              "base": "single out",
+              "correct": "To choose one thing for special notice",
+              "wrong": "To ask one person a question",
+              "correctFirst": false,
+              "why": "The teacher often singles out good work in class. Judges single out one dish for special praise. The magazine singled out the Japanese leader's plan for Japan's economy."
+            }
+          ]
+        },
+        {
+          "text": "Forbes also {{pointed out}} that artificial intelligence had a big effect on business, politics and [[culture]] in 2026. Several other [[well-known]] women {{stand out}} on the list. The singer Taylor Swift is number 23, and India's [[finance minister]] is number 25. The youngest woman on the list is 30, and she is already a [[billionaire]], a person with at least a billion dollars.",
+          "verbs": [
+            {
+              "display": "pointed out",
+              "base": "point out",
+              "correct": "To make people notice a fact",
+              "wrong": "To change a fact in a report",
+              "correctFirst": false,
+              "why": "Teachers point out mistakes in homework. Doctors often point out that sleep is important for good health. Forbes pointed out that artificial intelligence had a big effect on business, politics and culture in 2026."
+            },
+            {
+              "display": "stand out",
+              "base": "stand out",
+              "correct": "To be easy to notice",
+              "wrong": "To be chosen by voters",
+              "correctFirst": true,
+              "why": "Bright colors stand out in a crowd. Good resumes stand out to busy managers. Several other well-known women stand out on the list."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Come out",
+          "def": "To be published or made public",
+          "ipa": "/kʌm aʊt/",
+          "ex": [
+            "The new movie comes out on Friday.",
+            "When does the next issue of the magazine come out?",
+            "Her first album came out when she was 16."
+          ]
+        },
+        {
+          "verb": "Come in",
+          "def": "To reach a certain place in a ranking",
+          "ipa": "/kʌm ɪn/",
+          "ex": [
+            "She came in second in the race.",
+            "Our school came in last in the science fair.",
+            "Which horse came in first?"
+          ]
+        },
+        {
+          "verb": "Look up to",
+          "def": "To admire and respect someone",
+          "ipa": "/lʊk ʌp tu/",
+          "ex": [
+            "I have always looked up to my grandmother.",
+            "Many young doctors look up to her.",
+            "Who did you look up to as a child?"
+          ]
+        },
+        {
+          "verb": "Round out",
+          "def": "To complete a group or list",
+          "ipa": "/raʊnd aʊt/",
+          "ex": [
+            "A salad rounds out the dinner.",
+            "Two new players round out the team.",
+            "A trip to the beach rounded out our vacation."
+          ]
+        },
+        {
+          "verb": "Make up",
+          "def": "To form a group or part of it",
+          "ipa": "/meɪk ʌp/",
+          "ex": [
+            "Students make up most of the town in the fall.",
+            "Older workers make up a large part of the staff.",
+            "Nurses make up the biggest group at the hospital."
+          ]
+        },
+        {
+          "verb": "Put together",
+          "def": "To prepare by collecting information",
+          "ipa": "/pʊt təˈɡɛðər/",
+          "ex": [
+            "Can you put together a list of guests?",
+            "She put together a short video for the party.",
+            "The city put together a plan for the new park."
+          ]
+        },
+        {
+          "verb": "Factor in",
+          "def": "To include something when deciding",
+          "ipa": "/ˈfæktər ɪn/",
+          "ex": [
+            "Don't forget to factor in the tip.",
+            "We factored in traffic and left early.",
+            "The bank factors in your income before it gives you a loan."
+          ]
+        },
+        {
+          "verb": "Single out",
+          "def": "To choose one thing for special notice",
+          "ipa": "/ˈsɪŋɡəl aʊt/",
+          "ex": [
+            "The boss singled out two workers for extra praise.",
+            "The report singles out the city's bus service.",
+            "The judges singled out her painting."
+          ]
+        },
+        {
+          "verb": "Point out",
+          "def": "To make people notice a fact",
+          "ipa": "/pɔɪnt aʊt/",
+          "ex": [
+            "She pointed out a mistake in my email.",
+            "He pointed out that the store closes early on Sundays.",
+            "Can you point out the problem with this plan?"
+          ]
+        },
+        {
+          "verb": "Stand out",
+          "def": "To be easy to notice",
+          "ipa": "/stænd aʊt/",
+          "ex": [
+            "Her red coat stands out in the photo.",
+            "One student really stands out in my class.",
+            "Your work needs to stand out to get the job."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "business magazine",
+          "def": "A magazine with news about companies and money",
+          "ipa": "/ˈbɪznəs ˌmæɡəˈzin/",
+          "ex": [
+            "My father reads a business magazine on the train.",
+            "The business magazine wrote about a new coffee chain.",
+            "She got a job at a business magazine in New York."
+          ]
+        },
+        {
+          "word": "ranking",
+          "def": "A list that puts people or things in order",
+          "ipa": "/ˈræŋkɪŋ/",
+          "ex": [
+            "Our school is fifth in the state ranking.",
+            "The magazine prints a ranking of the best cities each May.",
+            "Fans argue about the team ranking every week."
+          ]
+        },
+        {
+          "word": "role model",
+          "def": "A person others try to be like",
+          "ipa": "/roʊl ˈmɑdəl/",
+          "ex": [
+            "My aunt is a great role model for me.",
+            "Coaches should be good role models.",
+            "He wants to be a role model for his little brother."
+          ]
+        },
+        {
+          "word": "executive body",
+          "def": "A group that runs the daily work of a government or group",
+          "ipa": "/ɪɡˈzɛkjətɪv ˈbɑdi/",
+          "ex": [
+            "The club's executive body meets once a month.",
+            "The executive body of the union made the final choice.",
+            "Each state has its own executive body."
+          ]
+        },
+        {
+          "word": "daily work",
+          "def": "The jobs that must be done every day",
+          "ipa": "/ˈdeɪli wɝk/",
+          "ex": [
+            "Email is a big part of my daily work.",
+            "Nurses do a lot of daily work that patients never see.",
+            "The new software makes our daily work faster."
+          ]
+        },
+        {
+          "word": "firms",
+          "def": "Businesses or companies",
+          "ipa": "/fɝmz/",
+          "ex": [
+            "Many law firms are in the city center.",
+            "Small firms often have fewer than 20 workers.",
+            "Two big firms want to buy the factory."
+          ]
+        },
+        {
+          "word": "measures",
+          "def": "Ways to judge the size or value of something",
+          "ipa": "/ˈmɛʒərz/",
+          "ex": [
+            "Test scores are only one of the measures of a good school.",
+            "Doctors use several measures of health.",
+            "Sales and profits are common measures of success."
+          ]
+        },
+        {
+          "word": "media attention",
+          "def": "Interest from newspapers, TV and websites",
+          "ipa": "/ˈmidiə əˈtɛnʃən/",
+          "ex": [
+            "The small town got a lot of media attention after the storm.",
+            "The actor does not like media attention.",
+            "Her new song is getting plenty of media attention."
+          ]
+        },
+        {
+          "word": "impact",
+          "def": "A strong effect on something or someone",
+          "ipa": "/ˈɪmpækt/",
+          "ex": [
+            "The new road had a big impact on local stores.",
+            "Good teachers have a real impact on students.",
+            "Rain had little impact on the game."
+          ]
+        },
+        {
+          "word": "areas of influence",
+          "def": "Parts of life where a person has power",
+          "ipa": "/ˈɛriəz əv ˈɪnfluəns/",
+          "ex": [
+            "Her areas of influence include sports and fashion.",
+            "Health and schools are his main areas of influence.",
+            "The mayor's areas of influence grew after the vote."
+          ]
+        },
+        {
+          "word": "computer chips",
+          "def": "Very small parts that make computers and phones work",
+          "ipa": "/kəmˈpjutər tʃɪps/",
+          "ex": [
+            "Every phone has several computer chips inside it.",
+            "The factory makes computer chips for cars.",
+            "Computer chips are getting smaller and faster."
+          ]
+        },
+        {
+          "word": "landslide",
+          "def": "A very easy win in an election",
+          "ipa": "/ˈlændˌslaɪd/",
+          "ex": [
+            "The mayor won by a landslide.",
+            "Nobody expected a landslide in such a close race.",
+            "The vote for class president was a landslide."
+          ]
+        },
+        {
+          "word": "margin",
+          "def": "The amount by which one side wins",
+          "ipa": "/ˈmɑrdʒən/",
+          "ex": [
+            "Our team won by a small margin.",
+            "She won the race by a margin of two seconds.",
+            "The bill passed by a wide margin."
+          ]
+        },
+        {
+          "word": "artificial intelligence",
+          "def": "Computer programs that can do tasks that need human thinking",
+          "ipa": "/ˌɑrtəˈfɪʃəl ɪnˈtɛlədʒəns/",
+          "ex": [
+            "Artificial intelligence can write short emails and reports.",
+            "Many companies use artificial intelligence to answer emails.",
+            "Our school teaches a class about artificial intelligence."
+          ]
+        },
+        {
+          "word": "early election",
+          "def": "A vote held before the usual date",
+          "ipa": "/ˈɝli ɪˈlɛkʃən/",
+          "ex": [
+            "The leader called an early election in the spring.",
+            "Many voters were surprised by the early election.",
+            "An early election gives parties little time to prepare."
+          ]
+        },
+        {
+          "word": "culture",
+          "def": "Art, music, movies and the ideas people share",
+          "ipa": "/ˈkʌltʃər/",
+          "ex": [
+            "New York is a great city for art and culture.",
+            "Music is a big part of our culture.",
+            "Social media has changed popular culture."
+          ]
+        },
+        {
+          "word": "finance minister",
+          "def": "The government leader in charge of a country's money",
+          "ipa": "/ˈfaɪnæns ˈmɪnəstər/",
+          "ex": [
+            "The finance minister talked about taxes on TV.",
+            "The new finance minister wants to cut spending.",
+            "Reporters asked the finance minister about prices."
+          ]
+        },
+        {
+          "word": "billionaire",
+          "def": "A person who has at least a billion dollars",
+          "ipa": "/ˌbɪljəˈnɛr/",
+          "ex": [
+            "The billionaire gave money to build a new hospital.",
+            "He started a small store and became a billionaire.",
+            "Very few people in the world are billionaires."
+          ]
+        },
+        {
+          "word": "well-known",
+          "def": "Known by many people",
+          "ipa": "/ˌwɛlˈnoʊn/",
+          "ex": [
+            "She is a well-known writer in Canada.",
+            "It is a well-known restaurant with great pizza.",
+            "A well-known actor lives on our street."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "Japan's first woman prime minister is at the top of the new Forbes list of powerful women. The magazine noted her plan for computer chips and her party's huge win in February 2026.",
+          "a": true,
+          "why": "Forbes ranked her first for 2026. It singled out her plan for artificial intelligence and chips and noted her party's landslide win."
+        },
+        {
+          "s": "Forbes ranked the leader of Japan first mainly because of her personal wealth. The yearly list judges women only by how much money they have, so business leaders fill the top places.",
+          "a": false,
+          "why": "Close, but Forbes uses four measures, not only money. Women who lead governments hold the top four places, and business leaders come after them."
+        },
+        {
+          "s": "Japan has chosen a woman to lead its government for the first time after a close race. She says she will raise pay for workers and spend more money on schools during her first year.",
+          "a": false,
+          "why": "This story is about a new Forbes ranking. Japan's prime minister is first on the magazine's 2026 list of powerful women."
+        }
+      ],
+      "tf": [
+        {
+          "s": "Japan's prime minister is first on the new Forbes list.",
+          "a": true,
+          "why": "The 2026 list came out on December 7, and Japan's leader is at the top of it."
+        },
+        {
+          "s": "Business leaders make up the whole top four of the list.",
+          "a": false,
+          "why": "Women who lead governments hold the top four places. American business leaders make up the rest of the top 10."
+        },
+        {
+          "s": "Mexico's president rounds out the top four.",
+          "a": true,
+          "why": "The leaders of the European Union's executive body and Italy are second and third, and Mexico's president is fourth."
+        },
+        {
+          "s": "Forbes puts together the list by counting only women's money.",
+          "a": false,
+          "why": "Forbes uses four measures: money, media attention, impact and areas of influence."
+        },
+        {
+          "s": "Forbes singled out the Japanese leader's plan for artificial intelligence and chips.",
+          "a": true,
+          "why": "Her plan for Japan's economy has artificial intelligence and computer chips at its center."
+        },
+        {
+          "s": "The Japanese leader's party lost the early election in February 2026.",
+          "a": false,
+          "why": "Forbes singled out her plan for the economy and noted her party's landslide win in that election."
+        }
+      ]
+    },
+    {
       "id": "china-robot-export-rules-2026",
       "number": 300,
       "headline": "China sets new export rules for advanced robots",
