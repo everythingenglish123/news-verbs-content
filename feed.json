@@ -2,6 +2,516 @@
   "updated": "2026-12-10",
   "stories": [
     {
+      "id": "china-robot-export-rules-2026",
+      "number": 300,
+      "headline": "China sets new export rules for advanced robots",
+      "badge": "Geopolitics",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n300-china-robot-export-rules-2026-flat.webp",
+      "position": "center 55%",
+      "sources": [
+        {
+          "title": "What to know as China tightens export controls on advanced robots, citing national security (AP, Newsday)",
+          "url": "https://www.newsday.com/business/china-robots-military-us-export-t26509"
+        },
+        {
+          "title": "China imposes export controls on certain robots, Unitree shares plunge (CNA)",
+          "url": "https://www.channelnewsasia.com/east-asia/china-imposes-export-controls-robots-unitree-shares-plunge-6598526"
+        },
+        {
+          "title": "China imposes export controls on robotics (The Robot Report)",
+          "url": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/"
+        },
+        {
+          "title": "China to Require Export Licenses for Some Humanoid Robots and Robotic Parts (WinBuzzer)",
+          "url": "https://winbuzzer.com/2026/12/01/china-to-require-export-licenses-for-some-robots-and-parts-xcxwbn/"
+        },
+        {
+          "title": "China restricts exports of humanoid robots, parts and software (heise online)",
+          "url": "https://www.heise.de/en/news/China-restricts-exports-of-humanoid-robots-parts-and-software-11545232.html"
+        },
+        {
+          "title": "Xpeng exec says China's legged robot export controls won't affect Iron, H2 2027 global deliveries intact (CnEVPost)",
+          "url": "https://cnevpost.com/2026/12/02/xpeng-china-legged-robot-export-controls-wont-affect-iron/"
+        },
+        {
+          "title": "Why Beijing wants a say in who buys its robots (Macau Daily Times)",
+          "url": "https://macaudailytimes.com.mo/why-beijing-wants-a-say-in-who-buys-its-robots.html"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "In August 2026, a Chinese company {{showed off}} dancing robots in Beijing. Its humanoid robots, [[machines]] shaped like people, can run, dance and even {{pull off}} [[martial arts]] moves. On November 30, China {{rolled out}} new rules for selling some [[advanced]] walking robots, parts and software [[abroad]]. Under the rules, planned to start on December 29, Chinese sellers would need an export license, the government's [[official permission]] to send something to another country.",
+          "verbs": [
+            {
+              "display": "showed off",
+              "base": "show off",
+              "correct": "To let people see something proudly",
+              "wrong": "To cancel something before it starts",
+              "correctFirst": true,
+              "why": "My neighbor often shows off his old cars. Parents love to show off pictures of their children. In August 2026, a Chinese company showed off dancing robots in Beijing."
+            },
+            {
+              "display": "pull off",
+              "base": "pull off",
+              "correct": "To manage to do something hard",
+              "wrong": "To make a rule against something",
+              "correctFirst": false,
+              "why": "Good skaters pull off difficult jumps. Our small team pulls off big projects every year. Its humanoid robots can run, dance and even pull off martial arts moves."
+            },
+            {
+              "display": "rolled out",
+              "base": "roll out",
+              "correct": "To introduce something new",
+              "wrong": "To borrow something for a day",
+              "correctFirst": true,
+              "why": "The bank rolls out a new app every few years. Car companies roll out new models every fall. On November 30, China rolled out new rules for selling some advanced walking robots, parts and software abroad."
+            }
+          ]
+        },
+        {
+          "text": "China said the rules protect [[national security]] because armies could use some of these machines. These robots have legs to {{get around}} on [[rough ground]]. The rules include four-legged robot dogs that are very heavy, fast or good at climbing. The rules are not a [[ban]]. They {{leave out}} most robots with two legs. One technology expert said many small robot dogs probably would not be [[affected]], so those sales could {{go ahead}} without a license.",
+          "verbs": [
+            {
+              "display": "get around",
+              "base": "get around",
+              "correct": "To move from place to place",
+              "wrong": "To send messages to a driver",
+              "correctFirst": false,
+              "why": "Many students get around by bike. My grandmother gets around well with her new cane. These robots have legs to get around on rough ground."
+            },
+            {
+              "display": "leave out",
+              "base": "leave out",
+              "correct": "To not include someone or something",
+              "wrong": "To change the name of something",
+              "correctFirst": true,
+              "why": "Some recipes leave out the salt. My son always leaves out the best part of a story. China's rules leave out most robots with two legs."
+            },
+            {
+              "display": "go ahead",
+              "base": "go ahead",
+              "correct": "To happen as planned",
+              "wrong": "To need extra workers",
+              "correctFirst": true,
+              "why": "Our picnics go ahead even in light rain. The meeting goes ahead every Monday, even without the boss. Sales of many small robot dogs could go ahead without a license."
+            }
+          ]
+        },
+        {
+          "text": "To get a license, sellers must {{turn in}} papers that show who will use the robot. The government said it would {{sign off on}} [[requests]] that follow the rules. If they have questions, [[customs officers]], who check goods at the [[border]], can {{hold up}} a [[shipment]]. On December 1, [[shares]] in the dancing robot company fell about 8 percent. It also sells robot dogs, and over 40 percent of its sales are abroad.",
+          "verbs": [
+            {
+              "display": "turn in",
+              "base": "turn in",
+              "correct": "To give papers to an office",
+              "wrong": "To sell papers to a buyer",
+              "correctFirst": false,
+              "why": "Workers turn in their time sheets on Fridays. She always turns in her tax forms early. To get a license, sellers must turn in papers that show who will use the robot."
+            },
+            {
+              "display": "sign off on",
+              "base": "sign off on",
+              "correct": "To officially approve something",
+              "wrong": "To copy something by mistake",
+              "correctFirst": true,
+              "why": "My manager signs off on all our vacation days. Two doctors sign off on each test result. The government said it would sign off on requests that follow the rules."
+            },
+            {
+              "display": "hold up",
+              "base": "hold up",
+              "correct": "To make something late",
+              "wrong": "To buy something cheaply",
+              "correctFirst": false,
+              "why": "Heavy snow often holds up the mail. Small mistakes hold up the whole project. Customs officers can hold up a shipment if they have questions."
+            }
+          ]
+        },
+        {
+          "text": "The U.S. and China are [[competing]] to lead in robot technology. In July 2026, the U.S. {{shut out}} many new models of foreign-made robots because of its security [[concerns]]. But many U.S. companies need Chinese parts to {{put together}} their robots, the head of one U.S. robot company said. A business [[adviser]] said China's rules could {{scare off}} some foreign [[customers]]. China announced the rules about two weeks before a planned meeting in Florida between the two presidents.",
+          "verbs": [
+            {
+              "display": "shut out",
+              "base": "shut out",
+              "correct": "To not allow something to enter",
+              "wrong": "To build many copies of something",
+              "correctFirst": false,
+              "why": "Some countries shut out cheap foreign steel. High taxes shut out many foreign cars. Because of security concerns, many new models of foreign-made robots were shut out of the American market in July 2026."
+            },
+            {
+              "display": "put together",
+              "base": "put together",
+              "correct": "To build something from parts",
+              "wrong": "To give something for free",
+              "correctFirst": true,
+              "why": "My dad puts together all our new furniture. Workers at this factory put together 50 bikes a day. Many American companies need Chinese parts to put together their robots."
+            },
+            {
+              "display": "scare off",
+              "base": "scare off",
+              "correct": "To make people too worried to buy",
+              "wrong": "To train people for a new job",
+              "correctFirst": false,
+              "why": "High prices scare off many shoppers. Bad reviews scare off new customers. A business adviser said China's rules could scare off some foreign customers."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Show off",
+          "def": "To let people see something proudly",
+          "ipa": "/ʃoʊ ɔf/",
+          "ex": [
+            "She showed off her new ring at lunch.",
+            "He couldn't wait to show off his garden.",
+            "The students showed off their science projects."
+          ]
+        },
+        {
+          "verb": "Pull off",
+          "def": "To manage to do something hard",
+          "ipa": "/pʊl ɔf/",
+          "ex": [
+            "The chef pulled off a perfect dinner for 200 people.",
+            "I can't believe you pulled off that trick.",
+            "It was a hard song, but the band pulled it off."
+          ]
+        },
+        {
+          "verb": "Roll out",
+          "def": "To introduce something new",
+          "ipa": "/roʊl aʊt/",
+          "ex": [
+            "The city rolled out a new bus card in March.",
+            "The school is rolling out a free lunch program.",
+            "The airline will roll out bigger seats next spring."
+          ]
+        },
+        {
+          "verb": "Get around",
+          "def": "To move from place to place",
+          "ipa": "/ɡɛt əˈraʊnd/",
+          "ex": [
+            "It's easy to get around by subway here.",
+            "He got around on crutches after the accident.",
+            "How do you get around without a car?"
+          ]
+        },
+        {
+          "verb": "Leave out",
+          "def": "To not include someone or something",
+          "ipa": "/liv aʊt/",
+          "ex": [
+            "You left out one name on the guest list.",
+            "The report left out some important facts.",
+            "Please don't leave out any details."
+          ]
+        },
+        {
+          "verb": "Go ahead",
+          "def": "To happen as planned",
+          "ipa": "/ɡoʊ əˈhɛd/",
+          "ex": [
+            "The concert went ahead after the storm passed.",
+            "The wedding will go ahead on Saturday.",
+            "Will the game go ahead in this weather?"
+          ]
+        },
+        {
+          "verb": "Turn in",
+          "def": "To give papers to an office",
+          "ipa": "/tɜrn ɪn/",
+          "ex": [
+            "I turned in my job application yesterday.",
+            "Please turn in the form by Friday.",
+            "He turned in his passport forms at the post office."
+          ]
+        },
+        {
+          "verb": "Sign off on",
+          "def": "To officially approve something",
+          "ipa": "/saɪn ɔf ɑn/",
+          "ex": [
+            "The mayor signed off on the new park.",
+            "Has your boss signed off on the budget?",
+            "The bank needs to sign off on our loan."
+          ]
+        },
+        {
+          "verb": "Hold up",
+          "def": "To make something late",
+          "ipa": "/hoʊld ʌp/",
+          "ex": [
+            "An accident held up traffic for two hours.",
+            "Bad weather held up our flight.",
+            "What is holding up the delivery?"
+          ]
+        },
+        {
+          "verb": "Shut out",
+          "def": "To not allow something to enter",
+          "ipa": "/ʃʌt aʊt/",
+          "ex": [
+            "The new law shut out cheap foreign clothes.",
+            "The country shut out some foreign goods.",
+            "Higher taxes could shut out foreign wine."
+          ]
+        },
+        {
+          "verb": "Put together",
+          "def": "To build something from parts",
+          "ipa": "/pʊt təˈɡɛðər/",
+          "ex": [
+            "It took three hours to put together the desk.",
+            "He put together a model plane.",
+            "Can you help me put this shelf together?"
+          ]
+        },
+        {
+          "verb": "Scare off",
+          "def": "To make people too worried to buy",
+          "ipa": "/skɛr ɔf/",
+          "ex": [
+            "The high rent scared off most renters.",
+            "News of the repairs scared off two buyers.",
+            "Don't scare off shoppers with extra fees."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "machines",
+          "def": "Tools with moving parts that do work",
+          "ipa": "/məˈʃinz/",
+          "ex": [
+            "The factory has 30 sewing machines.",
+            "Washing machines use a lot of water.",
+            "Old machines are often noisy."
+          ]
+        },
+        {
+          "word": "martial arts",
+          "def": "Fighting sports such as karate and kung fu",
+          "ipa": "/ˈmɑrʃəl ɑrts/",
+          "ex": [
+            "My daughter takes martial arts classes.",
+            "He watches martial arts movies.",
+            "Martial arts can help children stay fit."
+          ]
+        },
+        {
+          "word": "advanced",
+          "def": "Modern and able to do difficult things",
+          "ipa": "/ədˈvænst/",
+          "ex": [
+            "The hospital uses advanced equipment.",
+            "This phone has an advanced camera.",
+            "Advanced cars can park without a driver's help."
+          ]
+        },
+        {
+          "word": "official permission",
+          "def": "Approval from a government or person in charge",
+          "ipa": "/əˈfɪʃəl pərˈmɪʃən/",
+          "ex": [
+            "You need official permission to fish in this lake.",
+            "The school gave official permission for the trip.",
+            "We got official permission to film in the museum."
+          ]
+        },
+        {
+          "word": "abroad",
+          "def": "In or to another country",
+          "ipa": "/əˈbrɔd/",
+          "ex": [
+            "My brother studies abroad.",
+            "They travel abroad every summer.",
+            "She sends money to her family abroad."
+          ]
+        },
+        {
+          "word": "national security",
+          "def": "The safety of a country",
+          "ipa": "/ˈnæʃənəl sɪˈkjʊrəti/",
+          "ex": [
+            "The leaders met to discuss national security.",
+            "National security is a job for the army.",
+            "The report was secret because of national security."
+          ]
+        },
+        {
+          "word": "rough ground",
+          "def": "Land that is not smooth or flat",
+          "ipa": "/rʌf ɡraʊnd/",
+          "ex": [
+            "Wear boots to walk on rough ground.",
+            "The truck moved slowly over rough ground.",
+            "It is hard to push a stroller on rough ground."
+          ]
+        },
+        {
+          "word": "ban",
+          "def": "A rule that says something is not allowed",
+          "ipa": "/bæn/",
+          "ex": [
+            "The city has a ban on plastic bags.",
+            "The school put a ban on phones in class.",
+            "Many people support the smoking ban."
+          ]
+        },
+        {
+          "word": "affected",
+          "def": "Changed by something",
+          "ipa": "/əˈfɛktɪd/",
+          "ex": [
+            "Many flights were affected by the snow.",
+            "Our street was not affected by the flood.",
+            "Schools were affected by the power outage."
+          ]
+        },
+        {
+          "word": "requests",
+          "def": "Acts of asking for something",
+          "ipa": "/rɪˈkwɛsts/",
+          "ex": [
+            "The library gets many requests for new books.",
+            "Send your requests by email.",
+            "The hotel answers guests' requests quickly."
+          ]
+        },
+        {
+          "word": "customs officers",
+          "def": "Workers who check goods coming into or leaving a country",
+          "ipa": "/ˈkʌstəmz ˈɔfəsərz/",
+          "ex": [
+            "Two customs officers opened my suitcase.",
+            "The customs officers found fruit in her bag.",
+            "My aunt and uncle are customs officers at the airport."
+          ]
+        },
+        {
+          "word": "border",
+          "def": "The line between two countries",
+          "ipa": "/ˈbɔrdər/",
+          "ex": [
+            "We crossed the border by train.",
+            "There was a long line at the border.",
+            "They live near the Canadian border."
+          ]
+        },
+        {
+          "word": "shipment",
+          "def": "Goods that are sent together",
+          "ipa": "/ˈʃɪpmənt/",
+          "ex": [
+            "The store got a shipment of toys.",
+            "The shipment of shoes is late.",
+            "A shipment of fresh fruit arrives daily."
+          ]
+        },
+        {
+          "word": "shares",
+          "def": "Equal parts of a company that people can buy",
+          "ipa": "/ʃɛrz/",
+          "ex": [
+            "She bought shares in a small airline.",
+            "His shares went down in price.",
+            "Workers at the company own some shares."
+          ]
+        },
+        {
+          "word": "competing",
+          "def": "Trying to do better than others",
+          "ipa": "/kəmˈpitɪŋ/",
+          "ex": [
+            "Two stores are competing for customers.",
+            "Ten teams are competing for the cup.",
+            "The two brothers are always competing."
+          ]
+        },
+        {
+          "word": "concerns",
+          "def": "Worries about something",
+          "ipa": "/kənˈsɜrnz/",
+          "ex": [
+            "Parents have concerns about traffic near the school.",
+            "Tell your doctor about your concerns.",
+            "She has concerns about her new job."
+          ]
+        },
+        {
+          "word": "adviser",
+          "def": "A person who gives expert advice",
+          "ipa": "/ədˈvaɪzər/",
+          "ex": [
+            "My college adviser helped me choose classes.",
+            "She is an adviser to the mayor.",
+            "He works as a travel adviser."
+          ]
+        },
+        {
+          "word": "customers",
+          "def": "People or companies that buy things",
+          "ipa": "/ˈkʌstəmərz/",
+          "ex": [
+            "The shop has many loyal customers.",
+            "Customers can pay by phone.",
+            "Our customers like fast service."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "China announced that sellers will need a government license to send some advanced walking robots abroad. It says armies could use them, but most two-legged robots are not included.",
+          "a": true,
+          "why": "China rolled out a license system for certain legged robots, parts and software, and it gave national security as the reason."
+        },
+        {
+          "s": "China's government decided to stop all foreign sales of robots after armies used them in battle. Every type of walking machine, large or small, must now stay inside the country for safety.",
+          "a": false,
+          "why": "Close, but the rules are a license system and not a ban. They leave out most robots with two legs."
+        },
+        {
+          "s": "Engineers in Asia built a robot dog that can search broken buildings after a strong earthquake. Rescue teams hope the new machine will help them find people faster in dangerous places.",
+          "a": false,
+          "why": "This story is about new Chinese rules for robot sales. China rolled out a license system for some walking robots and parts."
+        }
+      ],
+      "tf": [
+        {
+          "s": "China rolled out new rules for selling some walking robots abroad.",
+          "a": true,
+          "why": "The rules are for certain robots that move on legs, along with some parts and software."
+        },
+        {
+          "s": "The new rules are a complete ban on robot exports.",
+          "a": false,
+          "why": "Sales can go ahead with a license, and some robots do not need one."
+        },
+        {
+          "s": "China said the rules protect national security.",
+          "a": true,
+          "why": "Some robots can get around on rough ground, and China said armies could use some of them."
+        },
+        {
+          "s": "The rules leave out most robots with two legs.",
+          "a": true,
+          "why": "They cover powerful four-legged robots, but most two-legged robots are not included."
+        },
+        {
+          "s": "Shares in the company known for dancing robots rose after the news.",
+          "a": false,
+          "why": "The shares fell after China rolled out the rules."
+        },
+        {
+          "s": "The U.S. also put limits on robots from other countries.",
+          "a": true,
+          "why": "The U.S. shut out many new models of foreign-made robots in July 2026 because of its security concerns."
+        }
+      ]
+    },
+    {
       "id": "nature-talks-deal-2026",
       "number": 299,
       "headline": "Nearly 200 countries agree on a new plan for nature",
