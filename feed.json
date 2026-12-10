@@ -1,6 +1,506 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "stories": [
+    {
+      "id": "nature-talks-deal-2026",
+      "number": 299,
+      "headline": "Nearly 200 countries agree on a new plan for nature",
+      "badge": "Geopolitics",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n299-nature-talks-deal-2026-flat.webp",
+      "position": "center 45%",
+      "sources": [
+        {
+          "title": "Global nature talks reach deal but money remains an issue (BBC News)",
+          "url": "https://www.bbc.co.uk/news/articles/cw1l32qyj8pqo"
+        },
+        {
+          "title": "UN nature summit approves two key agreements after marathon negotiations (France 24, AFP)",
+          "url": "https://www.france24.com/en/environment/20261030-un-nature-summit-approves-two-key-agreements-after-marathon-negotiations"
+        },
+        {
+          "title": "COP17: Developed countries 'fall far short' of UN targets for nature finance (Carbon Brief)",
+          "url": "https://www.carbonbrief.org/cop17-developed-countries-fall-far-short-of-un-targets-for-nature-finance"
+        },
+        {
+          "title": "Biodiversity Cop17 seems to be stalling. Is it time to reform the process? (The Guardian)",
+          "url": "https://www.theguardian.com/environment/2026/oct/30/biodiversity-cop17-process"
+        },
+        {
+          "title": "Global Wildlife Plummet 73% Since 1970 (BolNews)",
+          "url": "https://bolnews.com/trending/bluefin-tuna-return-to-british-waters-but-global-wildlife-populations-plummet-73-report-finds"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Nearly 200 countries have {{signed off on}} a new plan to protect nature. Their [[delegates]] met for almost two weeks in Armenia, a small country east of Turkey, at a UN meeting on [[biodiversity]], all the different kinds of plants and animals. The talks {{dragged on}} past their October 30, 2026 [[deadline]] and {{wrapped up}} hours later. An expert at a [[conservation group]] called the deal good news.",
+          "verbs": [
+            {
+              "display": "signed off on",
+              "base": "sign off on",
+              "correct": "To formally approve a plan",
+              "wrong": "To send a plan to experts",
+              "correctFirst": true,
+              "why": "The boss signs off on every new hire. The city council signs off on the budget each spring. Nearly 200 countries have signed off on a new plan to protect nature."
+            },
+            {
+              "display": "dragged on",
+              "base": "drag on",
+              "correct": "To last longer than expected",
+              "wrong": "To stop for a short break",
+              "correctFirst": false,
+              "why": "Some meetings drag on for hours. The winter often drags on into April. The talks dragged on past their October 30, 2026 deadline."
+            },
+            {
+              "display": "wrapped up",
+              "base": "wrap up",
+              "correct": "To finish a meeting or event",
+              "wrong": "To grow in the wild",
+              "correctFirst": true,
+              "why": "Our class wraps up at noon. The festival wraps up on Sunday night. The talks finally wrapped up hours after their deadline."
+            }
+          ]
+        },
+        {
+          "text": "In 2022, the same countries agreed on a plan to stop the loss of nature by 2030. One of its [[targets]] is to protect 30 percent of the world's land and seas. But the UN says only one of the targets is likely to be met. The new deal [[admits]] that countries are {{falling behind}} and asks them to {{step up}} their [[efforts]] against the causes of [[nature loss]].",
+          "verbs": [
+            {
+              "display": "falling behind",
+              "base": "fall behind",
+              "correct": "To make less progress than planned",
+              "wrong": "To lose a vote on a plan",
+              "correctFirst": false,
+              "why": "Students who miss class often fall behind. Our team falls behind when two people are sick. The new deal admits that countries are falling behind."
+            },
+            {
+              "display": "step up",
+              "base": "step up",
+              "correct": "To increase the amount of effort",
+              "wrong": "To give a job to someone new",
+              "correctFirst": true,
+              "why": "Stores step up their hiring before Christmas. The city steps up its work when snow is coming. The new deal asks countries to step up their efforts against the causes of nature loss."
+            }
+          ]
+        },
+        {
+          "text": "A lack of money is {{holding the work back}}. Experts [[estimate]] nature needs about 700 billion dollars more each year. New [[pledges]] {{added up to}} more than 1 billion dollars. [[Private donors]] {{chipped in}} a large part of that. A [[special fund]] asks companies that make money from plant and animal [[genetic information]] to pay. It was {{set up}} to raise billions of dollars a year, but only about 10,000 dollars had been promised when the talks began.",
+          "verbs": [
+            {
+              "display": "holding the work back",
+              "base": "hold back",
+              "correct": "To stop or delay progress",
+              "wrong": "To make a plan cost more",
+              "correctFirst": false,
+              "why": "Bad roads hold back trade in many places. A lack of sleep holds students back at school. A lack of money is holding the work back."
+            },
+            {
+              "display": "added up to",
+              "base": "add up to",
+              "correct": "To make a total of",
+              "wrong": "To be shared between",
+              "correctFirst": true,
+              "why": "Small costs add up to a lot of money. Her savings add up to 2,000 dollars. New pledges added up to more than 1 billion dollars."
+            },
+            {
+              "display": "chipped in",
+              "base": "chip in",
+              "correct": "To give part of the money",
+              "wrong": "To borrow part of the money",
+              "correctFirst": false,
+              "why": "Everyone chips in for the teacher's gift. My brothers and I chip in to pay for dinner. Private donors chipped in a large part of the money pledged at the meeting."
+            },
+            {
+              "display": "set up",
+              "base": "set up",
+              "correct": "To create a new fund",
+              "wrong": "To check how a fund works",
+              "correctFirst": true,
+              "why": "Many parents set up a savings account for their kids. The town sets up a fund to help families after a flood. The special fund was set up to raise billions of dollars a year."
+            }
+          ]
+        },
+        {
+          "text": "Countries [[made some progress]] on plans to {{cut back on}} [[harmful subsidies]], government payments to industries that damage nature. Governments still {{hand out}} this money. There is good news. According to the UN, countries have protected about 623 million acres of [[damaged land]], an area bigger than Greenland. Elephants, green sea turtles and tigers have {{bounced back}} in some places, the World Wildlife Fund reported on October 8, 2026. The head of a British wildlife group says many places show how to {{turn things around}}.",
+          "verbs": [
+            {
+              "display": "cut back on",
+              "base": "cut back on",
+              "correct": "To use or spend less of something",
+              "wrong": "To pay for something twice",
+              "correctFirst": false,
+              "why": "Many families cut back on meat when prices rise. Doctors tell patients to cut back on sugar. Countries made some progress on plans to cut back on harmful subsidies."
+            },
+            {
+              "display": "hand out",
+              "base": "hand out",
+              "correct": "To give money to many groups",
+              "wrong": "To lend money at low cost",
+              "correctFirst": true,
+              "why": "Some states hand out money to help farmers. The city hands out money to local sports clubs. Governments still hand out this money to industries that damage nature."
+            },
+            {
+              "display": "bounced back",
+              "base": "bounce back",
+              "correct": "To recover after a hard time",
+              "wrong": "To move to a new area",
+              "correctFirst": false,
+              "why": "Many forests bounce back after a fire. Most people bounce back quickly from a cold. Elephants, green sea turtles and tigers have bounced back in some places."
+            },
+            {
+              "display": "turn things around",
+              "base": "turn around",
+              "correct": "To make a bad situation better",
+              "wrong": "To hide a bad situation",
+              "correctFirst": true,
+              "why": "A new coach can turn a weak team around. Good managers turn struggling stores around. The head of a British wildlife group says many places show how to turn things around."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Sign off on",
+          "def": "To formally approve a plan",
+          "ipa": "/saɪn ɔf ɑn/",
+          "ex": [
+            "The manager has to sign off on my vacation days.",
+            "Did the doctor sign off on your return to work?",
+            "The school board signed off on the new class schedule."
+          ]
+        },
+        {
+          "verb": "Drag on",
+          "def": "To last longer than expected",
+          "ipa": "/dræɡ ɑn/",
+          "ex": [
+            "The movie dragged on for almost three hours.",
+            "His speech dragged on, and people started to leave.",
+            "The court case could drag on for months."
+          ]
+        },
+        {
+          "verb": "Wrap up",
+          "def": "To finish a meeting or event",
+          "ipa": "/ræp ʌp/",
+          "ex": [
+            "Let's wrap up this meeting by five o'clock.",
+            "The game wrapped up just before the rain started.",
+            "We wrapped up the party at midnight."
+          ]
+        },
+        {
+          "verb": "Fall behind",
+          "def": "To make less progress than planned",
+          "ipa": "/fɔl bɪˈhaɪnd/",
+          "ex": [
+            "I fell behind on my homework when I was sick.",
+            "The building work fell behind because of bad weather.",
+            "If you miss a class, it is easy to fall behind."
+          ]
+        },
+        {
+          "verb": "Step up",
+          "def": "To increase the amount of effort",
+          "ipa": "/stɛp ʌp/",
+          "ex": [
+            "Police stepped up their patrols after the robbery.",
+            "The hospital is stepping up its efforts to hire nurses.",
+            "We need to step up our training before the big game."
+          ]
+        },
+        {
+          "verb": "Hold back",
+          "def": "To stop or delay progress",
+          "ipa": "/hoʊld bæk/",
+          "ex": [
+            "High prices hold back many small businesses.",
+            "Slow internet held the project back for months.",
+            "Fear of failing can hold you back."
+          ]
+        },
+        {
+          "verb": "Add up to",
+          "def": "To make a total of",
+          "ipa": "/æd ʌp tu/",
+          "ex": [
+            "All those coffees add up to a lot of money each month.",
+            "Her small donations added up to 5,000 dollars.",
+            "The bills added up to more than we expected."
+          ]
+        },
+        {
+          "verb": "Chip in",
+          "def": "To give part of the money",
+          "ipa": "/tʃɪp ɪn/",
+          "ex": [
+            "Can you chip in five dollars for the pizza?",
+            "Neighbors chipped in to pay for a new park fence.",
+            "His parents chipped in for his first car."
+          ]
+        },
+        {
+          "verb": "Set up",
+          "def": "To create a new fund",
+          "ipa": "/sɛt ʌp/",
+          "ex": [
+            "The family set up a fund to pay her medical bills.",
+            "The town set up a fund to rebuild the old library.",
+            "He set up a small fund to help local kids."
+          ]
+        },
+        {
+          "verb": "Cut back on",
+          "def": "To use or spend less of something",
+          "ipa": "/kʌt bæk ɑn/",
+          "ex": [
+            "I'm trying to cut back on coffee.",
+            "The company cut back on travel to save money.",
+            "We cut back on heating to lower our bills."
+          ]
+        },
+        {
+          "verb": "Hand out",
+          "def": "To give money to many groups",
+          "ipa": "/hænd aʊt/",
+          "ex": [
+            "The state hands out grants to new businesses.",
+            "The charity hands out money to families in need.",
+            "The city handed out small payments to help shop owners."
+          ]
+        },
+        {
+          "verb": "Bounce back",
+          "def": "To recover after a hard time",
+          "ipa": "/baʊns bæk/",
+          "ex": [
+            "The economy bounced back after the crisis.",
+            "She bounced back quickly after her surgery.",
+            "Bee numbers can bounce back when farmers plant more flowers."
+          ]
+        },
+        {
+          "verb": "Turn around",
+          "def": "To make a bad situation better",
+          "ipa": "/tɜrn əˈraʊnd/",
+          "ex": [
+            "The new owner turned the old hotel around.",
+            "Can one good season turn the team around?",
+            "She turned her small business around in two years."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "delegates",
+          "def": "People chosen to speak and vote for a country or group at a meeting",
+          "ipa": "/ˈdɛləɡəts/",
+          "ex": [
+            "Each school sent two delegates to the student meeting.",
+            "The delegates voted late into the night.",
+            "Our union chose her as one of its delegates."
+          ]
+        },
+        {
+          "word": "biodiversity",
+          "def": "All the different kinds of plants and animals in a place",
+          "ipa": "/ˌbaɪoʊdaɪˈvɜrsəti/",
+          "ex": [
+            "Rain forests have very high biodiversity.",
+            "Farmers can help biodiversity by planting wildflowers.",
+            "The island's biodiversity attracts many scientists."
+          ]
+        },
+        {
+          "word": "deadline",
+          "def": "The time or day by which something must be done",
+          "ipa": "/ˈdɛdˌlaɪn/",
+          "ex": [
+            "The deadline for the report is Friday.",
+            "She finished her homework just before the deadline.",
+            "The tax deadline in the U.S. is in April."
+          ]
+        },
+        {
+          "word": "conservation group",
+          "def": "An organization that works to protect wild animals, plants and places",
+          "ipa": "/ˌkɑnsərˈveɪʃən ɡrup/",
+          "ex": [
+            "My aunt gives money to a conservation group every month.",
+            "A conservation group bought the forest to keep it safe.",
+            "He works for a conservation group that protects bees."
+          ]
+        },
+        {
+          "word": "targets",
+          "def": "Goals that people or groups try to reach",
+          "ipa": "/ˈtɑrɡəts/",
+          "ex": [
+            "The store set sales targets for December.",
+            "The city met its targets for clean water.",
+            "Our team missed two of its targets this year."
+          ]
+        },
+        {
+          "word": "admits",
+          "def": "Says that something is true, often something bad",
+          "ipa": "/ədˈmɪts/",
+          "ex": [
+            "He admits that he was wrong.",
+            "She often admits that she forgets birthdays.",
+            "The company admits that its prices are too high."
+          ]
+        },
+        {
+          "word": "efforts",
+          "def": "Hard work done to reach a goal",
+          "ipa": "/ˈɛfərts/",
+          "ex": [
+            "Thanks to her efforts, the park is clean again.",
+            "The town's efforts to save water are working.",
+            "Rescue efforts lasted all night."
+          ]
+        },
+        {
+          "word": "nature loss",
+          "def": "The harm or disappearance of plants, animals and wild places",
+          "ipa": "/ˈneɪtʃər lɔs/",
+          "ex": [
+            "New roads and towns can cause nature loss.",
+            "Scientists measure nature loss around the world.",
+            "Planting trees can help slow nature loss."
+          ]
+        },
+        {
+          "word": "estimate",
+          "def": "To guess an amount or number using the facts you have",
+          "ipa": "/ˈɛstəˌmeɪt/",
+          "ex": [
+            "Doctors estimate that the patient will stay a week.",
+            "We estimate the trip will cost 500 dollars.",
+            "Can you estimate how many people will come?"
+          ]
+        },
+        {
+          "word": "pledges",
+          "def": "Serious promises, often to give money",
+          "ipa": "/ˈplɛdʒɪz/",
+          "ex": [
+            "The school received pledges from many parents.",
+            "Pledges for the new library reached 2 million dollars.",
+            "Some pledges are never paid."
+          ]
+        },
+        {
+          "word": "Private donors",
+          "def": "People or groups, not governments, who give money",
+          "ipa": "/ˈpraɪvət ˈdoʊnərz/",
+          "ex": [
+            "Private donors paid for the new hospital wing.",
+            "The museum asked private donors for help.",
+            "Private donors keep the small theater open."
+          ]
+        },
+        {
+          "word": "special fund",
+          "def": "Money kept for one particular purpose",
+          "ipa": "/ˈspɛʃəl fʌnd/",
+          "ex": [
+            "The city has a special fund for road repairs.",
+            "Our club started a special fund for new uniforms.",
+            "The school used a special fund to buy computers."
+          ]
+        },
+        {
+          "word": "genetic information",
+          "def": "The details in a living thing's cells that pass from parents to young",
+          "ipa": "/dʒəˈnɛtɪk ˌɪnfərˈmeɪʃən/",
+          "ex": [
+            "Scientists study the genetic information of rare plants.",
+            "Your genetic information can show family links.",
+            "Some companies sell tests that read genetic information."
+          ]
+        },
+        {
+          "word": "made some progress",
+          "def": "Moved a little closer to a goal",
+          "ipa": "/meɪd sʌm ˈprɑɡrɛs/",
+          "ex": [
+            "The students made some progress in math this month.",
+            "Doctors have made some progress against the disease.",
+            "We made some progress on cleaning the garage."
+          ]
+        },
+        {
+          "word": "harmful subsidies",
+          "def": "Government payments that support activities which cause damage",
+          "ipa": "/ˈhɑrmfəl ˈsʌbsədiz/",
+          "ex": [
+            "Some people want to end harmful subsidies for coal.",
+            "Experts say harmful subsidies hurt rivers and forests.",
+            "The report lists harmful subsidies in many countries."
+          ]
+        },
+        {
+          "word": "damaged land",
+          "def": "Ground that is in poor condition because of harm to it",
+          "ipa": "/ˈdæmɪdʒd lænd/",
+          "ex": [
+            "Volunteers planted trees on damaged land near the mine.",
+            "Floods left a lot of damaged land near the river.",
+            "It can take years for damaged land to grow crops again."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "Countries at a UN meeting in Armenia agreed on new steps to protect plants and animals. They admitted they are behind on their 2030 goals, and money remains the biggest problem.",
+          "a": true,
+          "why": "Nearly 200 countries signed off on a new plan. They admitted they are falling behind, and the money pledged is far below what nature needs."
+        },
+        {
+          "s": "Nearly 200 nations agreed on a plan and found most of the money nature needs by 2030. Governments promised the biggest share, so experts expect the 30 percent goal to be met.",
+          "a": false,
+          "why": "Close, but money is still the main problem. New pledges added up to more than 1 billion dollars, far below what nature needs, and the UN expects only one target to be met."
+        },
+        {
+          "s": "A new report says tigers and elephants are disappearing faster than ever in Asia and Africa. Scientists are asking governments to ban hunting and build safe areas for wildlife.",
+          "a": false,
+          "why": "This is about a UN deal on nature. Elephants, green sea turtles and tigers have bounced back in some places."
+        }
+      ],
+      "tf": [
+        {
+          "s": "Nearly 200 countries signed off on a new plan to protect nature.",
+          "a": true,
+          "why": "Their delegates met for almost two weeks in Armenia and agreed on the plan hours after the October 30, 2026 deadline."
+        },
+        {
+          "s": "The countries said they are well ahead of their 2030 nature goals.",
+          "a": false,
+          "why": "They admitted that they are falling behind. The UN says the world is likely to reach only one of the targets."
+        },
+        {
+          "s": "Governments have stopped paying subsidies to industries that hurt nature.",
+          "a": false,
+          "why": "Governments still hand out this money to industries that damage nature."
+        },
+        {
+          "s": "A lack of money is holding back the work to protect nature.",
+          "a": true,
+          "why": "Experts say the world needs about 700 billion dollars more each year, and new pledges added up to more than 1 billion, far below that."
+        },
+        {
+          "s": "Elephants, green sea turtles and tigers have bounced back in some places.",
+          "a": true,
+          "why": "The World Wildlife Fund shared this good news in a report on October 8, 2026."
+        },
+        {
+          "s": "Companies paid large amounts of money into a special fund for nature.",
+          "a": false,
+          "why": "The fund was set up to raise billions of dollars a year, but only about 10,000 dollars had been promised when the talks began."
+        }
+      ]
+    },
     {
       "id": "tesla-spacex-merger-off-2026",
       "number": 298,
