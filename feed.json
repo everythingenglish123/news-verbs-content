@@ -1,6 +1,462 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "stories": [
+    {
+      "id": "mars-rock-sahara-2026",
+      "number": 302,
+      "headline": "A Sahara rock is one of the oldest pieces of Mars",
+      "badge": "Science",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n302-mars-rock-sahara-2026-flat.webp",
+      "position": "center 60%",
+      "sources": [
+        {
+          "title": "Meteorite found in the Sahara shows what Mars was like 4.1 billion years ago (CNN)",
+          "url": "https://www.cnn.com/2026/11/06/science/mars-meteorite-sahara-teghaza-discovery"
+        },
+        {
+          "title": "Ancient Mars Meteorite From the Sahara Is Over 4 Billion Years Old (Gizmodo)",
+          "url": "https://gizmodo.com/scientists-thought-this-was-an-ordinary-mars-meteorite-its-actually-one-of-the-oldest-ever-found-2000833930"
+        },
+        {
+          "title": "Meteorite Found in Sahara is Piece of Mars at Least 4.1 Billion Years Old (Sci.News)",
+          "url": "https://sci.news/space/martian-meteorite-teghaza-001-15165.html"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "A [[rose-colored]] rock found in the Sahara is one of the oldest pieces of Mars ever discovered. [[Meteorite hunters]], people who search for rocks that have fallen from space, {{came across}} it in 2022. It was [[lying]] in the desert in northern Mali, a country in West Africa. A study published on October 29, 2026, in the journal Science shows that the rock {{goes back}} at least 4.1 billion years.",
+          "verbs": [
+            {
+              "display": "came across",
+              "base": "come across",
+              "correct": "To find something by chance",
+              "wrong": "To send something into space",
+              "correctFirst": true,
+              "why": "I often come across old photos when I clean my closet. Hikers sometimes come across snakes on this trail. In 2022, meteorite hunters came across the rose-colored rock in the Sahara."
+            },
+            {
+              "display": "goes back",
+              "base": "go back",
+              "correct": "To have existed since a past time",
+              "wrong": "To weigh a certain amount",
+              "correctFirst": false,
+              "why": "Our family farm goes back more than 100 years. This old church goes back to the 1600s. A new study shows that the rock goes back at least 4.1 billion years."
+            }
+          ]
+        },
+        {
+          "text": "Long ago, a large object from space crashed into Mars. The [[impact]] made a piece of the planet {{break off}} and fly into space. That piece then [[circled]] the sun, possibly for several million years. In the end, it fell to Earth and {{ended up}} in the desert. Today the rock is in eight pieces that {{add up to}} 798.5 grams, or 1.76 pounds.",
+          "verbs": [
+            {
+              "display": "break off",
+              "base": "break off",
+              "correct": "To come loose from a larger thing",
+              "wrong": "To melt from very great heat",
+              "correctFirst": true,
+              "why": "When you drop a cookie, a corner often breaks off. Pieces of ice break off the glacier every summer. A large object crashed into Mars and made a piece of the planet break off."
+            },
+            {
+              "display": "ended up",
+              "base": "end up",
+              "correct": "To finally be in a place",
+              "wrong": "To fly past a planet",
+              "correctFirst": false,
+              "why": "Lost socks often end up under the bed. Many students end up in the city where they go to college. The piece of Mars fell to Earth and ended up in the desert."
+            },
+            {
+              "display": "add up to",
+              "base": "add up to",
+              "correct": "To make a total of",
+              "wrong": "To lose weight over time",
+              "correctFirst": true,
+              "why": "My three part-time jobs add up to 40 hours a week. These two bills add up to 90 dollars. The eight pieces of the rock add up to 798.5 grams."
+            }
+          ]
+        },
+        {
+          "text": "The NASA scientist who led the study almost {{turned the sample down}}. It was first [[labeled]] as the most common type of Mars rock. That type is usually less than 600 million years old. Still, she agreed to {{look into}} it. She noticed tiny [[crystals]] that form when [[melted rock]] cools. She says they work like a [[time capsule]], because they help scientists {{find out}} exactly when a rock formed.",
+          "verbs": [
+            {
+              "display": "turned the sample down",
+              "base": "turn down",
+              "correct": "To say no to an offer",
+              "wrong": "To give a sample a name",
+              "correctFirst": false,
+              "why": "She often turns down extra work on the weekend. Some people turn down a job because the pay is too low. The NASA scientist who led the study almost turned the sample down."
+            },
+            {
+              "display": "look into",
+              "base": "look into",
+              "correct": "To study something carefully",
+              "wrong": "To show something to reporters",
+              "correctFirst": true,
+              "why": "The police look into every report of a stolen car. Good doctors look into the cause of a pain before they treat it. The NASA scientist still agreed to look into the sample."
+            },
+            {
+              "display": "find out",
+              "base": "find out",
+              "correct": "To learn a fact by checking",
+              "wrong": "To keep something safe",
+              "correctFirst": false,
+              "why": "Students find out their grades online. A blood test helps doctors find out what is wrong. Tiny crystals help scientists find out exactly when a rock formed."
+            }
+          ]
+        },
+        {
+          "text": "An outside expert at Imperial College London says the rock is older than any rock from Earth itself. The rock also {{stands out}} because of its [[unusual mix]] of minerals. It comes from a part of Mars' [[crust]], the planet's [[outer layer]], that scientists have never [[sampled]] before. The team {{picked out}} 13 places on Mars where the rock may have come from, based on its [[chemistry]]. [[Signs]] in the minerals suggest that water changed the rock very early in Mars' history. The [[lead scientist]] still has questions, and she hopes to {{clear them up}}.",
+          "verbs": [
+            {
+              "display": "stands out",
+              "base": "stand out",
+              "correct": "To be easy to see as different",
+              "wrong": "To be too heavy to lift",
+              "correctFirst": false,
+              "why": "Her red coat stands out in a crowd of black coats. One loud voice often stands out in a quiet room. The rock stands out from other Mars rocks because of its unusual mix of minerals."
+            },
+            {
+              "display": "picked out",
+              "base": "pick out",
+              "correct": "To choose from a larger group",
+              "wrong": "To fly a small ship to a place",
+              "correctFirst": true,
+              "why": "My mother picks out the best apples at the store. Teachers pick out three students for the prize each year. The team picked out 13 places on Mars where the rock may have come from."
+            },
+            {
+              "display": "clear them up",
+              "base": "clear up",
+              "correct": "To find the answers to questions",
+              "wrong": "To write a science report",
+              "correctFirst": false,
+              "why": "A quick call to the bank clears up my questions about the bill. A good teacher clears up any confusion before a test. The lead scientist still has questions about the rock, and she hopes to clear them up."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Come across",
+          "def": "To find something by chance",
+          "ipa": "/kʌm əˈkrɔs/",
+          "ex": [
+            "I came across a twenty-dollar bill in an old coat.",
+            "We came across a nice little cafe on our walk.",
+            "If you come across my keys, please tell me."
+          ]
+        },
+        {
+          "verb": "Go back",
+          "def": "To have existed since a past time",
+          "ipa": "/ɡoʊ bæk/",
+          "ex": [
+            "This recipe goes back to my great-grandmother.",
+            "Their friendship goes back to high school.",
+            "The town's main bridge goes back almost 200 years."
+          ]
+        },
+        {
+          "verb": "Break off",
+          "def": "To come loose from a larger thing",
+          "ipa": "/breɪk ɔf/",
+          "ex": [
+            "A piece of my tooth broke off when I bit the candy.",
+            "The branch broke off in the strong wind.",
+            "Be careful, or the handle will break off."
+          ]
+        },
+        {
+          "verb": "End up",
+          "def": "To finally be in a place",
+          "ipa": "/ɛnd ʌp/",
+          "ex": [
+            "We took a wrong turn and ended up in the next town.",
+            "My lost phone ended up in the lost and found box.",
+            "Where did my glasses end up?"
+          ]
+        },
+        {
+          "verb": "Add up to",
+          "def": "To make a total of",
+          "ipa": "/æd ʌp tu/",
+          "ex": [
+            "The small payments added up to 500 dollars.",
+            "All the boxes add up to about 30 pounds.",
+            "Her trips to the gym add up to five hours a week."
+          ]
+        },
+        {
+          "verb": "Turn down",
+          "def": "To say no to an offer",
+          "ipa": "/tɜrn daʊn/",
+          "ex": [
+            "He turned down the job because it was too far away.",
+            "I had to turn down her invitation to dinner.",
+            "The bank turned down their request for a loan."
+          ]
+        },
+        {
+          "verb": "Look into",
+          "def": "To study something carefully",
+          "ipa": "/lʊk ˈɪntu/",
+          "ex": [
+            "The school will look into the problem with the buses.",
+            "Our manager promised to look into the mistake.",
+            "Can you look into why my bill is so high?"
+          ]
+        },
+        {
+          "verb": "Find out",
+          "def": "To learn a fact by checking",
+          "ipa": "/faɪnd aʊt/",
+          "ex": [
+            "I want to find out when the store opens.",
+            "She found out the test results on Monday.",
+            "Call the theater to find out if tickets are left."
+          ]
+        },
+        {
+          "verb": "Stand out",
+          "def": "To be easy to see as different",
+          "ipa": "/stænd aʊt/",
+          "ex": [
+            "Her bright yellow car really stands out on our street.",
+            "One painting stood out from all the others.",
+            "He wears a big hat so he stands out in photos."
+          ]
+        },
+        {
+          "verb": "Pick out",
+          "def": "To choose from a larger group",
+          "ipa": "/pɪk aʊt/",
+          "ex": [
+            "She picked out a blue dress for the party.",
+            "He picked out three books to take on the trip.",
+            "We picked out a small puppy at the shelter."
+          ]
+        },
+        {
+          "verb": "Clear up",
+          "def": "To find the answers to questions",
+          "ipa": "/klɪr ʌp/",
+          "ex": [
+            "The new rules cleared up a lot of questions.",
+            "Let's clear up these questions before we leave.",
+            "His email cleared up any questions about the date."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "rose-colored",
+          "def": "Having a soft pink color, like some roses",
+          "ipa": "/ˈroʊz ˌkʌlərd/",
+          "ex": [
+            "She wore a rose-colored scarf to the party.",
+            "The sky turned rose-colored at sunset.",
+            "They painted the baby's room a rose-colored shade."
+          ]
+        },
+        {
+          "word": "Meteorite hunters",
+          "def": "People who search the ground for rocks that fell from space",
+          "ipa": "/ˈmitiəˌraɪt ˈhʌntərz/",
+          "ex": [
+            "Meteorite hunters often search dry, flat deserts.",
+            "Some meteorite hunters sell what they find to museums.",
+            "The meteorite hunters walked for hours with metal tools."
+          ]
+        },
+        {
+          "word": "lying",
+          "def": "Resting flat on the ground or another surface",
+          "ipa": "/ˈlaɪɪŋ/",
+          "ex": [
+            "A wallet was lying on the sidewalk.",
+            "Leaves were lying all over the yard.",
+            "I found my book lying under the couch."
+          ]
+        },
+        {
+          "word": "impact",
+          "def": "The hard hit when one thing crashes into another",
+          "ipa": "/ˈɪmpækt/",
+          "ex": [
+            "The impact of the crash broke the car window.",
+            "The phone screen cracked on impact.",
+            "You could hear the impact from across the street."
+          ]
+        },
+        {
+          "word": "circled",
+          "def": "Moved around something in a curved path",
+          "ipa": "/ˈsɜrkəld/",
+          "ex": [
+            "The plane circled the airport before it landed.",
+            "A bird circled high above the field.",
+            "The boat circled the small island twice."
+          ]
+        },
+        {
+          "word": "labeled",
+          "def": "Named or described as a certain kind of thing",
+          "ipa": "/ˈleɪbəld/",
+          "ex": [
+            "The box was labeled as kitchen tools.",
+            "He was labeled a troublemaker in school.",
+            "The drink was labeled as sugar-free."
+          ]
+        },
+        {
+          "word": "crystals",
+          "def": "Small hard pieces with flat sides that form in nature",
+          "ipa": "/ˈkrɪstəlz/",
+          "ex": [
+            "Salt crystals formed on the edge of the glass.",
+            "The cave walls were covered in shiny crystals.",
+            "Sugar crystals stuck to my fingers."
+          ]
+        },
+        {
+          "word": "melted rock",
+          "def": "Rock that is so hot it has become liquid",
+          "ipa": "/ˈmɛltɪd rɑk/",
+          "ex": [
+            "A volcano pushes melted rock up from deep inside the Earth.",
+            "Melted rock turns hard again when it cools.",
+            "The museum shows a video of melted rock moving slowly."
+          ]
+        },
+        {
+          "word": "time capsule",
+          "def": "A container that keeps things so people can learn about the past later",
+          "ipa": "/taɪm ˈkæpsəl/",
+          "ex": [
+            "Our class buried a time capsule behind the school.",
+            "The old letters in the attic were like a time capsule.",
+            "We will open the time capsule in 20 years."
+          ]
+        },
+        {
+          "word": "unusual mix",
+          "def": "A combination of things that is rare or not expected",
+          "ipa": "/ʌnˈjuʒuəl mɪks/",
+          "ex": [
+            "The soup has an unusual mix of sweet and sour.",
+            "The class has an unusual mix of ages.",
+            "Her music is an unusual mix of jazz and country."
+          ]
+        },
+        {
+          "word": "crust",
+          "def": "The hard outer layer of a planet",
+          "ipa": "/krʌst/",
+          "ex": [
+            "The Earth's crust is thinner under the oceans.",
+            "Earthquakes happen when the crust moves.",
+            "Scientists drill into the crust to study old rock."
+          ]
+        },
+        {
+          "word": "outer layer",
+          "def": "The part on the outside that covers something",
+          "ipa": "/ˈaʊtər ˈleɪər/",
+          "ex": [
+            "The outer layer of an onion is dry and thin.",
+            "Remove the outer layer of the orange before you eat it.",
+            "The skin is the body's outer layer."
+          ]
+        },
+        {
+          "word": "sampled",
+          "def": "Took a small amount of something to test or study it",
+          "ipa": "/ˈsæmpəld/",
+          "ex": [
+            "The workers sampled the water from every well.",
+            "Doctors sampled her blood twice that week.",
+            "The team sampled soil from ten farms."
+          ]
+        },
+        {
+          "word": "chemistry",
+          "def": "The substances that something is made of and how they act",
+          "ipa": "/ˈkɛmɪstri/",
+          "ex": [
+            "The chemistry of the water changes after heavy rain.",
+            "Each soil has its own chemistry.",
+            "The lab tests the chemistry of the paint."
+          ]
+        },
+        {
+          "word": "Signs",
+          "def": "Things that show something exists or has happened",
+          "ipa": "/saɪnz/",
+          "ex": [
+            "Signs of a mouse were all over the kitchen.",
+            "Signs of rain appeared in the dark sky.",
+            "Signs of damage were clear on the roof."
+          ]
+        },
+        {
+          "word": "lead scientist",
+          "def": "The scientist who is in charge of a study or project",
+          "ipa": "/lid ˈsaɪəntɪst/",
+          "ex": [
+            "The lead scientist explained the results to reporters.",
+            "She became the lead scientist on the ocean project.",
+            "Ask the lead scientist before you change the test."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "A pink rock found in a desert in Mali is a piece of Mars at least 4.1 billion years old. Its age and rare minerals give scientists a look at the early crust and water of the planet.",
+          "a": true,
+          "why": "The rock goes back at least 4.1 billion years. It comes from a part of the crust never sampled before, and its minerals show signs of early water."
+        },
+        {
+          "s": "Scientists say a meteorite from the Sahara is one of the oldest pieces of Mars ever found. They believe it proves that small living things once lived in water on the young planet.",
+          "a": false,
+          "why": "Close, but the study only suggests that water changed the rock early in Mars' history. Nothing in it proves that life ever lived there."
+        },
+        {
+          "s": "A NASA rover on Mars has collected a fresh rock sample that may show signs of very old rivers. The agency hopes to return the sample to Earth for testing within the next ten years.",
+          "a": false,
+          "why": "This story is about an old Mars rock that meteorite hunters came across in the Sahara in 2022. Scientists studied it on Earth."
+        }
+      ],
+      "tf": [
+        {
+          "s": "Meteorite hunters came across the old Mars rock in the Sahara.",
+          "a": true,
+          "why": "Meteorite hunters found the rose-colored rock in the desert in northern Mali in 2022."
+        },
+        {
+          "s": "The lead scientist was excited to study the sample from the start.",
+          "a": false,
+          "why": "She almost turned the sample down, because it was first labeled as a common type of Mars rock."
+        },
+        {
+          "s": "The rock is younger than most Mars rocks found on Earth.",
+          "a": false,
+          "why": "It is one of the oldest pieces of Mars ever found. It goes back at least 4.1 billion years, but the most common type is usually less than 600 million years old."
+        },
+        {
+          "s": "Tiny crystals helped scientists find out how old the rock is.",
+          "a": true,
+          "why": "The crystals work like a time capsule. They show when a rock formed."
+        },
+        {
+          "s": "The rock stands out from other Mars rocks because of its minerals.",
+          "a": true,
+          "why": "It has an unusual mix of minerals and comes from a part of the crust that was never sampled before."
+        },
+        {
+          "s": "Signs in the rock suggest that water changed it very early on Mars.",
+          "a": true,
+          "why": "The rock goes back at least 4.1 billion years, and signs in its minerals suggest water changed it early in Mars' history."
+        }
+      ]
+    },
     {
       "id": "forbes-takaichi-top-woman-2026",
       "number": 301,
