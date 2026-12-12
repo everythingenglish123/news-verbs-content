@@ -1,6 +1,478 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "stories": [
+    {
+      "id": "pubmaxxing-wired-earphones-2026",
+      "number": 304,
+      "headline": "Wired earphones are making a comeback",
+      "badge": "Technology",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n304-pubmaxxing-wired-earphones-2026-flat.webp",
+      "position": "center 45%",
+      "sources": [
+        {
+          "title": "Wired headphone sales are exploding. What's with the Bluetooth backlash? (BBC News, republished by The Star)",
+          "url": "https://www.the-star.co.ke/news/2026-03-19-wired-headphone-sales-are-exploding-whats-with-the-bluetooth-backlash"
+        },
+        {
+          "title": "Bose's new wired earbuds have ANC, USB-C, lossless audio, and more. But why after 11 years? (Business Today, on the Bose press release of September 28, 2026)",
+          "url": "https://www.businesstoday.in/technology/news/story/bose-makes-a-wired-earbud-comeback-after-11-years-with-anc-usb-c-and-lossless-audio-558433-2026-09-29"
+        },
+        {
+          "title": "'There's definitely been a return to less technologically driven products': Bose president Raza Haider talks releasing $99 wired earbuds (TechRadar)",
+          "url": "https://www.techradar.com/audio/headphones/theres-definitely-been-a-return-to-less-technologically-driven-products-bose-president-raza-haider-talks-releasing-usd99-wired-earbuds-with-no-app-or-ai-and-why-theyre-only-here-because-his-daughter-thinks-theyre-cool"
+        },
+        {
+          "title": "Bose's new $99 earbuds make a surprisingly good case for going wired (SoundGuys)",
+          "url": "https://www.soundguys.com/bose-noise-canceling-wired-earbuds-launch-163816/"
+        },
+        {
+          "title": "'Pubmaxxing', Black Homes, and the Demise of Wireless Tech: This Is What Our Editors Are Talking About This Month (Livingetc)",
+          "url": "https://www.livingetc.com/features/zeitgeist-edit-oct-26"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Wired headphones are making a [[comeback]]. An American [[market research]] company found that their sales {{picked up}} in the second half of 2025, after five years of [[decline]]. Spending on wired headphones {{went up}} 20 percent in the first six weeks of 2026. The trend is part of a wider interest in [[retro]] products. People young and old are buying cassettes, old TVs and even typewriters again.",
+          "verbs": [
+            {
+              "display": "picked up",
+              "base": "pick up",
+              "correct": "To start to get better after a slow time",
+              "wrong": "To be checked again by the company",
+              "correctFirst": true,
+              "why": "Business at bakeries picks up before the holidays. Sales at toy stores pick up in December. An American market research company found that their sales picked up in the second half of 2025, after five years of decline."
+            },
+            {
+              "display": "went up",
+              "base": "go up",
+              "correct": "To become larger",
+              "wrong": "To be counted again",
+              "correctFirst": false,
+              "why": "The price of eggs goes up every year. The number of students in my class goes up each fall. Spending on wired headphones went up 20 percent in the first six weeks of 2026."
+            }
+          ]
+        },
+        {
+          "text": "Many buyers are {{moving away from}} [[wireless earbuds]]. Their batteries can {{run out}} at bad times. The tiny earbuds are easy to lose, and phones do not always [[pair]] with them. A film editor in Los Angeles said wireless listening always adds [[one extra step]]. An editor at a headphone review website said wired models often give better [[sound quality]] for the money. \"With a wire, you just {{plug in}} and it works,\" he said.",
+          "verbs": [
+            {
+              "display": "moving away from",
+              "base": "move away from",
+              "correct": "To slowly stop using something",
+              "wrong": "To complain about something",
+              "correctFirst": true,
+              "why": "Many people move away from heavy makeup as they get older. Some families move away from cable TV to streaming. Many buyers are moving away from wireless earbuds."
+            },
+            {
+              "display": "run out",
+              "base": "run out",
+              "correct": "To have no power left",
+              "wrong": "To get too hot to touch",
+              "correctFirst": false,
+              "why": "Phone batteries often run out during long movies. Cheap flashlight batteries run out after a few hours. Their batteries can run out at bad times."
+            },
+            {
+              "display": "plug in",
+              "base": "plug in",
+              "correct": "To connect a device with a cable",
+              "wrong": "To press a button to play music",
+              "correctFirst": true,
+              "why": "Most people plug in their phones before bed. Students plug in their laptops before class. \"With a wire, you just plug in and it works,\" he said."
+            }
+          ]
+        },
+        {
+          "text": "Bose, a large American audio company, has noticed the trend. On September 28, 2026, it {{brought back}} wired earbuds after 11 years. Its president {{came up with}} the idea while {{dropping his daughter off}} at college. She told him that students there all wore wired earbuds. The new pair has [[noise canceling]], but it needs no battery and no Bluetooth. It gets power from the phone through its [[cable]]. He told a technology website that the first [[preorders]] in the United States {{sold out}} within two days.",
+          "verbs": [
+            {
+              "display": "brought back",
+              "base": "bring back",
+              "correct": "To make or sell something again",
+              "wrong": "To lower the price of something",
+              "correctFirst": false,
+              "why": "Cafes bring back pumpkin cake every fall. Shoe companies often bring back old sneakers. On September 28, 2026, it brought back wired earbuds after 11 years."
+            },
+            {
+              "display": "came up with",
+              "base": "come up with",
+              "correct": "To think of a new idea",
+              "wrong": "To agree with an idea",
+              "correctFirst": true,
+              "why": "She comes up with great names for new products. Smart students come up with a plan before each test. Its president came up with the idea while dropping his daughter off at college."
+            },
+            {
+              "display": "dropping his daughter off",
+              "base": "drop off",
+              "correct": "To take someone to a place and leave",
+              "wrong": "To help someone pack for a move",
+              "correctFirst": false,
+              "why": "I drop my son off at school at eight. Taxi drivers drop travelers off at the train station. Its president came up with the idea while dropping his daughter off at college."
+            },
+            {
+              "display": "sold out",
+              "base": "sell out",
+              "correct": "To be all sold so none are left",
+              "wrong": "To be sent to the wrong place",
+              "correctFirst": true,
+              "why": "Concert tickets for big stars sell out in an hour. Popular new sneakers sell out in one day. He told a technology website that the first preorders in the United States sold out within two days."
+            }
+          ]
+        },
+        {
+          "text": "The earbuds {{came out}} in the United States and Europe on October 15, 2026. The wired look is {{catching on}} with young people. Wired [[earphones]] often {{show up}} in photos of [[celebrities]] and everyday people. A popular Instagram account shares photos of women wearing them. Bose's president sees a return to simpler, less [[high-tech]] products. He said people like a product that just works, with no [[app]] and no settings.",
+          "verbs": [
+            {
+              "display": "came out",
+              "base": "come out",
+              "correct": "To first become available to buy",
+              "wrong": "To be sent back to the factory",
+              "correctFirst": false,
+              "why": "Her new book comes out in May. Most new video games come out on a Friday. The earbuds came out in the United States and Europe on October 15, 2026."
+            },
+            {
+              "display": "catching on",
+              "base": "catch on",
+              "correct": "To become popular",
+              "wrong": "To become too expensive",
+              "correctFirst": true,
+              "why": "Short videos catch on very fast. New dances catch on quickly at schools. The wired look is catching on with young people."
+            },
+            {
+              "display": "show up",
+              "base": "show up",
+              "correct": "To appear or be seen",
+              "wrong": "To be sold at a low price",
+              "correctFirst": false,
+              "why": "His dog shows up in all of his photos. My name shows up first on the class list. Wired earphones often show up in photos of celebrities and everyday people."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Pick up",
+          "def": "To start to get better after a slow time",
+          "ipa": "/pɪk ʌp/",
+          "ex": [
+            "Business at the cafe picked up in the spring.",
+            "Sales usually pick up near the end of the year.",
+            "After a slow summer, things are picking up at the store."
+          ]
+        },
+        {
+          "verb": "Go up",
+          "def": "To become larger",
+          "ipa": "/ɡoʊ ʌp/",
+          "ex": [
+            "Our rent will go up next month.",
+            "Prices at the grocery store went up again.",
+            "The number of visitors goes up every summer."
+          ]
+        },
+        {
+          "verb": "Move away from",
+          "def": "To slowly stop using something",
+          "ipa": "/muv əˈweɪ frʌm/",
+          "ex": [
+            "Many schools are moving away from paper textbooks.",
+            "Our town is moving away from coal power.",
+            "I am moving away from fast food and cooking more."
+          ]
+        },
+        {
+          "verb": "Run out",
+          "def": "To have no power left",
+          "ipa": "/rʌn aʊt/",
+          "ex": [
+            "The flashlight batteries ran out in the middle of the night.",
+            "Charge your laptop before the battery runs out.",
+            "My watch stopped because the battery ran out."
+          ]
+        },
+        {
+          "verb": "Plug in",
+          "def": "To connect a device with a cable",
+          "ipa": "/plʌɡ ɪn/",
+          "ex": [
+            "Did you plug in the phone charger?",
+            "Plug in the speaker, and the music will start.",
+            "The TV won't work until you plug it in."
+          ]
+        },
+        {
+          "verb": "Bring back",
+          "def": "To make or sell something again",
+          "ipa": "/brɪŋ bæk/",
+          "ex": [
+            "The restaurant brought back its old menu.",
+            "Fans asked the network to bring back the show.",
+            "The toy company brought back a popular doll from the 1990s."
+          ]
+        },
+        {
+          "verb": "Come up with",
+          "def": "To think of a new idea",
+          "ipa": "/kʌm ʌp wɪð/",
+          "ex": [
+            "We need to come up with a better plan.",
+            "He came up with a funny story for the class.",
+            "Who came up with this idea?"
+          ]
+        },
+        {
+          "verb": "Drop off",
+          "def": "To take someone to a place and leave",
+          "ipa": "/drɑp ɔf/",
+          "ex": [
+            "My neighbor drops her kids off at school every morning.",
+            "Can you drop me off at the airport on Friday?",
+            "The bus dropped us off near the hotel."
+          ]
+        },
+        {
+          "verb": "Sell out",
+          "def": "To be all sold so none are left",
+          "ipa": "/sɛl aʊt/",
+          "ex": [
+            "The new phone sold out on the first day.",
+            "Tickets for the game sold out in minutes.",
+            "The cookies sold out before lunch."
+          ]
+        },
+        {
+          "verb": "Come out",
+          "def": "To first become available to buy",
+          "ipa": "/kʌm aʊt/",
+          "ex": [
+            "The new phone comes out next month.",
+            "When does the movie come out on DVD?",
+            "Her second album came out in June."
+          ]
+        },
+        {
+          "verb": "Catch on",
+          "def": "To become popular",
+          "ipa": "/kætʃ ɑn/",
+          "ex": [
+            "The new game caught on with kids all over the country.",
+            "Electric scooters caught on quickly in big cities.",
+            "I don't think that fashion will catch on."
+          ]
+        },
+        {
+          "verb": "Show up",
+          "def": "To appear or be seen",
+          "ipa": "/ʃoʊ ʌp/",
+          "ex": [
+            "Red sneakers show up in a lot of fashion photos.",
+            "The stain did not show up until the shirt was dry.",
+            "Your name shows up at the top of the list."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "comeback",
+          "def": "A return to being popular or successful",
+          "ipa": "/ˈkʌmˌbæk/",
+          "ex": [
+            "Vinyl records are making a comeback.",
+            "The old band made a big comeback last year.",
+            "Board games are having a comeback with families."
+          ]
+        },
+        {
+          "word": "market research",
+          "def": "The study of what people buy and why they buy it",
+          "ipa": "/ˈmɑrkət ˈrisərtʃ/",
+          "ex": [
+            "The company did market research before it opened a new store.",
+            "Market research showed that customers wanted smaller cars.",
+            "She got a job in market research after college."
+          ]
+        },
+        {
+          "word": "decline",
+          "def": "A slow fall in amount, quality or strength",
+          "ipa": "/dɪˈklaɪn/",
+          "ex": [
+            "The town saw a decline in visitors after the factory closed.",
+            "There has been a decline in the number of bees.",
+            "The company's sales are in decline."
+          ]
+        },
+        {
+          "word": "retro",
+          "def": "In the style of an earlier time",
+          "ipa": "/ˈrɛtroʊ/",
+          "ex": [
+            "She bought a retro radio for the kitchen.",
+            "The diner has retro chairs from the 1950s.",
+            "Retro sneakers are popular again."
+          ]
+        },
+        {
+          "word": "wireless earbuds",
+          "def": "Very small speakers for your ears with no cable",
+          "ipa": "/ˈwaɪərləs ˈɪrˌbʌdz/",
+          "ex": [
+            "I lost one of my wireless earbuds at the gym.",
+            "Wireless earbuds need to be charged often.",
+            "She got wireless earbuds for her birthday."
+          ]
+        },
+        {
+          "word": "pair",
+          "def": "To connect two devices so they work together without a wire",
+          "ipa": "/pɛr/",
+          "ex": [
+            "I can't pair my speaker with my new phone.",
+            "It took ten minutes to pair the earbuds with my laptop.",
+            "Pair the watch with your phone before you use it."
+          ]
+        },
+        {
+          "word": "one extra step",
+          "def": "One more thing you must do before something works",
+          "ipa": "/wʌn ˈɛkstrə stɛp/",
+          "ex": [
+            "Signing in every time is one extra step I don't need.",
+            "The new app adds one extra step when you pay.",
+            "Printing the ticket is one extra step, so I use my phone."
+          ]
+        },
+        {
+          "word": "sound quality",
+          "def": "How clear and good something sounds",
+          "ipa": "/saʊnd ˈkwɑləti/",
+          "ex": [
+            "The sound quality on this call is bad.",
+            "These speakers have great sound quality.",
+            "I paid more for better sound quality."
+          ]
+        },
+        {
+          "word": "noise canceling",
+          "def": "Technology that removes the sounds around you",
+          "ipa": "/nɔɪz ˈkænsəlɪŋ/",
+          "ex": [
+            "These headphones have noise canceling, so I can't hear the traffic.",
+            "Noise canceling helps me focus on a loud train.",
+            "Does your new pair have noise canceling?"
+          ]
+        },
+        {
+          "word": "cable",
+          "def": "A wire covered in plastic that connects devices",
+          "ipa": "/ˈkeɪbəl/",
+          "ex": [
+            "I need a longer cable for my laptop charger.",
+            "The TV cable is behind the couch.",
+            "Be careful not to trip over that cable."
+          ]
+        },
+        {
+          "word": "preorders",
+          "def": "Orders for a product before it is ready to ship",
+          "ipa": "/priˈɔrdərz/",
+          "ex": [
+            "The video game had a million preorders.",
+            "The bookstore is taking preorders for her new novel.",
+            "Preorders for the phone start on Monday."
+          ]
+        },
+        {
+          "word": "earphones",
+          "def": "Small speakers that you wear in or on your ears",
+          "ipa": "/ˈɪrˌfoʊnz/",
+          "ex": [
+            "I wear earphones on the bus so I don't bother anyone.",
+            "My earphones stopped working in one ear.",
+            "Please take your earphones off during class."
+          ]
+        },
+        {
+          "word": "celebrities",
+          "def": "Famous people, such as actors and singers",
+          "ipa": "/səˈlɛbrətiz/",
+          "ex": [
+            "Many celebrities came to the movie premiere.",
+            "She takes photos of celebrities for a magazine.",
+            "Some celebrities post a lot on social media."
+          ]
+        },
+        {
+          "word": "high-tech",
+          "def": "Using the newest and most advanced technology",
+          "ipa": "/ˈhaɪ ˈtɛk/",
+          "ex": [
+            "The hospital has a lot of high-tech equipment.",
+            "Their new car has a high-tech screen.",
+            "My grandmother does not like high-tech phones."
+          ]
+        },
+        {
+          "word": "app",
+          "def": "A program that you use on a phone or computer",
+          "ipa": "/æp/",
+          "ex": [
+            "I use an app to check the weather.",
+            "The bank has a new app for paying bills.",
+            "Download the app to order food from the restaurant."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "Sales of wired headphones are rising again because many buyers are tired of charging and pairing. Bose brought back a wired pair, and its first preorders in the U.S. sold out fast.",
+          "a": true,
+          "why": "Sales of wired headphones picked up after five years of decline. Bose brought back wired earbuds, and the first U.S. preorders sold out within two days."
+        },
+        {
+          "s": "A big audio company made new wired earbuds, and this started a trend for wired listening. Before that, most people were happy with wireless earbuds and saw no problem with them.",
+          "a": false,
+          "why": "Close, but sales of wired headphones picked up in 2025, before Bose brought back its earbuds. Bose noticed a trend that had already started."
+        },
+        {
+          "s": "A large phone maker plans to put the headphone jack back on its phones next year. It says many users asked for the change, and its new models will be in stores in the spring.",
+          "a": false,
+          "why": "Wired headphones are selling well again, and Bose brought back a wired pair. There is no news about a phone maker or a headphone jack."
+        }
+      ],
+      "tf": [
+        {
+          "s": "Many buyers are moving away from wireless earbuds.",
+          "a": true,
+          "why": "Many are tired of batteries that run out and earbuds that do not pair."
+        },
+        {
+          "s": "Sales of wired headphones fell after years of strong growth.",
+          "a": false,
+          "why": "Sales of wired headphones picked up after five years of decline."
+        },
+        {
+          "s": "Bose says its new wired earbuds need no battery and no Bluetooth.",
+          "a": true,
+          "why": "They get power from the phone, so you just plug them in and listen."
+        },
+        {
+          "s": "The new wired earbuds sold out quickly in the U.S.",
+          "a": true,
+          "why": "Bose's president said the first U.S. preorders sold out within two days."
+        },
+        {
+          "s": "The new Bose earbuds started the trend for wired headphones.",
+          "a": false,
+          "why": "Sales had already picked up in 2025, and then Bose brought back wired earbuds."
+        },
+        {
+          "s": "Young people think that wired earphones look old and uncool.",
+          "a": false,
+          "why": "The wired look is catching on with young people, and it shows up in many photos."
+        }
+      ]
+    },
     {
       "id": "wall-street-23-hour-trading-2026",
       "number": 303,
@@ -935,6 +1407,10 @@
         {
           "title": "Japan's PM Takaichi tops Forbes list of world's most powerful women (Free Malaysia Today / Kyodo)",
           "url": "https://www.freemalaysiatoday.com/category/world/2026/12/08/japan-s-pm-takaichi-tops-forbes-list-of-world-s-most-powerful-women"
+        },
+        {
+          "title": "The World’s 100 Most Powerful Women 2026 (video, Forbes)",
+          "url": "https://www.youtube.com/watch?v=uelZdUxx3pA"
         }
       ],
       "chunks": [
@@ -2413,6 +2889,10 @@
         {
           "title": "Tesla and SpaceX call off talks for history's biggest corporate merger (CNN Business)",
           "url": "https://www.cnn.com/2026/12/07/business/tesla-and-spacex-merger"
+        },
+        {
+          "title": "SpaceX and Tesla Call Off Talks for Blockbuster Merger (video, Bloomberg News)",
+          "url": "https://www.youtube.com/watch?v=MnNZz9Sg3RI"
         }
       ],
       "chunks": [
@@ -3289,6 +3769,10 @@
         {
           "title": "Darth Vader's lightsaber, used in Star Wars movies The Empire Strikes Back and Return of the Jedi, sells for nearly $5m (The Guardian)",
           "url": "https://www.theguardian.com/film/2026/nov/13/star-wars-darth-vader-lightsaber-sells-for-nearly-5m-auction"
+        },
+        {
+          "title": "Darth Vader’s ‘I Am Your Father’ Lightsaber Sells for Nearly $5M (video, TODAY)",
+          "url": "https://www.youtube.com/watch?v=Y7nK98UK-6Y"
         }
       ],
       "chunks": [
@@ -4207,6 +4691,10 @@
         {
           "title": "NASA unveils stunning \"first light\" images from the Roman Space Telescope. See the photos. (CBS News)",
           "url": "https://www.cbsnews.com/news/nasa-first-images-roman-space-telescope/"
+        },
+        {
+          "title": "NASA releases first breathtaking images from Roman Space Telescope (video, CBS Evening News)",
+          "url": "https://www.youtube.com/watch?v=lnmf8A5Kc1A"
         }
       ],
       "chunks": [
@@ -4677,6 +5165,10 @@
         {
           "title": "Renewed search for missing Flight MH370 comes up empty 12 years later as families press for answers (AP, via PBS News)",
           "url": "https://www.pbs.org/newshour/world/renewed-search-for-missing-flight-mh370-comes-up-empty-12-years-later-as-families-press-for-answers"
+        },
+        {
+          "title": "Search for missing flight MH370 resumes • FRANCE 24 English (video, FRANCE 24 English)",
+          "url": "https://www.youtube.com/watch?v=7ZK1ba-vbNM"
         }
       ],
       "chunks": [
@@ -6079,6 +6571,10 @@
         {
           "title": "The first month above 2C (The Climate Brink)",
           "url": "https://www.theclimatebrink.com/p/the-first-month-above-2c"
+        },
+        {
+          "title": "Average global temps breach 2°C benchmark for first time | ABC NEWS (video, ABC News (Australia))",
+          "url": "https://www.youtube.com/watch?v=5cqTEb0t0ng"
         }
       ],
       "chunks": [
@@ -6567,6 +7063,10 @@
         {
           "title": "Tech giants urge shift to post-quantum encryption after US gov't warning (Al Jazeera)",
           "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning"
+        },
+        {
+          "title": "Why the NSA and Big Tech are pushing for new encryption, and fast (video, Reuters)",
+          "url": "https://www.youtube.com/watch?v=BJJTJMeqWxk"
         }
       ],
       "chunks": [
@@ -7043,6 +7543,10 @@
         {
           "title": "World's fastest ocean liner is sunk to break another record: largest artificial reef (NPR)",
           "url": "https://www.npr.org/2026/11/11/nx-s1-6030853/ss-united-states-artificial-reef-sinking"
+        },
+        {
+          "title": "Historic ocean liner sunk to become artificial reef (video, ABC News)",
+          "url": "https://www.youtube.com/watch?v=bKGWT273SvA"
         }
       ],
       "chunks": [
@@ -7557,6 +8061,10 @@
         {
           "title": "'A seismic verdict': Former French president Nicolas Sarkozy sentenced to five years in prison (Euronews)",
           "url": "https://www.euronews.com/2026/11/30/france-appeal-court-says-sarkozy-guilty-in-libya-financing-case"
+        },
+        {
+          "title": "Paris court upholds Sarkozy’s 5-year prison sentence in Libya funding case • FRANCE 24 English (video, FRANCE 24 English)",
+          "url": "https://www.youtube.com/watch?v=jhj_9sNex1g"
         }
       ],
       "chunks": [
@@ -8037,6 +8545,10 @@
         {
           "title": "Amazon workers around the world plan strikes and protests on Black Friday and Cyber Monday (Engadget)",
           "url": "https://www.engadget.com/2329231/amazon-workers-plan-protests-on-black-friday-and-cyber-monday/"
+        },
+        {
+          "title": "Amazon workers rally for global labour strike across 20 countries (video, euronews)",
+          "url": "https://www.youtube.com/watch?v=rdV6WQU3IL8"
         }
       ],
       "chunks": [
@@ -8511,6 +9023,10 @@
         {
           "title": "Thai House unanimously passes long-awaited Clean Air Bill (The Thaiger)",
           "url": "https://thethaiger.com/news/national/thailand-passes-clean-air-bill"
+        },
+        {
+          "title": "Thailand passes clean air bill. Now what? (video, The Nation Thailand)",
+          "url": "https://www.youtube.com/watch?v=gPlcYBSEOcQ"
         }
       ],
       "chunks": [
@@ -9499,6 +10015,10 @@
         {
           "title": "Fed keeps interest rates unchanged, but two officials dissented in favor of a rate hike (CNN)",
           "url": "https://www.cnn.com/2026/10/28/business/live-news/federal-reserve-interest-rate-october"
+        },
+        {
+          "title": "Federal reserve holds interest rates steady despite high inflation (video, CBS News)",
+          "url": "https://www.youtube.com/watch?v=CDQ17Qp8VwA"
         }
       ],
       "chunks": [
@@ -9965,6 +10485,10 @@
         {
           "title": "No mention of denuclearization, Korean Peninsula in Kim's state visit to China (Korea JoongAng Daily)",
           "url": "https://www.koreajoongangdaily.com/korea/no-mention-of-denuclearization-korean-peninsula-in-kims-state-visit-to-china/13001464"
+        },
+        {
+          "title": "Red carpet rolled out for North Korea's Kim on first China state visit • FRANCE 24 English (video, FRANCE 24 English)",
+          "url": "https://www.youtube.com/watch?v=EgkUt7Pu_Hc"
         }
       ],
       "chunks": [
@@ -10443,6 +10967,10 @@
         {
           "title": "Buffett's big bet on Japan trading companies helped launch world-beating Nikkei rally (CNA)",
           "url": "https://www.channelnewsasia.com/business/buffett-big-bet-japan-trading-companies-nikkei-rally-6597881"
+        },
+        {
+          "title": "Billionaire investor Warren Buffett dies at 96 (video, NBC News)",
+          "url": "https://www.youtube.com/watch?v=d7jM7xUGqKw"
         }
       ],
       "chunks": [
@@ -10965,6 +11493,10 @@
         {
           "title": "The $1.4 billion Beatle: How Paul McCartney became the world's third-richest musician (Forbes)",
           "url": "https://www.forbes.com.au/?p=213766"
+        },
+        {
+          "title": "How Paul McCartney Became The World’s Third-Richest Musician (video, Forbes)",
+          "url": "https://www.youtube.com/watch?v=M7B7H3yAPu4"
         }
       ],
       "chunks": [
@@ -11439,6 +11971,10 @@
         {
           "title": "Rodrigo Duterte pleads not guilty in ICC trial (GMA News)",
           "url": "https://www.gmanetwork.com/news/topstories/nation/1011150/rodrigo-duterte-pleads-not-guilty-in-icc-trial/story/"
+        },
+        {
+          "title": "Ex-Philippine President Duterte goes on ICC trial for crimes against humanity. #BBCNews (video, BBC News)",
+          "url": "https://www.youtube.com/watch?v=SWFv0_jiTFI"
         }
       ],
       "chunks": [
@@ -11929,6 +12465,10 @@
         {
           "title": "Black Friday sales point to a strong holiday season for our favorite retail stocks (CNBC)",
           "url": "https://www.cnbc.com/investingclub/2026/11/30/black-friday-sales-point-to-strong-holiday-season-for-top-retail-stocks.html"
+        },
+        {
+          "title": "Black Friday online shopping breaks record as Americans spend more (video, NBC News)",
+          "url": "https://www.youtube.com/watch?v=Mk93cgAkRcs"
         }
       ],
       "chunks": [
@@ -13333,6 +13873,10 @@
         {
           "title": "Spain's conservative party wins, but will need far-right to govern (NPR)",
           "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives"
+        },
+        {
+          "title": "BREAKING: Spain's Sanchez concedes defeat as right-wing parties lead in snap election (video, Al Jazeera English)",
+          "url": "https://www.youtube.com/watch?v=DWkWeXKKAPI"
         }
       ],
       "chunks": [
@@ -13799,6 +14343,10 @@
         {
           "title": "Newport Beach fishermen find Royal Caribbean cruise ship employee treading water 20 miles off coast (CBS News Los Angeles)",
           "url": "https://www.cbsnews.com/losangeles/news/newport-beach-fishermen-find-man-treading-water-royal-caribbean-cruise-ship-employee/"
+        },
+        {
+          "title": "Fisherman rescue cruise ship pianist off shore (video, WRAL)",
+          "url": "https://www.youtube.com/watch?v=2oO99vVZjvY"
         }
       ],
       "chunks": [
@@ -14269,6 +14817,10 @@
         {
           "title": "Singapore looks to host foreign central banks' gold reserves (Bloomberg, via Free Malaysia Today)",
           "url": "https://www.freemalaysiatoday.com/category/business/2026/03/27/singapore-looks-to-host-foreign-central-banks-gold-reserves"
+        },
+        {
+          "title": "Singapore launches gold vaulting service, extends GST waiver to some gold services (video, CNA)",
+          "url": "https://www.youtube.com/watch?v=SZpis4W8cdc"
         }
       ],
       "chunks": [
@@ -14763,6 +15315,10 @@
         {
           "title": "Delhi world's most polluted major city on eve of Diwali, Swiss group says (Reuters, via U.S. News)",
           "url": "https://www.usnews.com/news/world/articles/2026-11-07/delhi-worlds-most-polluted-major-city-on-eve-of-diwali-swiss-group-says"
+        },
+        {
+          "title": "Air pollution so bad in Delhi it's as harmful as smoking a pack a day (video, Reuters)",
+          "url": "https://www.youtube.com/watch?v=A5DwlJAlk7M"
         }
       ],
       "chunks": [
@@ -15283,6 +15839,10 @@
         {
           "title": "'Let the site rest': Photos show collapse of northwest New Mexico rock formation (KRQE News 13)",
           "url": "https://www.krqe.com/news/new-mexico/let-the-site-rest-photos-show-collapse-of-northwest-new-mexico-rock-formation/"
+        },
+        {
+          "title": "‘Let the site rest’: Photos show collapse of northwest New Mexico rock formation (video, KRQE)",
+          "url": "https://www.youtube.com/watch?v=BX3UhPmF4mM"
         }
       ],
       "chunks": [
@@ -15759,6 +16319,10 @@
         {
           "title": "Signing of the Australia-Solomon Islands Treaty (Prime Minister of Australia)",
           "url": "https://www.pm.gov.au/media/signing-australia-solomon-islands-treaty"
+        },
+        {
+          "title": "Australia signs security pact with Solomon Islands in blow to China | ABC NEWS (video, ABC News (Australia))",
+          "url": "https://www.youtube.com/watch?v=J7RCYLlWA2M"
         }
       ],
       "chunks": [
@@ -16275,6 +16839,10 @@
         {
           "title": "Pakistani astronaut carries 'hopes of 250 million' on China space mission (AFP, on CNA)",
           "url": "https://www.channelnewsasia.com/east-asia/china-space-mission-pakistani-muhammad-zeeshan-ali-first-astronaut-6577831"
+        },
+        {
+          "title": "Pakistan's first astronaut joins China's space mission to Tiangong station (video, Al Jazeera English)",
+          "url": "https://www.youtube.com/watch?v=rNQ5bGXj2Mg"
         }
       ],
       "chunks": [
@@ -16725,6 +17293,10 @@
         {
           "title": "Malaysian Transport Minister Anthony Loke's resignation to take effect 'immediately' after court grants Najib house arrest (CNA)",
           "url": "https://www.channelnewsasia.com/asia/malaysia-transport-minister-anthony-loke-resignation-take-effect-immediately-najib-house-arrest-6538901"
+        },
+        {
+          "title": "Former Malaysia PM Najib Razak’s house arrest: What he can and can't do (video, CNA)",
+          "url": "https://www.youtube.com/watch?v=dexW986IA4E"
         }
       ],
       "chunks": [
@@ -17259,6 +17831,10 @@
         {
           "title": "Cambridge Dictionary pushes back on AI with 'human' as 2026 Word of the Year (Rappler)",
           "url": "https://www.rappler.com/technology/internet-culture/cambridge-dictionary-human-2026-word-year/"
+        },
+        {
+          "title": "Cambridge Dictionary names ‘human’ its 2026 Word of the Year (video, CBS19)",
+          "url": "https://www.youtube.com/watch?v=jadkb4cVFm0"
         }
       ],
       "chunks": [
@@ -17761,6 +18337,10 @@
         {
           "title": "Waymo pauses robotaxi rides on US freeways after California ban (CNA)",
           "url": "https://www.channelnewsasia.com/business/waymo-pauses-robotaxi-rides-us-freeways-after-california-ban-6560726"
+        },
+        {
+          "title": "Waymo suspends all driverless taxi rides on freeways after a ban in California (video, Associated Press)",
+          "url": "https://www.youtube.com/watch?v=WTO66m4LjrM"
         }
       ],
       "chunks": [
@@ -18235,6 +18815,10 @@
         {
           "title": "Australia's High Court hears bid to overturn under-16s social media ban (Al Jazeera)",
           "url": "https://www.aljazeera.com/news/2026/11/3/australias-high-court-hears-bid-to-overturn-under-16s-social-media-ban"
+        },
+        {
+          "title": "Teen social media ban faces first major legal challenge | ABC NEWS (video, ABC News (Australia))",
+          "url": "https://www.youtube.com/watch?v=_sRTXcsO-VU"
         }
       ],
       "chunks": [
@@ -18743,6 +19327,10 @@
         {
           "title": "The U.S. Tech Outage Wave, Explained (Foreign Policy)",
           "url": "https://foreignpolicy.com/2026/11/18/microsoft-outage-faa-apple-nsa-tech-banks-cause-ai-explainer/"
+        },
+        {
+          "title": "Major outages across airlines, finance and Big Tech raise questions in Washington (video, CBS Philadelphia)",
+          "url": "https://www.youtube.com/watch?v=F0FZV6RbqFA"
         }
       ],
       "chunks": [
@@ -20645,6 +21233,10 @@
         {
           "title": "Non-resident fare 1.8 times higher under Kyoto bus plan, in Japanese (Kumamoto Nichinichi Shimbun, from Kyodo News)",
           "url": "https://kumanichi.com/articles/2041790"
+        },
+        {
+          "title": "Kyoto to charge visitors more for city buses in overtourism push (video, Nippon Television News Japan)",
+          "url": "https://www.youtube.com/watch?v=kfNYoQmArMs"
         }
       ],
       "chunks": [
@@ -21115,6 +21707,10 @@
         {
           "title": "Nvidia reinstates Jensen Huang as CEO: Live updates (CNN Business)",
           "url": "https://www.cnn.com/2026/11/23/business/live-news/jensen-huang-reinstated-as-ceo-of-nvidia"
+        },
+        {
+          "title": "Nvidia reinstates Jensen Huang as CEO (video, ABC News)",
+          "url": "https://www.youtube.com/watch?v=eFFQzr5zySY"
         }
       ],
       "chunks": [
@@ -22591,6 +23187,10 @@
         {
           "title": "U.N. COP31 climate conference ends with no agreement after fossil fuel debate reaches standstill (CBS News)",
           "url": "https://www.cbsnews.com/news/un-cop31-climate-conference-ends-no-agreement-fossil-fuel-debate-standstill/"
+        },
+        {
+          "title": "COP31 ends without agreement as countries reject climate deal (video, Al Jazeera English)",
+          "url": "https://www.youtube.com/watch?v=pk_61JC0OXs"
         }
       ],
       "chunks": [
@@ -23993,6 +24593,10 @@
         {
           "title": "Man accused of sparking deadly Palisades Fire found guilty of arson (CNN)",
           "url": "https://www.cnn.com/2026/11/20/us/california-palisades-fire-trial-verdict"
+        },
+        {
+          "title": "California man found guilty of starting deadly Palisades Fire (video, NBC News)",
+          "url": "https://www.youtube.com/watch?v=QKyUjukmJGI"
         }
       ],
       "chunks": [
@@ -25919,6 +26523,10 @@
         {
           "title": "The Philippines wins Eurovision Asia 2026 (Eurovisionworld)",
           "url": "https://eurovisionworld.com/esc/philippines-wins-eurovision-asia-2026"
+        },
+        {
+          "title": "Philippines wins first Eurovision Asia song contest | ABC NEWS (video, ABC News (Australia))",
+          "url": "https://www.youtube.com/watch?v=EtcTF90MwpU"
         }
       ],
       "chunks": [
@@ -26383,6 +26991,10 @@
         {
           "title": "'Going hungry': Garment workers in Bangladesh say wages barely cover needs (Al Jazeera)",
           "url": "https://www.aljazeera.com/news/2026/11/3/going-hungry-garment-workers-in-bangladesh-say-wages-barely-cover-needs"
+        },
+        {
+          "title": "Bangladesh garment workers protest for higher wages as hundreds of factories shut (video, Al Jazeera English)",
+          "url": "https://www.youtube.com/watch?v=p1Kt7qyKIDo"
         }
       ],
       "chunks": [
@@ -27853,6 +28465,10 @@
         {
           "title": "U.S. Targets Remote Access to Advanced AI Chips in Overseas Data Centers (Converge Digest)",
           "url": "https://convergedigest.com/bis-remote-access-ai-chip-export-controls/"
+        },
+        {
+          "title": "How Trump’s AI Chip Crackdown May Hit Southeast Asia (video, Bloomberg News)",
+          "url": "https://www.youtube.com/watch?v=48HU9MzECrc"
         }
       ],
       "chunks": [
@@ -28345,6 +28961,10 @@
         {
           "title": "2 more people die of measles complications as US cases top 5,400 (CIDRAP)",
           "url": "https://www.cidrap.umn.edu/measles/2-more-people-die-measles-complications-us-cases-top-5400"
+        },
+        {
+          "title": "Critics blame Health Secretary RFK Jr. as U.S. loses measles elimination status (video, NBC News)",
+          "url": "https://www.youtube.com/watch?v=MkZEq0laDeI"
         }
       ],
       "chunks": [
@@ -29297,6 +29917,10 @@
         {
           "title": "Ukraine updates: Russia-Crimea bridge appears destroyed after strike (DW)",
           "url": "https://www.dw.com/en/ukraine-updates-russia-crimea-bridge-appears-destroyed-after-strike/live-79964446"
+        },
+        {
+          "title": "Part of Putin's prized Crimea bridge collapses in 'unprecedented' attack | Ukraine war (video, Sky News)",
+          "url": "https://www.youtube.com/watch?v=1w61E2TqDBs"
         }
       ],
       "chunks": [
@@ -30835,6 +31459,10 @@
         {
           "title": "Millions of Spaniards stage first general strike in 14 years as anger rages over housing (CNN)",
           "url": "https://www.cnn.com/2026/11/11/europe/spain-strike-housing-latam-intl"
+        },
+        {
+          "title": "Millions join Spain's first general strike in 14 years as anger over housing leads to clashes (video, FRANCE 24 English)",
+          "url": "https://www.youtube.com/watch?v=jj0FJDe2ecI"
         }
       ],
       "chunks": [
@@ -31323,6 +31951,10 @@
         {
           "title": "Voyager 1 will reach one light-day from Earth in 2026. Here's what that means (CNN)",
           "url": "https://www.cnn.com/2025/12/09/science/voyager-1-light-day-earth"
+        },
+        {
+          "title": "NASA's Voyager 1 reaches one light-day from Earth (video, Global News)",
+          "url": "https://www.youtube.com/watch?v=8x0cvU5DmPY"
         }
       ],
       "chunks": [
@@ -32779,6 +33411,10 @@
         {
           "title": "French Comté named world's best cheese at 2026 awards (The Connexion)",
           "url": "https://www.connexionfrance.com/news/french-comte-crowned-worlds-best-cheese-at-prestigious-awards/828169"
+        },
+        {
+          "title": "24-month matured Comté crowned world’s best cheese • FRANCE 24 English (video, FRANCE 24 English)",
+          "url": "https://www.youtube.com/watch?v=OBaRrFogr2k"
         }
       ],
       "chunks": [
@@ -33721,6 +34357,10 @@
         {
           "title": "Elon Musk's SpaceX catches Starship rocket upper stage from space (BBC News)",
           "url": "https://www.bbc.co.uk/news/articles/ckregdgnl0xpo"
+        },
+        {
+          "title": "SpaceX Catches Top Part Of Starship Rocket After 14 Orbits Of Earth | N18G (video, CNBC-TV18)",
+          "url": "https://www.youtube.com/watch?v=1F2RzEgIZGs"
         }
       ],
       "chunks": [
@@ -34187,6 +34827,10 @@
         {
           "title": "New Drug Strategy May Put Hormone-Driven Hypertension Into Lasting Remission (Inside Precision Medicine)",
           "url": "https://www.insideprecisionmedicine.com/topics/translational-research/new-drug-strategy-may-put-hormone-driven-hypertension-into-lasting-remission/"
+        },
+        {
+          "title": "New treatment shows promise for hormone-driven high blood pressure (video, CBS19)",
+          "url": "https://www.youtube.com/watch?v=t62tXMYUQz4"
         }
       ],
       "chunks": [
@@ -34669,6 +35313,10 @@
         {
           "title": "Mississippi River cruise line collision: What we know after cruise ship struck by tanker in New Orleans (WDSU)",
           "url": "https://www.wdsu.com/article/new-orleans-mississippi-river-cruise-ship-collision-what-we-know/74426415"
+        },
+        {
+          "title": "USA: All passengers survive after tanker hits docked river cruise ship in New Orleans • FRANCE 24 (video, FRANCE 24 English)",
+          "url": "https://www.youtube.com/watch?v=mQ5Ac8FL3p0"
         }
       ],
       "chunks": [
@@ -35143,6 +35791,10 @@
         {
           "title": "FAA Statement on Nationwide Ground Stop (Federal Aviation Administration)",
           "url": "https://www.faa.gov/newsroom/faa-statement-nationwide-ground-stop"
+        },
+        {
+          "title": "FAA lifts nationwide ground stop after hours of flight disruptions (video, Scripps News)",
+          "url": "https://www.youtube.com/watch?v=jwubPXxC1uk"
         }
       ],
       "chunks": [
@@ -35609,6 +36261,10 @@
         {
           "title": "New clinical definition outperforms BMI in diagnosing obesity (King's College London, EurekAlert!)",
           "url": "https://www.eurekalert.org/news-releases/1150796"
+        },
+        {
+          "title": "International study tests new obesity definition that adds waist measurements to BMI (video, WAFB)",
+          "url": "https://www.youtube.com/watch?v=O9lvTk0mse0"
         }
       ],
       "chunks": [
@@ -36121,6 +36777,10 @@
         {
           "title": "Situação de alerta a 11 de novembro (Lexpoint)",
           "url": "https://lexpoint.pt/conteudos/997/149675/noticias/situacao-de-alerta-a-11-de-novembro"
+        },
+        {
+          "title": "Portugal shuts schools, tech conference as it braces for storm • FRANCE 24 English (video, FRANCE 24 English)",
+          "url": "https://www.youtube.com/watch?v=a9IuQVo06Hw"
         }
       ],
       "chunks": [
@@ -36623,6 +37283,10 @@
         {
           "title": "US inflation rose more than expected last month (CNN)",
           "url": "https://www.cnn.com/2026/11/10/business/us-inflation-cpi-consumer-prices-october"
+        },
+        {
+          "title": "Consumer prices increased 0.4% in October, higher than expected (video, ABC News)",
+          "url": "https://www.youtube.com/watch?v=el5Cno9F5j8"
         }
       ],
       "chunks": [
@@ -37077,6 +37741,10 @@
         {
           "title": "The spying affair scandal surrounding Nvidia CEO Jensen Huang could shape the US-China AI race (ABC News)",
           "url": "https://www.abc.net.au/news/2026-11-10/nvidia-and-spy-affair-could-reshape-us-china-ai-race/107367578"
+        },
+        {
+          "title": "What happens next as Huang steps down as Nvidia CEO following affair scandal (video, CBS News)",
+          "url": "https://www.youtube.com/watch?v=EaV_B9LhPV4"
         }
       ],
       "chunks": [
@@ -37547,6 +38215,10 @@
         {
           "title": "Flatbush collapse investigation focuses on building's history, nearby construction (ABC7 New York)",
           "url": "https://abc7ny.com/post/brooklyn-building-collapse-investigation-focuses-what-caused-tragedy-flatbush/20035040/"
+        },
+        {
+          "title": "Were there red flags at the construction site where the building collapsed in Brooklyn? (video, Eyewitness News ABC7NY)",
+          "url": "https://www.youtube.com/watch?v=teCF8haG4gA"
         }
       ],
       "chunks": [
@@ -38003,6 +38675,10 @@
         {
           "title": "Nuovo allarme bomba nelle scuole, inviate mail a centinaia di istituti in tutta Italia (Open)",
           "url": "https://www.open.online/2026/11/02/allarme-bomba-scuole-evacuazioni-roma-nord-italia/"
+        },
+        {
+          "title": "Hundreds of schools evacuated in Italy after bomb threats (video, CNN)",
+          "url": "https://www.youtube.com/watch?v=aNy2ok2Qzbg"
         }
       ],
       "chunks": [
@@ -38471,6 +39147,10 @@
         {
           "title": "NASA Seeks Next Generation of Explorers to Join Astronaut Corps (NASA)",
           "url": "https://www.nasa.gov/news-release/nasa-seeks-next-generation-of-explorers-to-join-astronaut-corps/"
+        },
+        {
+          "title": "NASA seeks new astronauts for moon missions and future lunar base (video, CBS19)",
+          "url": "https://www.youtube.com/watch?v=HljKZL8cf7g"
         }
       ],
       "chunks": [
@@ -38947,6 +39627,10 @@
         {
           "title": "Hiring jumps: The economy added 165,000 jobs last month (NPR)",
           "url": "https://www.npr.org/2026/11/06/nx-s1-6030867/jobs-labor-market-economy-wages-inflation"
+        },
+        {
+          "title": "Employers add 165,000 jobs in October, beating forecasts (video, CBS News)",
+          "url": "https://www.youtube.com/watch?v=0bO1ysR-pkE"
         }
       ],
       "chunks": [
@@ -39907,6 +40591,10 @@
         {
           "title": "'Too close to call': Wait begins for special votes after cliffhanger Election night (RNZ)",
           "url": "https://www.rnz.co.nz/news/political/2420113/too-close-to-call-wait-begins-for-special-votes-after-cliffhanger-election-night"
+        },
+        {
+          "title": "New Zealand election: no clear winner as Luxon says his bloc has a path to government (video, Al Jazeera English)",
+          "url": "https://www.youtube.com/watch?v=XRGRO0634B4"
         }
       ],
       "chunks": [
@@ -40431,6 +41119,10 @@
         {
           "title": "ANC faces anger over poor services as South Africans vote in local elections (The Guardian)",
           "url": "https://www.theguardian.com/world/2026/nov/04/anc-south-africa-local-elections-water-outages-power-cuts"
+        },
+        {
+          "title": "South Africa Elections 2026: ANC Loses Ground as Ramaphosa Faces a Political Reckoning | WION News (video, WION)",
+          "url": "https://www.youtube.com/watch?v=2LQ8-0BFIOI"
         }
       ],
       "chunks": [
@@ -41425,6 +42117,10 @@
         {
           "title": "Hungary to open Communist-era informer files in reckoning with Cold War past (Reuters, via The Star)",
           "url": "https://www.thestar.com.my/news/world/2026/10/06/hungary-to-open-communist-era-informer-files-in-reckoning-with-cold-war-past"
+        },
+        {
+          "title": "Hungary: communist-era files released, up to 60,000 former agents revealed (video, euronews)",
+          "url": "https://www.youtube.com/watch?v=47ycKozUil8"
         }
       ],
       "chunks": [
@@ -42445,6 +43141,10 @@
         {
           "title": "Tesla to wind down Cybertruck production at Texas factory next year to make room for Cybercab (Fox Business)",
           "url": "https://www.foxbusiness.com/markets/tesla-wind-down-cybertruck-production-texas-factory-next-year-make-room-cybercab"
+        },
+        {
+          "title": "Tesla to end Cybertruck production in Austin by mid-2027 (video, CBS TEXAS)",
+          "url": "https://www.youtube.com/watch?v=DwezOfwDrsM"
         }
       ],
       "chunks": [
@@ -42965,6 +43665,10 @@
         {
           "title": "Paraguay Congress rejects President Pena's resignation after bank collapse (Al Jazeera)",
           "url": "https://www.aljazeera.com/economy/2026/11/5/paraguay-president-pena-resigns-in-wake-of-bank-collapse"
+        },
+        {
+          "title": "Paraguay's President Peña Resigns Amid Ueno Bank Collapse｜TaiwanPlus News (video, TaiwanPlus News)",
+          "url": "https://www.youtube.com/watch?v=_yDDE5tfmj0"
         }
       ],
       "chunks": [
@@ -43457,6 +44161,10 @@
         {
           "title": "Midterms 2026 results and latest updates (Yahoo News)",
           "url": "https://www.yahoo.com/news/politics/live/midterms-2026-election-results-and-latest-updates-mississippi-votes-still-being-counted-in-senate-nail-biter-after-democrats-take-control-of-congress-200037541.html"
+        },
+        {
+          "title": "BREAKING: Democrats win the Senate, taking full control of Congress, NBC News projects (video, NBC News)",
+          "url": "https://www.youtube.com/watch?v=Kcvo24nct00"
         }
       ],
       "chunks": [
@@ -45989,6 +46697,10 @@
         {
           "title": "David Jones calls in administrators, leaving retailer's future in doubt (ABC News)",
           "url": "https://www.abc.net.au/news/2026-11-05/david-jones-collapses-into-voluntary-administration/107347878"
+        },
+        {
+          "title": "Australia's Oldest Department Store David Jones Collapses | 10 News (video, 10 News)",
+          "url": "https://www.youtube.com/watch?v=49WfZwFNDME"
         }
       ],
       "chunks": [
@@ -47487,6 +48199,10 @@
         {
           "title": "Supermarkets across Europe hit by new fridge cyberattacks (NBC News)",
           "url": "https://www.nbcnews.com/world/europe/european-supermarkets-hit-new-fridge-cyberattack-rcna606972"
+        },
+        {
+          "title": "EU says fridge attacks 'deliberate attempt to disrupt' bloc's food supply • FRANCE 24 English (video, FRANCE 24 English)",
+          "url": "https://www.youtube.com/watch?v=Xfs-aw6NJiA"
         }
       ],
       "chunks": [
@@ -48429,6 +49145,10 @@
         {
           "title": "Crew from NASA's simulated Mars mission emerges after 378 days in isolation (Reuters, via bdnews24.com)",
           "url": "https://bdnews24.com/science/4j93k7fjiy"
+        },
+        {
+          "title": "Crew from NASA's simulated Mars mission emerges after 378 days (video, Reuters)",
+          "url": "https://www.youtube.com/watch?v=qMh1dLFdA_U"
         }
       ],
       "chunks": [
@@ -49887,6 +50607,10 @@
         {
           "title": "Indonesian, Singapore foreign ministers meet amid spat over haze, gas (AFP via The Star)",
           "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/27/indonesian-singapore-foreign-ministers-meet-amid-spat-over-haze-gas"
+        },
+        {
+          "title": "Singapore and Indonesia agree to set up joint task force to address transboundary haze (video, CNA)",
+          "url": "https://www.youtube.com/watch?v=O7QI1iaKggc"
         }
       ],
       "chunks": [
@@ -50817,6 +51541,10 @@
         {
           "title": "Regular tea consumption linked to lower risk of vascular disease (News-Medical)",
           "url": "https://news-medical.net/news/20261021/Regular-tea-consumption-linked-to-lower-risk-of-vascular-disease.aspx"
+        },
+        {
+          "title": "Study links regular tea drinking to lower risk of heart disease (video, CBS19)",
+          "url": "https://www.youtube.com/watch?v=qMITi5O6Ves"
         }
       ],
       "chunks": [
@@ -51741,6 +52469,10 @@
         {
           "title": "Blockchain intelligence firms link North Korea to $6.3B hack on Binance (NPR)",
           "url": "https://www.npr.org/2026/10/30/g-s1-150902/blockchain-intelligence-firms-link-north-korea-to-6-3b-hack-on-binance"
+        },
+        {
+          "title": "Crypto heist: Hackers steal US$6.3 billion from Binance in record theft (video, CNA)",
+          "url": "https://www.youtube.com/watch?v=Hg2_vIQRFmI"
         }
       ],
       "chunks": [
@@ -52673,6 +53405,10 @@
         {
           "title": "Adopting permanent daylight saving time (Government of British Columbia)",
           "url": "https://news.gov.bc.ca/releases/2026AG0013-000209"
+        },
+        {
+          "title": "Confusion expected as B.C. goes without time change (video, CTV News)",
+          "url": "https://www.youtube.com/watch?v=jDyZT0WDxH8"
         }
       ],
       "chunks": [
@@ -53137,6 +53873,10 @@
         {
           "title": "Residential world cruise suddenly suspends operations, leaving passengers stranded in Cambodia (The Independent)",
           "url": "https://www.the-independent.com/travel/cruise/villa-vie-odyssey-suspends-operations-b3074177.html"
+        },
+        {
+          "title": "US cruise ship halts world voyage over fuel costs, 200 passengers stranded in Cambodia • FRANCE 24 (video, FRANCE 24 English)",
+          "url": "https://www.youtube.com/watch?v=sWR_QvJlhoU"
         }
       ],
       "chunks": [
@@ -54145,6 +54885,10 @@
         {
           "title": "Chiricahua National Park (U.S. National Park Service)",
           "url": "https://www.nps.gov/chir/index.htm"
+        },
+        {
+          "title": "Chiricahua National Park becomes Arizona's newest national park | FOX 10 Phoenix (video, FOX 10 Phoenix)",
+          "url": "https://www.youtube.com/watch?v=FF6fEt-Agsg"
         }
       ],
       "chunks": [
@@ -54631,6 +55375,10 @@
         {
           "title": "Russia halts strikes on Ukraine's Kherson as Oleshky ceasefire takes effect (Al Jazeera)",
           "url": "https://www.aljazeera.com/news/2026/10/27/russia-halts-strikes-on-ukraines-kherson-as-oleshky-ceasefire-takes-effect"
+        },
+        {
+          "title": "Localised Russia-Ukraine ceasefire starts in Ukrainian town facing starvation • FRANCE 24 English (video, FRANCE 24 English)",
+          "url": "https://www.youtube.com/watch?v=4DE1UVaFseA"
         }
       ],
       "chunks": [
@@ -57549,6 +58297,10 @@
         {
           "title": "Lula re-elected in Brazil as Bolsonaro rejects results (CBC News)",
           "url": "https://www.cbc.ca/news/world/lula-brazil-reelection-9.7395695"
+        },
+        {
+          "title": "President Lula Wins Historic Fourth Term In Brazil | Defeats Flávio Bolsonaro In Tight Runoff | N18G (video, CNBC-TV18)",
+          "url": "https://www.youtube.com/watch?v=MvPMyJfBhS4"
         }
       ],
       "chunks": [
@@ -58527,6 +59279,10 @@
         {
           "title": "27-year-old man credited for saving kids, driver in runaway school bus (ABC News)",
           "url": "https://abc30.com/story/27-year-old-minnesota-man-credited-saving-kids-driver-runaway-school-bus/19965373/"
+        },
+        {
+          "title": "Good Samaritan stops runaway school bus (video, KARE 11)",
+          "url": "https://www.youtube.com/watch?v=StD-0DZ69JY"
         }
       ],
       "chunks": [
@@ -59469,6 +60225,10 @@
         {
           "title": "Video: Yle's popular Puppy Live returns for new season (Yle News)",
           "url": "https://yle.fi/a/74-20249043"
+        },
+        {
+          "title": "Newborn puppies become livestream sensation in Finland (video, CBS TEXAS)",
+          "url": "https://www.youtube.com/watch?v=pDlwRBTzN-s"
         }
       ],
       "chunks": [
@@ -61435,6 +62195,10 @@
         {
           "title": "North Korea claims to have tested an AI-guided 'super-speed' torpedo (The Independent, via Yahoo News)",
           "url": "https://sg.news.yahoo.com/north-korea-claims-tested-ai-114336164.html"
+        },
+        {
+          "title": "North Korea says it tested AI-powered weapons system (video, ABC News)",
+          "url": "https://www.youtube.com/watch?v=_3vuz_tEtCA"
         }
       ],
       "chunks": [
@@ -62415,6 +63179,10 @@
         {
           "title": "China's third-quarter economic growth quickens to 4.5% as exports surge, beating estimates (CNBC)",
           "url": "https://www.cnbc.com/2026/10/19/chinas-economic-growth-quickens-to-4point6percent-as-exports-surge-stimulus-rolls-out.html"
+        },
+        {
+          "title": "China’s economy grows 4.5% on robust exports as domestic weakness persists (video, euronews)",
+          "url": "https://www.youtube.com/watch?v=jqbr-q59Ga8"
         }
       ],
       "chunks": [
@@ -64873,6 +65641,10 @@
         {
           "title": "Why airfares could rise even more, but airline profits won't (CNBC)",
           "url": "https://www.cnbc.com/2026/10/05/airfare-prices-airline-profits.html"
+        },
+        {
+          "title": "Holiday flights cost more this year, but there are ways to save (video, WCCO - CBS Minnesota)",
+          "url": "https://www.youtube.com/watch?v=T71fxnbAwhI"
         }
       ],
       "chunks": [
@@ -65329,6 +66101,10 @@
         {
           "title": "Alberta votes overwhelmingly to remain part of Canada, projections suggest (BBC News)",
           "url": "https://www.bbc.com/news/articles/cxr5yqqd7nlpo"
+        },
+        {
+          "title": "Alberta votes overwhelmingly to remain part of Canada in referendum (video, The Washington Examiner)",
+          "url": "https://www.youtube.com/watch?v=t8IfrpAvXu4"
         }
       ],
       "chunks": [
@@ -66329,6 +67105,10 @@
         {
           "title": "What is the difference between \"Unscented\" and \"Fragrance-free\" products? (McGill University Office for Science and Society)",
           "url": "https://www.mcgill.ca/oss/article/quirky-science-you-asked/what-difference-between-unscented-and-fragrance-free-products"
+        },
+        {
+          "title": "What to Know About Fragrance-free Products: Dr. David Cohen (video, Dermatology Education Foundation)",
+          "url": "https://www.youtube.com/watch?v=a185WVlke2Y"
         }
       ],
       "chunks": [
@@ -67723,6 +68503,10 @@
         {
           "title": "Trump signs order waiving Graham Act sanctions on Russia, drawing backlash from some lawmakers and Zelenskyy (ABC News)",
           "url": "https://abcnews.com/Politics/trump-signs-order-waiving-graham-act-sanctions-russia/story?id=137341529"
+        },
+        {
+          "title": "Zelenskyy urges support for new US sanctions on Russia after Trump puts them on hold (video, ABC11)",
+          "url": "https://www.youtube.com/watch?v=BiU4V1uWRKs"
         }
       ],
       "chunks": [
@@ -68199,6 +68983,10 @@
         {
           "title": "Investigan la causa de la inusual mortandad de ballenatos en Península Valdés: una bacteria es una de las hipótesis (Infobae)",
           "url": "https://www.infobae.com/america/medio-ambiente/2026/09/29/investigan-la-causa-de-la-inusual-mortandad-de-ballenatos-en-peninsula-valdes-una-bacteria-es-una-de-las-hipotesis/"
+        },
+        {
+          "title": "Baby whales are washing up dead in unusually high numbers in Argentina (video, Associated Press)",
+          "url": "https://www.youtube.com/watch?v=1HeGCxVb_W0"
         }
       ],
       "chunks": [
@@ -71127,6 +71915,10 @@
         {
           "title": "Tom Cruise Surprises Woman While She's \"Doomscrolling\" In Viral Video (iHeart)",
           "url": "https://news.iheart.com/content/2026-09-30-tom-cruise-surprises-woman-while-shes-doomscrolling-in-viral-video/"
+        },
+        {
+          "title": "Tom Cruise Comforts ‘Sad’ Woman At Workplace Internet Amused To Learn What She Was Actually Doing (video, Boxoffice)",
+          "url": "https://www.youtube.com/watch?v=R-K9fFcueQk"
         }
       ],
       "chunks": [
@@ -72545,6 +73337,10 @@
         {
           "title": "Trump says he'll decide whether to livestream the execution of Fort Hood shooter Nidal Hasan (NBC News)",
           "url": "https://www.nbcnews.com/politics/donald-trump/trump-execution-fort-hood-livestream-rcna602672"
+        },
+        {
+          "title": "Pentagon will live stream Fort Hood shooter's execution, official says (video, CBS News)",
+          "url": "https://www.youtube.com/watch?v=CFD-NDbIBlI"
         }
       ],
       "chunks": [
@@ -72999,6 +73795,10 @@
         {
           "title": "Hackers heat French supermarket fridges, sparking fires and spoiling food (The Globe and Mail)",
           "url": "https://www.theglobeandmail.com/world/article-hackers-heat-french-supermarket-fridges/"
+        },
+        {
+          "title": "Hackers raise temperatures on fridges in hundreds of French supermarkets (video, CBS News)",
+          "url": "https://www.youtube.com/watch?v=w_lrhSW_S2Q"
         }
       ],
       "chunks": [
@@ -73455,6 +74255,10 @@
         {
           "title": "India opposition leaders briefly detained in election protest (AFP, via The Star)",
           "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/06/india-opposition-leaders-briefly-detained-in-election-protest"
+        },
+        {
+          "title": "India removes 130 million names from voter rolls | DW News (video, DW News)",
+          "url": "https://www.youtube.com/watch?v=k7etj9ocVE0"
         }
       ],
       "chunks": [
@@ -75447,8 +76251,8 @@
           "url": "https://batimes.com.ar/news/latin-america/brazil-heads-to-run-off-as-flavio-bolsonaro-takes-first-place-finish-over-lula.phtml"
         },
         {
-          "title": "Brazil vote set for runoff as Flavio Bolsonaro sees surprise lead (video, Reuters)",
-          "url": "https://www.youtube.com/watch?v=7uX0YBc8RK4"
+          "title": "Brazil heads to run-off as Bolsonaro pulls off shock first place finish in first round • FRANCE 24 (video, FRANCE 24 English)",
+          "url": "https://www.youtube.com/watch?v=tUSPd-zbgIY"
         }
       ],
       "chunks": [
@@ -76889,6 +77693,10 @@
         {
           "title": "Blackouts return to Kyiv as Russia prepares to freeze civilians over the winter (Euromaidan Press)",
           "url": "https://euromaidanpress.com/2026/10/08/blackouts-return-to-kyiv/"
+        },
+        {
+          "title": "30 dead in strike on Ukraine bus as Russian attacks intensify • FRANCE 24 English (video, FRANCE 24 English)",
+          "url": "https://www.youtube.com/watch?v=wkmOQcugUFA"
         }
       ],
       "chunks": [
@@ -84843,6 +85651,10 @@
         {
           "title": "University of Hawaii System News",
           "url": "https://www.hawaii.edu/news/"
+        },
+        {
+          "title": "Hawaiian Teen Goes Viral After Discovering a Fungus That Breaks Down Plastic (video, AsianFeed)",
+          "url": "https://www.youtube.com/watch?v=TI_pVdW-0Os"
         }
       ],
       "chunks": [
@@ -86333,6 +87145,10 @@
         {
           "title": "Foreign Ministry Spokesperson Guo Jiakun's Regular Press Conference on September 21, 2026 (Ministry of Foreign Affairs of the People's Republic of China)",
           "url": "https://www.fmprc.gov.cn/eng/xw/fyrbt/202609/t20260921_12027763.html"
+        },
+        {
+          "title": "Trump's state visit with Xi wraps amid Iran war, China trade tensions (video, ABC News)",
+          "url": "https://www.youtube.com/watch?v=AiEN_yfJI7s"
         }
       ],
       "chunks": [
@@ -87359,6 +88175,10 @@
         {
           "title": "Guterres: 'Cracks have become canyons' as world faces four tests of power (UN News)",
           "url": "https://news.un.org/en/story/2026/09/1168392"
+        },
+        {
+          "title": "Wars, AI and climate on agenda as world leaders meet at UN • FRANCE 24 English (video, FRANCE 24 English)",
+          "url": "https://www.youtube.com/watch?v=ZMg47RU2D78"
         }
       ],
       "chunks": [
@@ -101162,6 +101982,10 @@
         {
           "title": "Jorge Messi, the father of Lionel, dies at 68",
           "url": "https://www.espn.com/soccer/story/_/id/49560549/jorge-messi-father-lionel-dies-aged-68"
+        },
+        {
+          "title": "Lionel Messi announces retirement from Argentina national team (video, ABC News)",
+          "url": "https://www.youtube.com/watch?v=LGA8zneQDy8"
         }
       ],
       "chunks": [
@@ -103738,6 +104562,10 @@
         {
           "title": "MedBound Times: Teen Trend 'Pheromone Maxxing': Social Media & Health Risks Explained",
           "url": "https://www.medboundtimes.com/fitness-and-wellness/pheromone-maxxing-teens-health-social-media"
+        },
+        {
+          "title": "Gen Z men are skipping showers to attract partners (video, 12 News)",
+          "url": "https://www.youtube.com/watch?v=ban_jVjjr9U"
         }
       ],
       "chunks": [
@@ -114112,6 +114940,10 @@
         {
           "title": "Dogs can tell when you're happy, scared or sad (The Washington Post)",
           "url": "https://www.washingtonpost.com/lifestyle/2026/08/11/dogs-can-tell-when-you-happy-scared-or-sad-new-brain-scans-show/"
+        },
+        {
+          "title": "Dogs know if we’re happy, sad or scared from our expressions, study finds (video, 9NEWS)",
+          "url": "https://www.youtube.com/watch?v=WXgeQaXwXQM"
         }
       ],
       "chunks": [
@@ -127540,8 +128372,8 @@
           "url": "https://www.nbcnews.com/world/europe/louvre-reopens-apollo-gallery-brazen-heist-no-jewels-display-rcna588670"
         },
         {
-          "title": "Louvre reopens Apollo Gallery after brazen heist, but no jewels on display (video, AP Archive)",
-          "url": "https://www.youtube.com/watch?v=w7G5Td5RmOQ"
+          "title": "Louvre reopens Apollo Gallery following crown jewel heist (video, CBS Chicago)",
+          "url": "https://www.youtube.com/watch?v=kUEwHzhorVk"
         }
       ],
       "chunks": [
