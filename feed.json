@@ -2,6 +2,458 @@
   "updated": "2026-12-12",
   "stories": [
     {
+      "id": "fed-raises-rates-again-2026",
+      "number": 305,
+      "headline": "Loans may cost more as U.S. interest rates rise again",
+      "badge": "Money",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n305-fed-raises-rates-again-2026-flat.webp",
+      "position": "center 50%",
+      "sources": [
+        {
+          "title": "Federal Reserve issues FOMC statement (Federal Reserve Board)",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        },
+        {
+          "title": "Fed raises interest rates: What it could mean for your mortgage or car loan (LiveNOW from FOX, AP)",
+          "url": "https://livenowfox.com/money/fed-rate-decision-interest-hike"
+        },
+        {
+          "title": "Trump Accuses Fed of Trying to 'Kill' U.S. Economy (Newsweek)",
+          "url": "https://newsweek.com/fed-rate-hike-increase-money-impact-mortgage-savings-12806902"
+        },
+        {
+          "title": "S&P 500 tumbles nearly 3% and the Dow drops 1,500 points in a wipeout on Wall Street (AP via Anchorage Daily News)",
+          "url": "https://www.adn.com/business-economy/2026/12/10/dow-drops-nearly-1000-points-following-latest-reminder-that-inflation-remains-too-high/"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Many Americans with [[credit card debt]] may have to pay more after a decision on December 9, 2026. That day, the Federal Reserve, the country's [[central bank]], raised its main [[interest rate]]. Credit card companies usually {{pass along}} an increase like this, sometimes within one or two [[billing cycles]]. A [[personal finance]] expert said people who have {{run up}} card debt will feel it most. Higher rates can make it more expensive to {{pay down}} that debt.",
+          "verbs": [
+            {
+              "display": "pass along",
+              "base": "pass along",
+              "correct": "To make someone else pay a cost",
+              "wrong": "To warn people about a new cost",
+              "correctFirst": true,
+              "why": "Restaurants often pass along higher food costs to their guests. Landlords pass along tax increases to the people who rent from them. Credit card companies usually pass along a rate increase to their customers."
+            },
+            {
+              "display": "run up",
+              "base": "run up",
+              "correct": "To let a debt grow large",
+              "wrong": "To pay a debt very late",
+              "correctFirst": false,
+              "why": "Some students run up big bills in their first year. Many shoppers run up credit card debt before the holidays. People who have run up card debt will feel the Fed's decision most."
+            },
+            {
+              "display": "pay down",
+              "base": "pay down",
+              "correct": "To return part of the money you owe",
+              "wrong": "To move a debt from one bank to another",
+              "correctFirst": true,
+              "why": "Many workers use a bonus to pay down their car loans. She pays down her student debt a little every month. Higher rates can make it more expensive to pay down card debt."
+            }
+          ]
+        },
+        {
+          "text": "The Federal Reserve, often called the Fed, raised the rate by a quarter of a [[percentage point]], to a range of 4 to 4.25 percent. It was the second increase of 2026, and [[economists]] expected it. The Fed wants to {{rein in}} [[inflation]]. Its goal is for prices to rise 2 percent a year, but in November they were 3.7 percent higher than a year earlier. When [[borrowing]] costs more, people often {{scale back}} their spending, and prices may rise more slowly. The U.S. president wanted lower rates.",
+          "verbs": [
+            {
+              "display": "rein in",
+              "base": "rein in",
+              "correct": "To get something under control",
+              "wrong": "To measure something more exactly",
+              "correctFirst": false,
+              "why": "Many parents rein in their children's screen time. A good manager reins in costs before they become a problem. The Fed wants to rein in inflation by raising interest rates."
+            },
+            {
+              "display": "scale back",
+              "base": "scale back",
+              "correct": "To make something smaller",
+              "wrong": "To plan something carefully",
+              "correctFirst": true,
+              "why": "Many families scale back their vacation plans when money is short. Some companies scale back their parties after a bad year. People often scale back their spending when borrowing costs more."
+            }
+          ]
+        },
+        {
+          "text": "The decision can affect homes and savings too. People who already have [[mortgages]] with a [[fixed rate]] will not see a change. People with an [[adjustable rate]] could pay more. For new buyers, even a small rise in mortgage rates can {{add up}} to thousands of dollars over time. There may be good news for people who {{put away}} money. Some banks may pay more interest on [[savings accounts]], but they do not have to.",
+          "verbs": [
+            {
+              "display": "add up",
+              "base": "add up",
+              "correct": "To slowly become a large amount",
+              "wrong": "To be limited to a fixed amount",
+              "correctFirst": true,
+              "why": "Small daily costs add up by the end of the month. A few extra minutes of practice each day add up over a year. Even a small rise in mortgage rates can add up to thousands of dollars."
+            },
+            {
+              "display": "put away",
+              "base": "put away",
+              "correct": "To save money for later",
+              "wrong": "To lend money to others",
+              "correctFirst": false,
+              "why": "My parents put away a little money every month. Many workers put away part of their pay for a new home. People who put away money in the bank may earn more interest."
+            }
+          ]
+        },
+        {
+          "text": "On December 10, U.S. [[stock prices]] fell [[sharply]]. The S&P 500, which follows about 500 large companies, lost 2.9 percent. Fed officials said more increases were likely in 2027, and higher rates can {{drag down}} stock prices. But [[investors]] had other worries. Some feared that artificial intelligence stocks had {{shot up}} too high and that the [[boom]] would {{cool off}}.",
+          "verbs": [
+            {
+              "display": "drag down",
+              "base": "drag down",
+              "correct": "To make something go lower",
+              "wrong": "To make something change often",
+              "correctFirst": true,
+              "why": "One bad test score often drags down a student's average. Empty stores drag down home prices in a neighborhood. Higher interest rates can drag down stock prices."
+            },
+            {
+              "display": "shot up",
+              "base": "shoot up",
+              "correct": "To rise very quickly",
+              "wrong": "To be set at a price",
+              "correctFirst": true,
+              "why": "Hotel prices shoot up during big sports events. Our electric bill shoots up every summer. Some investors feared that artificial intelligence stocks had shot up too high."
+            },
+            {
+              "display": "cool off",
+              "base": "cool off",
+              "correct": "To become weaker or less active",
+              "wrong": "To spread to other countries",
+              "correctFirst": false,
+              "why": "Home sales usually cool off in the winter. Interest in a new toy often cools off after a few months. Some investors feared that the artificial intelligence boom would cool off."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Pass along",
+          "def": "To make someone else pay a cost",
+          "ipa": "/pæs əˈlɔŋ/",
+          "ex": [
+            "The store passed along the higher shipping costs to shoppers.",
+            "When fuel costs more, airlines pass along the increase.",
+            "The company said it would not pass along the new tax to customers."
+          ]
+        },
+        {
+          "verb": "Run up",
+          "def": "To let a debt grow large",
+          "ipa": "/rʌn ʌp/",
+          "ex": [
+            "He ran up a huge phone bill on his trip.",
+            "They ran up thousands of dollars in debt after the wedding.",
+            "It is easy to run up a big bill at that restaurant."
+          ]
+        },
+        {
+          "verb": "Pay down",
+          "def": "To return part of the money you owe",
+          "ipa": "/peɪ daʊn/",
+          "ex": [
+            "We used our tax refund to pay down the car loan.",
+            "She is working weekends to pay down her student loans.",
+            "The city paid down some of its debt last year."
+          ]
+        },
+        {
+          "verb": "Rein in",
+          "def": "To get something under control",
+          "ipa": "/reɪn ɪn/",
+          "ex": [
+            "We need to rein in our spending this month.",
+            "The school is trying to rein in phone use in class.",
+            "The new coach reined in the team's bad behavior."
+          ]
+        },
+        {
+          "verb": "Scale back",
+          "def": "To make something smaller",
+          "ipa": "/skeɪl bæk/",
+          "ex": [
+            "They scaled back the wedding to save money.",
+            "The city scaled back its plan for a new stadium.",
+            "I had to scale back my work hours after the baby was born."
+          ]
+        },
+        {
+          "verb": "Add up",
+          "def": "To slowly become a large amount",
+          "ipa": "/æd ʌp/",
+          "ex": [
+            "Five dollars a day for coffee really adds up.",
+            "The parking fees added up during our week in the city.",
+            "Small savings add up if you are patient."
+          ]
+        },
+        {
+          "verb": "Put away",
+          "def": "To save money for later",
+          "ipa": "/pʊt əˈweɪ/",
+          "ex": [
+            "I put away fifty dollars every week for a trip.",
+            "They put away enough money to buy a house.",
+            "Try to put away some of each paycheck."
+          ]
+        },
+        {
+          "verb": "Drag down",
+          "def": "To make something go lower",
+          "ipa": "/dræɡ daʊn/",
+          "ex": [
+            "Weak sales in Europe dragged down the company's profits.",
+            "That one low grade dragged down my average.",
+            "Bad weather dragged down ticket sales."
+          ]
+        },
+        {
+          "verb": "Shoot up",
+          "def": "To rise very quickly",
+          "ipa": "/ʃut ʌp/",
+          "ex": [
+            "Rents shot up when the new factory opened.",
+            "The price of eggs shot up in the spring.",
+            "Ticket prices shoot up right before the holidays."
+          ]
+        },
+        {
+          "verb": "Cool off",
+          "def": "To become weaker or less active",
+          "ipa": "/kul ɔf/",
+          "ex": [
+            "The housing market cooled off after a busy summer.",
+            "Demand for electric bikes has cooled off.",
+            "Car sales cooled off at the end of the year."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "credit card debt",
+          "def": "Money you owe for things you bought with a credit card",
+          "ipa": "/ˈkrɛdɪt kɑrd dɛt/",
+          "ex": [
+            "He finally has no credit card debt.",
+            "Her credit card debt grew after she lost her job.",
+            "The couple talked about their credit card debt before the wedding."
+          ]
+        },
+        {
+          "word": "central bank",
+          "def": "A country's main bank, which controls its money",
+          "ipa": "/ˈsɛntrəl bæŋk/",
+          "ex": [
+            "The central bank prints the country's money.",
+            "The central bank held a meeting on Tuesday.",
+            "She studied economics and got a job at the central bank."
+          ]
+        },
+        {
+          "word": "interest rate",
+          "def": "The extra cost of borrowing money, shown as a percent",
+          "ipa": "/ˈɪntrəst reɪt/",
+          "ex": [
+            "Our car loan has a low interest rate.",
+            "Ask about the interest rate before you sign.",
+            "The bank offered us an interest rate of 5 percent."
+          ]
+        },
+        {
+          "word": "billing cycles",
+          "def": "The regular periods, often about a month, between two bills",
+          "ipa": "/ˈbɪlɪŋ ˈsaɪkəlz/",
+          "ex": [
+            "The new price starts after two billing cycles.",
+            "Most phone companies have monthly billing cycles.",
+            "The refund may take one or two billing cycles to appear."
+          ]
+        },
+        {
+          "word": "personal finance",
+          "def": "The way people manage their own money",
+          "ipa": "/ˈpɝsənəl ˈfaɪnæns/",
+          "ex": [
+            "Our high school has a class on personal finance.",
+            "She writes a blog about personal finance.",
+            "I read a book on personal finance to learn how to save."
+          ]
+        },
+        {
+          "word": "percentage point",
+          "def": "One step on a scale of percents, such as from 4% to 5%",
+          "ipa": "/pərˈsɛntɪdʒ pɔɪnt/",
+          "ex": [
+            "Sales tax rose by one percentage point.",
+            "The candidate won by less than a percentage point.",
+            "The number of absent students fell by a percentage point."
+          ]
+        },
+        {
+          "word": "economists",
+          "def": "Experts who study money, jobs and trade",
+          "ipa": "/ɪˈkɑnəmɪsts/",
+          "ex": [
+            "Economists say more people are looking for work.",
+            "The university hired two new economists.",
+            "Some economists think home prices will fall."
+          ]
+        },
+        {
+          "word": "inflation",
+          "def": "A general rise in prices over time",
+          "ipa": "/ɪnˈfleɪʃən/",
+          "ex": [
+            "Because of inflation, the same food costs more each year.",
+            "Her pay did not rise as fast as inflation.",
+            "High inflation makes life harder for poor families."
+          ]
+        },
+        {
+          "word": "borrowing",
+          "def": "Getting money that you must return later",
+          "ipa": "/ˈbɑroʊɪŋ/",
+          "ex": [
+            "Borrowing is easier when you have a steady job.",
+            "The school paid for the new gym by borrowing.",
+            "He does not like borrowing, so he pays cash."
+          ]
+        },
+        {
+          "word": "mortgages",
+          "def": "Loans that people use to buy homes",
+          "ipa": "/ˈmɔrɡɪdʒɪz/",
+          "ex": [
+            "Most families in our building have mortgages.",
+            "This bank offers mortgages to first-time buyers.",
+            "Many mortgages last for 30 years."
+          ]
+        },
+        {
+          "word": "fixed rate",
+          "def": "An interest rate that stays the same",
+          "ipa": "/fɪkst reɪt/",
+          "ex": [
+            "With a fixed rate, your payment is the same every month.",
+            "We chose a loan with a fixed rate.",
+            "The bank offers a fixed rate for the first five years."
+          ]
+        },
+        {
+          "word": "adjustable rate",
+          "def": "An interest rate that can go higher or lower over time",
+          "ipa": "/əˈdʒʌstəbəl reɪt/",
+          "ex": [
+            "A loan with an adjustable rate can be risky.",
+            "Their adjustable rate changes once a year.",
+            "He had an adjustable rate, so his payment grew."
+          ]
+        },
+        {
+          "word": "savings accounts",
+          "def": "Bank accounts for money you want to keep and not spend",
+          "ipa": "/ˈseɪvɪŋz əˈkaʊnts/",
+          "ex": [
+            "My parents opened savings accounts for all their children.",
+            "Some savings accounts have no monthly fee.",
+            "She keeps her money in two savings accounts."
+          ]
+        },
+        {
+          "word": "stock prices",
+          "def": "The cost of buying small parts of companies",
+          "ipa": "/stɑk ˈpraɪsɪz/",
+          "ex": [
+            "Stock prices rose after the good news.",
+            "My uncle checks stock prices every morning.",
+            "Stock prices can change a lot in one day."
+          ]
+        },
+        {
+          "word": "sharply",
+          "def": "Suddenly and by a large amount",
+          "ipa": "/ˈʃɑrpli/",
+          "ex": [
+            "The temperature dropped sharply after sunset.",
+            "The number of visitors rose sharply in June.",
+            "Gas prices fell sharply in the fall."
+          ]
+        },
+        {
+          "word": "investors",
+          "def": "People who buy something and hope to make money",
+          "ipa": "/ɪnˈvɛstərz/",
+          "ex": [
+            "The small company is looking for new investors.",
+            "Investors bought several old buildings downtown.",
+            "The owner told investors that sales were strong."
+          ]
+        },
+        {
+          "word": "boom",
+          "def": "A time when a business or an economy grows very fast",
+          "ipa": "/bum/",
+          "ex": [
+            "The town grew during the oil boom.",
+            "Builders made a lot of money in the housing boom.",
+            "The tourism boom created thousands of jobs."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "The U.S. central bank raised its main interest rate again to slow the rise in prices. Credit card users may pay more, while some people with savings could earn a little extra.",
+          "a": true,
+          "why": "The Fed wants to rein in inflation. Card companies usually pass along rate increases, and some banks may pay savers more."
+        },
+        {
+          "s": "America's central bank made borrowing more expensive because prices were rising too slowly. All homeowners will now have larger monthly payments, and every bank must reward savers.",
+          "a": false,
+          "why": "Close, but prices were rising too fast, not too slowly. People with a fixed rate will not see a change, and banks do not have to pay savers more."
+        },
+        {
+          "s": "A large American bank closed hundreds of offices because most customers use their phones to pay bills. Workers will get help to find new jobs, and older customers can ask for lessons.",
+          "a": false,
+          "why": "This story is not about a bank closing offices. It is about the Fed raising interest rates and what that means for people with debt or savings."
+        }
+      ],
+      "tf": [
+        {
+          "s": "The Fed raised interest rates to rein in inflation.",
+          "a": true,
+          "why": "Prices were rising faster than the Fed wants. Higher rates can slow that rise."
+        },
+        {
+          "s": "Credit card companies usually pass along rate increases to customers.",
+          "a": true,
+          "why": "Customers may see the increase within one or two billing cycles."
+        },
+        {
+          "s": "The U.S. president wanted the Fed to raise interest rates.",
+          "a": false,
+          "why": "He wanted lower rates. The Fed raised them to rein in inflation."
+        },
+        {
+          "s": "Every homeowner with a mortgage will have to pay more.",
+          "a": false,
+          "why": "People with a fixed rate will not see a change. For new buyers, a small rise in mortgage rates can add up to thousands of dollars."
+        },
+        {
+          "s": "Some people who put away money in the bank may earn more interest.",
+          "a": true,
+          "why": "Banks may pay more interest on savings accounts after the Fed raises rates, but they do not have to."
+        },
+        {
+          "s": "Higher interest rates were the only worry for stock investors.",
+          "a": false,
+          "why": "Higher rates can drag down stock prices, but some investors also feared that the artificial intelligence boom would cool off."
+        }
+      ]
+    },
+    {
       "id": "pubmaxxing-wired-earphones-2026",
       "number": 304,
       "headline": "Wired earphones are making a comeback",
