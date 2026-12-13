@@ -1,6 +1,444 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "stories": [
+    {
+      "id": "japan-farm-workers-south-asia-2026",
+      "number": 307,
+      "headline": "Japan seeks more farm workers from South Asia",
+      "badge": "World",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n307-japan-farm-workers-south-asia-2026-flat.webp",
+      "position": "center 55%",
+      "sources": [
+        {
+          "title": "Japan looks to Bangladesh, Nepal for farmhands as Vietnamese recruiters struggle to fill jobs (VnExpress International)",
+          "url": "https://e.vnexpress.net/news/news/japan-looks-to-bangladesh-nepal-for-farmhands-as-vietnamese-recruiters-struggle-to-fill-jobs-5148042.html"
+        },
+        {
+          "title": "With an ageing population, Japan turns to Bangladesh and other South Asian countries for workers (The Daily Star)",
+          "url": "https://www.thedailystar.net/news/work-and-migration/news/ageing-population-japan-turns-bangladesh-and-other-south-asian-countries-workers-4331151"
+        },
+        {
+          "title": "Japan looks to Bangladesh, Nepal for farm workers as Southeast Asian arrivals slow (South China Morning Post)",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3375413/japan-looks-bangladesh-nepal-farm-workers-southeast-asian-arrivals-slow"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Two young men from Bangladesh have {{lined up}} farm jobs in northeastern Japan. Both passed Japan's farm [[skills exam]] in August 2026. One hopes to care for chickens. The other says he {{looks forward to}} touching snow. A Japanese news agency reported in November 2026 that they would move within months. Their story shows a bigger [[shift]] toward workers from South Asia.",
+          "verbs": [
+            {
+              "display": "lined up",
+              "base": "line up",
+              "correct": "To arrange to get something",
+              "wrong": "To ask about something online",
+              "correctFirst": true,
+              "why": "She lines up a summer job before school ends. He always lines up a new apartment before he moves. Two young men from Bangladesh have lined up farm jobs in northeastern Japan."
+            },
+            {
+              "display": "looks forward to",
+              "base": "look forward to",
+              "correct": "To feel happy about a future event",
+              "wrong": "To feel nervous about a new thing",
+              "correctFirst": false,
+              "why": "Kids look forward to the first day of summer. I look forward to my sister's visit every year. One of the young men says he looks forward to touching snow."
+            }
+          ]
+        },
+        {
+          "text": "Japan's farms have faced [[labor shortages]] for years, partly because the farming population is [[aging]]. To [[fill the gap]], Japan {{brings in}} foreign workers on a special [[work visa]] for skilled workers. Most can stay for up to five years. They must pass a [[beginner-level]] Japanese test and written and [[hands-on]] farming exams. By June 2026, about 44,000 farm workers held this visa. Workers from Indonesia and Vietnam, both in Southeast Asia, {{make up}} most of them.",
+          "verbs": [
+            {
+              "display": "brings in",
+              "base": "bring in",
+              "correct": "To have people come and do a job",
+              "wrong": "To give people extra pay for a job",
+              "correctFirst": true,
+              "why": "Many hospitals bring in nurses from the Philippines. The country brings in workers to build new roads. To fill the gap on its farms, Japan brings in foreign workers on a special work visa."
+            },
+            {
+              "display": "make up",
+              "base": "make up",
+              "correct": "To form a part of a total",
+              "wrong": "To be in charge of a group",
+              "correctFirst": false,
+              "why": "Women make up half of the class. Older people make up a large part of the town. Workers from Indonesia and Vietnam make up most of the farm workers on this visa."
+            }
+          ]
+        },
+        {
+          "text": "But a manager at a Tokyo company that trains foreign workers says this is changing. As wages {{go up}} across Southeast Asia, he says, Japan finds it harder to [[attract]] workers from there. A [[recruiter]] who sends Vietnamese workers to Japan said each job once got seven or eight [[applicants]]. Now it gets about two. He said these workers earn more than before, but their [[savings]] have not {{kept up}}, mainly because the Japanese yen has [[lost value]].",
+          "verbs": [
+            {
+              "display": "go up",
+              "base": "go up",
+              "correct": "To become higher",
+              "wrong": "To change often",
+              "correctFirst": true,
+              "why": "Rents go up every year in big cities. Gas prices go up in the summer. As wages go up across Southeast Asia, a company manager says, Japan finds it harder to attract workers from there."
+            },
+            {
+              "display": "kept up",
+              "base": "keep up",
+              "correct": "To grow at the same speed",
+              "wrong": "To be sent to a relative",
+              "correctFirst": false,
+              "why": "Pay often does not keep up with prices. Her savings do not keep up with her rent. Vietnamese workers in Japan earn more than they used to, but their savings have not kept up."
+            }
+          ]
+        },
+        {
+          "text": "South Asian workers are still few, but their numbers are growing fast. Japan's [[immigration agency]] says farm workers from Bangladesh more than doubled to 334 between June 2025 and June 2026. A director at the Tokyo company said these workers {{stand out}} for being serious and [[hardworking]]. The company has {{branched out}} into Sri Lanka and Nepal with new schools. Students who {{sign up}} for its classes pay no [[tuition]]. For the two young men, the hard work has {{paid off}}.",
+          "verbs": [
+            {
+              "display": "stand out",
+              "base": "stand out",
+              "correct": "To be noticed for good qualities",
+              "wrong": "To be paid more than other people",
+              "correctFirst": true,
+              "why": "Her work stands out in a big team. A clear, short resume stands out to employers. A company director said workers from South Asia stand out for being serious and hardworking."
+            },
+            {
+              "display": "branched out",
+              "base": "branch out",
+              "correct": "To begin work in new places",
+              "wrong": "To move an office to a place",
+              "correctFirst": false,
+              "why": "Popular bakeries often branch out into other towns. Many local banks branch out into nearby states. The Tokyo company has branched out into Sri Lanka and Nepal with new schools."
+            },
+            {
+              "display": "sign up",
+              "base": "sign up",
+              "correct": "To join a class or program",
+              "wrong": "To travel far for a class",
+              "correctFirst": true,
+              "why": "Many adults sign up for night classes. He signs up for a cooking class every fall. Students who sign up for the company's classes pay no tuition."
+            },
+            {
+              "display": "paid off",
+              "base": "pay off",
+              "correct": "To bring a good result",
+              "wrong": "To take too much time",
+              "correctFirst": false,
+              "why": "Hard study usually pays off at exam time. Daily practice pays off for young musicians. For the two young men from Bangladesh, the hard work has paid off."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Line up",
+          "def": "To arrange to get something",
+          "ipa": "/laɪn ʌp/",
+          "ex": [
+            "She lined up three job interviews for next week.",
+            "Do you have a place to stay lined up for your trip?",
+            "He lined up a new job before he left the old one."
+          ]
+        },
+        {
+          "verb": "Look forward to",
+          "def": "To feel happy about a future event",
+          "ipa": "/lʊk ˈfɔrwərd tu/",
+          "ex": [
+            "We look forward to our vacation all year.",
+            "I'm looking forward to meeting your parents.",
+            "She looks forward to Friday nights with her friends."
+          ]
+        },
+        {
+          "verb": "Bring in",
+          "def": "To have people come and do a job",
+          "ipa": "/brɪŋ ɪn/",
+          "ex": [
+            "The hotel brought in cooks from Italy for the summer.",
+            "Some states bring in teachers from other countries.",
+            "The factory had to bring in workers from abroad."
+          ]
+        },
+        {
+          "verb": "Make up",
+          "def": "To form a part of a total",
+          "ipa": "/meɪk ʌp/",
+          "ex": [
+            "Students make up most of the people in this neighborhood.",
+            "Young players make up half of the team.",
+            "Nurses make up the largest group of hospital workers."
+          ]
+        },
+        {
+          "verb": "Go up",
+          "def": "To become higher",
+          "ipa": "/ɡoʊ ʌp/",
+          "ex": [
+            "Food prices went up again in March.",
+            "The cost of college keeps going up.",
+            "Our rent will go up by 50 dollars next year."
+          ]
+        },
+        {
+          "verb": "Keep up",
+          "def": "To grow at the same speed",
+          "ipa": "/kip ʌp/",
+          "ex": [
+            "Salaries have not kept up with the cost of living.",
+            "Can the city's roads keep up with all the new homes?",
+            "His pay raise did not keep up with rising prices."
+          ]
+        },
+        {
+          "verb": "Stand out",
+          "def": "To be noticed for good qualities",
+          "ipa": "/stænd aʊt/",
+          "ex": [
+            "One student stood out because of her careful work.",
+            "His bright ideas made him stand out at the meeting.",
+            "A friendly attitude helps you stand out in a job interview."
+          ]
+        },
+        {
+          "verb": "Branch out",
+          "def": "To begin work in new places",
+          "ipa": "/bræntʃ aʊt/",
+          "ex": [
+            "The coffee company branched out into Canada last year.",
+            "After ten years, the clinic branched out to three cities.",
+            "The restaurant wants to branch out into new neighborhoods."
+          ]
+        },
+        {
+          "verb": "Sign up",
+          "def": "To join a class or program",
+          "ipa": "/saɪn ʌp/",
+          "ex": [
+            "I signed up for a free English class at the library.",
+            "More than 200 people signed up for the training program.",
+            "You can sign up for the course online."
+          ]
+        },
+        {
+          "verb": "Pay off",
+          "def": "To bring a good result",
+          "ipa": "/peɪ ɔf/",
+          "ex": [
+            "All those hours in the gym finally paid off.",
+            "Her careful planning paid off when the store opened.",
+            "Taking the night class really paid off for him."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "skills exam",
+          "def": "A test that shows you can do a certain job",
+          "ipa": "/skɪlz ɪɡˈzæm/",
+          "ex": [
+            "Every new electrician must pass a skills exam.",
+            "She studied for weeks before her skills exam.",
+            "The skills exam has a written part and a practical part."
+          ]
+        },
+        {
+          "word": "shift",
+          "def": "A change from one thing or place to another",
+          "ipa": "/ʃɪft/",
+          "ex": [
+            "There is a shift toward working from home.",
+            "The company noticed a shift in what customers want.",
+            "A shift in the weather brought cooler air."
+          ]
+        },
+        {
+          "word": "labor shortages",
+          "def": "Times when there are not enough workers for the jobs",
+          "ipa": "/ˈleɪbər ˈʃɔrtɪdʒɪz/",
+          "ex": [
+            "Many restaurants face labor shortages in the summer.",
+            "Labor shortages made it hard to build new houses.",
+            "Hospitals are dealing with labor shortages across the state."
+          ]
+        },
+        {
+          "word": "aging",
+          "def": "Growing older",
+          "ipa": "/ˈeɪdʒɪŋ/",
+          "ex": [
+            "Our town has an aging population.",
+            "The aging bridge needs repairs.",
+            "Aging parents often need more help at home."
+          ]
+        },
+        {
+          "word": "fill the gap",
+          "def": "To provide what is missing or needed",
+          "ipa": "/fɪl ðə ɡæp/",
+          "ex": [
+            "Volunteers fill the gap when the library is short of staff.",
+            "A part-time job helps fill the gap in her budget.",
+            "New buses will fill the gap left by the closed train line."
+          ]
+        },
+        {
+          "word": "work visa",
+          "def": "An official paper that lets a foreign person work in a country",
+          "ipa": "/wɜrk ˈvizə/",
+          "ex": [
+            "He needs a work visa to take the job in Canada.",
+            "Her work visa lasts for two years.",
+            "The company helped him apply for a work visa."
+          ]
+        },
+        {
+          "word": "beginner-level",
+          "def": "Made for people who are just starting to learn",
+          "ipa": "/bɪˈɡɪnər ˈlɛvəl/",
+          "ex": [
+            "She took a beginner-level piano class.",
+            "This beginner-level book uses simple words.",
+            "The gym offers beginner-level yoga on Mondays."
+          ]
+        },
+        {
+          "word": "hands-on",
+          "def": "Done by actually doing a task, not only reading about it",
+          "ipa": "/ˌhændz ˈɑn/",
+          "ex": [
+            "The cooking course is very hands-on.",
+            "Nurses get hands-on training in a real hospital.",
+            "Kids learn best with hands-on science projects."
+          ]
+        },
+        {
+          "word": "attract",
+          "def": "To make someone want to come to a place",
+          "ipa": "/əˈtrækt/",
+          "ex": [
+            "The city wants to attract more young families.",
+            "Good pay helps attract skilled workers.",
+            "The new park should attract many visitors."
+          ]
+        },
+        {
+          "word": "recruiter",
+          "def": "A person whose job is to find people for jobs",
+          "ipa": "/rɪˈkrutər/",
+          "ex": [
+            "A recruiter called her about a nursing job.",
+            "The recruiter asked about his past work.",
+            "A recruiter from a tech company spoke at the job fair."
+          ]
+        },
+        {
+          "word": "applicants",
+          "def": "People who ask to be given a job or a place",
+          "ipa": "/ˈæplɪkənts/",
+          "ex": [
+            "The job had more than 100 applicants.",
+            "All applicants must send a resume.",
+            "The school chose ten applicants for the program."
+          ]
+        },
+        {
+          "word": "savings",
+          "def": "Money that you keep and do not spend",
+          "ipa": "/ˈseɪvɪŋz/",
+          "ex": [
+            "She used her savings to buy a car.",
+            "They keep their savings in the bank.",
+            "He spent half his savings on a new roof."
+          ]
+        },
+        {
+          "word": "lost value",
+          "def": "Became worth less than before",
+          "ipa": "/lɔst ˈvælju/",
+          "ex": [
+            "The old car lost value every year.",
+            "Their house lost value after the factory closed.",
+            "The country's money lost value against the dollar."
+          ]
+        },
+        {
+          "word": "immigration agency",
+          "def": "The government office that decides who can enter and live in a country",
+          "ipa": "/ˌɪmɪˈɡreɪʃən ˈeɪdʒənsi/",
+          "ex": [
+            "The immigration agency reviews every visa request.",
+            "She called the immigration agency about her papers.",
+            "The immigration agency shared new numbers on foreign students."
+          ]
+        },
+        {
+          "word": "hardworking",
+          "def": "Working with a lot of effort and care",
+          "ipa": "/ˌhɑrdˈwɜrkɪŋ/",
+          "ex": [
+            "Our new nurse is very hardworking.",
+            "His hardworking parents ran a small shop.",
+            "The coach praised the hardworking team."
+          ]
+        },
+        {
+          "word": "tuition",
+          "def": "Money paid for classes at a school",
+          "ipa": "/tuˈɪʃən/",
+          "ex": [
+            "College tuition is very high in some states.",
+            "Her job helps pay her tuition.",
+            "The school raised its tuition this fall."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "Japan's farms now hire more workers from South Asia, like Bangladesh. A company manager says rising pay in Southeast Asia makes it harder to attract workers from places like Vietnam.",
+          "a": true,
+          "why": "As wages go up in Southeast Asia, Japan finds it harder to attract workers there, a manager says. Its farms now find more workers in South Asia."
+        },
+        {
+          "s": "South Asians are now the biggest group of foreign workers on Japanese farms. Their numbers grew because a new law in 2026 lets them stay in Japan for the rest of their lives.",
+          "a": false,
+          "why": "Close, but workers from Indonesia and Vietnam still make up most of them. Most stays on this visa are limited to five years."
+        },
+        {
+          "s": "Japan has opened a large program to bring robots onto its rice fields. Officials hope the machines will plant and harvest crops in villages where few young people still live.",
+          "a": false,
+          "why": "Japan is hiring more people, not robots. It brings in foreign farm workers, and more now come from South Asia."
+        }
+      ],
+      "tf": [
+        {
+          "s": "Two young men from Bangladesh have lined up farm jobs in Japan.",
+          "a": true,
+          "why": "Both passed Japan's farm skills exam in August 2026 and lined up farm jobs in northeastern Japan."
+        },
+        {
+          "s": "Japan brings in foreign workers because its farms are short of workers.",
+          "a": true,
+          "why": "Japan's farms have faced labor shortages for years, partly because the farming population is aging."
+        },
+        {
+          "s": "As wages go up in Southeast Asia, Japan finds it easier to attract workers there.",
+          "a": false,
+          "why": "A Tokyo company manager says rising wages make it harder, not easier, to attract workers from countries like Vietnam."
+        },
+        {
+          "s": "Workers from Bangladesh and Nepal make up most of Japan's foreign farm workers.",
+          "a": false,
+          "why": "Workers from Indonesia and Vietnam make up most of the farm workers on this visa. Workers from South Asia are still a small group."
+        },
+        {
+          "s": "A company director said South Asian workers stand out for being serious.",
+          "a": true,
+          "why": "The director said workers from South Asia stand out for being serious and hardworking."
+        },
+        {
+          "s": "Students who sign up for the company's classes must pay high fees.",
+          "a": false,
+          "why": "Students who sign up for the company's classes pay no tuition at all."
+        }
+      ]
+    },
     {
       "id": "korea-chief-justice-impeached-2026",
       "number": 306,
