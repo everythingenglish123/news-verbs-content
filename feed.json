@@ -2,6 +2,478 @@
   "updated": "2026-12-13",
   "stories": [
     {
+      "id": "canada-india-trade-deal-2026",
+      "number": 308,
+      "headline": "Canada and India reach a trade deal after years of anger",
+      "badge": "Geopolitics",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n308-canada-india-trade-deal-2026-flat.webp",
+      "position": "center 50%",
+      "sources": [
+        {
+          "title": "Canada and India reach free trade deal as Modi echoes Carney's Davos message (AP via PBS News)",
+          "url": "https://www.pbs.org/newshour/world/canada-and-india-conclude-trade-talks-to-cut-or-eliminate-tariffs-on-over-95-of-trade-carney-says"
+        },
+        {
+          "title": "Carney says Canada has concluded free trade negotiations with India as PM Modi visits (CBC News)",
+          "url": "https://www.cbc.ca/news/politics/carney-canada-india-modi-bilateral-meeting-diplomatic-ties-9.7459282"
+        },
+        {
+          "title": "How Canada's Carney and India's Modi are mending ruptured ties (BBC News)",
+          "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo"
+        },
+        {
+          "title": "Modi, Carney announce India-Canada trade deal and a new era in ties (The Hindu)",
+          "url": "https://www.thehindu.com/news/national/pm-modi-carney-hold-high-stakes-talks-in-canada-all-eyes-on-trade-deal/article71809003.ece"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "In October 2024, Canada and India {{kicked out}} each other's [[diplomats]]. On December 12, 2026, the two countries [[announced]] they had finished talks on a [[free trade]] deal. The deal would {{bring down}} or remove [[tariffs]] on more than 95 percent of their trade. The news came during the first [[official visit]] to Canada by India's prime minister since 2015.",
+          "verbs": [
+            {
+              "display": "kicked out",
+              "base": "kick out",
+              "correct": "To force someone to leave a place",
+              "wrong": "To question someone about a crime",
+              "correctFirst": true,
+              "why": "Restaurants kick out customers who start fights. The library kicks out people who make too much noise. Canada and India kicked out each other's diplomats in October 2024."
+            },
+            {
+              "display": "bring down",
+              "base": "bring down",
+              "correct": "To make something lower",
+              "wrong": "To make something more fair",
+              "correctFirst": false,
+              "why": "Big sales bring down the price of winter coats. Good medicines bring down a fever. The deal would bring down or remove tariffs on most trade between Canada and India."
+            }
+          ]
+        },
+        {
+          "text": "The [[feud]] began in 2023. Canada [[accused]] India's government of being involved in violence and threats in Canada. India [[denied]] it. The countries {{broke off}} their [[trade talks]], and it seemed it would take years to {{patch things up}}. Then a new prime minister {{took over}} in Canada in 2025, and he wanted better [[ties]] with India.",
+          "verbs": [
+            {
+              "display": "broke off",
+              "base": "break off",
+              "correct": "To end talks or a relationship suddenly",
+              "wrong": "To keep talks or a relationship secret",
+              "correctFirst": true,
+              "why": "Companies sometimes break off talks when the price is too high. Some couples break off their relationship after a big fight. Canada and India broke off their trade talks during the feud."
+            },
+            {
+              "display": "patch things up",
+              "base": "patch up",
+              "correct": "To fix a relationship after a fight",
+              "wrong": "To find the real cause of a fight",
+              "correctFirst": false,
+              "why": "Good friends usually patch things up after an argument. My brothers always patch up their friendship after a fight. It seemed that Canada and India would need years to patch things up."
+            },
+            {
+              "display": "took over",
+              "base": "take over",
+              "correct": "To start to lead or control something",
+              "wrong": "To share power with another leader",
+              "correctFirst": true,
+              "why": "A new manager takes over when the old one leaves. The oldest daughter often takes over when her parents retire from the family business. A new prime minister took over in Canada in 2025."
+            }
+          ]
+        },
+        {
+          "text": "Both countries want to depend less on the United States. In September 2026, the U.S. bought about 70 percent of the goods Canada [[exported]]. Canada wants to {{branch out}} and sell to more countries. In 2025, trade between Canada and India was worth about 21 billion U.S. dollars. They hope to {{ramp up}} that trade, and their goal is about 49 billion by 2030. India {{brings in}} about 4 million [[metric tons]] of [[potash]] every year. Under the deal, India's tariff on potash from Canada would drop to zero. India hopes to sell more clothing, [[jewelry]] and medicine.",
+          "verbs": [
+            {
+              "display": "branch out",
+              "base": "branch out",
+              "correct": "To start doing business in new places",
+              "wrong": "To make products at a lower cost",
+              "correctFirst": false,
+              "why": "Popular restaurants often branch out into other cities. Many small stores branch out to nearby towns when sales are good. Canada wants to branch out and sell to more countries."
+            },
+            {
+              "display": "ramp up",
+              "base": "ramp up",
+              "correct": "To increase something a lot",
+              "wrong": "To make something easier to manage",
+              "correctFirst": true,
+              "why": "Toy companies ramp up production before December. Runners ramp up their training before a big race. Canada and India hope to ramp up their trade by 2030."
+            },
+            {
+              "display": "brings in",
+              "base": "bring in",
+              "correct": "To buy goods made in another country",
+              "wrong": "To store goods for use in the future",
+              "correctFirst": false,
+              "why": "Our local market brings in cheese from France. Many countries bring in cars from Japan. India brings in about 4 million metric tons of potash every year."
+            }
+          ]
+        },
+        {
+          "text": "The deal was not final on December 12, and lawyers had to {{look over}} the [[full text]]. The countries hoped to sign the deal in 2027. But Canada's prime minister had not {{won over}} everyone in his country. In a [[survey]] in Canada before the visit, about 61 percent supported a trade deal, but about 65 percent did not [[trust]] India. A former [[adviser]] to Canada's prime minister gave a [[warning]]. He said signing a deal is not the same as making real business happen.",
+          "verbs": [
+            {
+              "display": "look over",
+              "base": "look over",
+              "correct": "To check something for problems",
+              "wrong": "To explain something in simple words",
+              "correctFirst": true,
+              "why": "Good students look over their answers at the end of a test. My boss looks over every report before a meeting. Lawyers had to look over the full text of the trade deal."
+            },
+            {
+              "display": "won over",
+              "base": "win over",
+              "correct": "To get someone's support",
+              "wrong": "To raise someone's income",
+              "correctFirst": false,
+              "why": "Good teachers win over even the quiet students. Friendly service wins over new customers. Canada's prime minister had not won over everyone in his country."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Kick out",
+          "def": "To force someone to leave a place",
+          "ipa": "/kɪk aʊt/",
+          "ex": [
+            "The hotel kicked out two guests for smoking in their room.",
+            "They kicked him out of the club for breaking the rules.",
+            "The landlord can't kick us out without a good reason."
+          ]
+        },
+        {
+          "verb": "Bring down",
+          "def": "To make something lower",
+          "ipa": "/brɪŋ daʊn/",
+          "ex": [
+            "The new owner brought down the price of the house.",
+            "More exercise helped bring down my blood pressure.",
+            "The city wants to bring down the cost of bus tickets."
+          ]
+        },
+        {
+          "verb": "Break off",
+          "def": "To end talks or a relationship suddenly",
+          "ipa": "/breɪk ɔf/",
+          "ex": [
+            "The workers broke off talks with the company last night.",
+            "She broke off the relationship after three years.",
+            "The two teams broke off talks about a new contract."
+          ]
+        },
+        {
+          "verb": "Patch up",
+          "def": "To fix a relationship after a fight",
+          "ipa": "/pætʃ ʌp/",
+          "ex": [
+            "They patched up their marriage with help from a counselor.",
+            "I called my sister because I wanted to patch things up.",
+            "The two neighbors patched up their friendship over coffee."
+          ]
+        },
+        {
+          "verb": "Take over",
+          "def": "To start to lead or control something",
+          "ipa": "/teɪk ˈoʊvər/",
+          "ex": [
+            "Who will take over when the principal retires?",
+            "Maria took over as head chef in June.",
+            "He took over the family farm at age 25."
+          ]
+        },
+        {
+          "verb": "Branch out",
+          "def": "To start doing business in new places",
+          "ipa": "/bræntʃ aʊt/",
+          "ex": [
+            "The bakery branched out and opened a shop in Dallas.",
+            "After ten good years, the company branched out into Mexico.",
+            "The owner of our gym wants to branch out to other cities."
+          ]
+        },
+        {
+          "verb": "Ramp up",
+          "def": "To increase something a lot",
+          "ipa": "/ræmp ʌp/",
+          "ex": [
+            "The factory ramped up production to 500 cars a day.",
+            "The store ramped up its advertising in the spring.",
+            "We need to ramp up sales before the end of the year."
+          ]
+        },
+        {
+          "verb": "Bring in",
+          "def": "To buy goods made in another country",
+          "ipa": "/brɪŋ ɪn/",
+          "ex": [
+            "The shop brings in coffee from Colombia.",
+            "The company brought in new machines from Germany.",
+            "In winter, our supermarket brings in fruit from Chile."
+          ]
+        },
+        {
+          "verb": "Look over",
+          "def": "To check something for problems",
+          "ipa": "/lʊk ˈoʊvər/",
+          "ex": [
+            "Can you look over my email before I send it?",
+            "She looked over the bill and found a mistake.",
+            "Please look over the contract before you sign it."
+          ]
+        },
+        {
+          "verb": "Win over",
+          "def": "To get someone's support",
+          "ipa": "/wɪn ˈoʊvər/",
+          "ex": [
+            "Her honest speech won over many voters.",
+            "The new coach quickly won the players over.",
+            "His plan didn't win over the rest of the team."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "diplomats",
+          "def": "People who officially represent their country in another country",
+          "ipa": "/ˈdɪpləˌmæts/",
+          "ex": [
+            "Diplomats from ten countries came to the dinner.",
+            "Her parents were diplomats, so she lived in many places.",
+            "The two diplomats met to talk about peace."
+          ]
+        },
+        {
+          "word": "announced",
+          "def": "Told the public about something officially",
+          "ipa": "/əˈnaʊnst/",
+          "ex": [
+            "The airline announced a new flight to Miami.",
+            "Our boss announced that the office would close early.",
+            "They announced the winner at the end of the show."
+          ]
+        },
+        {
+          "word": "free trade",
+          "def": "Buying and selling between countries with few or no extra taxes",
+          "ipa": "/fri treɪd/",
+          "ex": [
+            "Some farmers worry that free trade will lower their prices.",
+            "The two countries have had free trade for 20 years.",
+            "Free trade can make some products cheaper."
+          ]
+        },
+        {
+          "word": "tariffs",
+          "def": "Taxes on goods that enter a country",
+          "ipa": "/ˈtɛrɪfs/",
+          "ex": [
+            "The country put high tariffs on foreign cars.",
+            "Tariffs can make shoes and phones more expensive.",
+            "The store raised its prices because of new tariffs."
+          ]
+        },
+        {
+          "word": "official visit",
+          "def": "A trip that a leader makes as part of the job",
+          "ipa": "/əˈfɪʃəl ˈvɪzɪt/",
+          "ex": [
+            "The king made an official visit to Spain.",
+            "The mayor is in Japan on an official visit.",
+            "The president's official visit lasted three days."
+          ]
+        },
+        {
+          "word": "feud",
+          "def": "An angry fight between two sides that lasts a long time",
+          "ipa": "/fjud/",
+          "ex": [
+            "The feud between the two families lasted for years.",
+            "A feud over money divided the brothers.",
+            "The singer ended her feud with the record company."
+          ]
+        },
+        {
+          "word": "accused",
+          "def": "Said that someone did something wrong",
+          "ipa": "/əˈkjuzd/",
+          "ex": [
+            "My sister accused me of eating her lunch.",
+            "The store accused him of stealing a jacket.",
+            "She accused the company of lying to its customers."
+          ]
+        },
+        {
+          "word": "denied",
+          "def": "Said that something was not true",
+          "ipa": "/dɪˈnaɪd/",
+          "ex": [
+            "He denied breaking the window.",
+            "The player denied the report that he was leaving the team.",
+            "The company denied that its food made people sick."
+          ]
+        },
+        {
+          "word": "trade talks",
+          "def": "Meetings between countries about buying and selling goods",
+          "ipa": "/treɪd tɔks/",
+          "ex": [
+            "The trade talks ended without a deal.",
+            "Leaders met in London for trade talks.",
+            "Farm products were a big subject in the trade talks."
+          ]
+        },
+        {
+          "word": "ties",
+          "def": "Connections between people, groups or countries",
+          "ipa": "/taɪz/",
+          "ex": [
+            "The two cities have strong business ties.",
+            "Our school has close ties with a college in Peru.",
+            "The company cut its ties with the factory."
+          ]
+        },
+        {
+          "word": "exported",
+          "def": "Sold and sent to another country",
+          "ipa": "/ɪkˈspɔrtɪd/",
+          "ex": [
+            "Most of the coffee is exported to Europe.",
+            "The company exported 5,000 bikes last year.",
+            "Brazil exported a lot of beef to Asia."
+          ]
+        },
+        {
+          "word": "metric tons",
+          "def": "Units of weight equal to 1,000 kilograms each",
+          "ipa": "/ˈmɛtrɪk tʌnz/",
+          "ex": [
+            "The ship carries 500 metric tons of rice.",
+            "The city collects 200 metric tons of trash every day.",
+            "The old bridge can hold 40 metric tons."
+          ]
+        },
+        {
+          "word": "potash",
+          "def": "A mineral that farmers use to help plants grow",
+          "ipa": "/ˈpɑtˌæʃ/",
+          "ex": [
+            "The farm buys potash every spring.",
+            "Potash helps corn grow tall.",
+            "A long train carried potash to the port."
+          ]
+        },
+        {
+          "word": "jewelry",
+          "def": "Things like rings and necklaces that people wear",
+          "ipa": "/ˈdʒuəlri/",
+          "ex": [
+            "She keeps her jewelry in a small box.",
+            "He bought some gold jewelry for his wife.",
+            "The shop sells jewelry made by local artists."
+          ]
+        },
+        {
+          "word": "full text",
+          "def": "All the words of a document",
+          "ipa": "/fʊl tɛkst/",
+          "ex": [
+            "You can read the full text of the speech online.",
+            "I read the full text of the contract before I signed it.",
+            "The newspaper printed the full text of the letter."
+          ]
+        },
+        {
+          "word": "survey",
+          "def": "A set of questions you ask many people",
+          "ipa": "/ˈsɝˌveɪ/",
+          "ex": [
+            "The gym sent its members a survey about the new classes.",
+            "In the survey, most parents wanted a later school day.",
+            "It takes five minutes to answer the survey."
+          ]
+        },
+        {
+          "word": "trust",
+          "def": "To believe that someone is honest and will not harm you",
+          "ipa": "/trʌst/",
+          "ex": [
+            "I trust my doctor because she always tells me the truth.",
+            "Do you trust him with your house keys?",
+            "It is hard to trust someone who lies."
+          ]
+        },
+        {
+          "word": "adviser",
+          "def": "A person whose job is to give advice",
+          "ipa": "/ədˈvaɪzər/",
+          "ex": [
+            "My college adviser helped me choose my classes.",
+            "The mayor's adviser told her to wait.",
+            "He works as a financial adviser at a bank."
+          ]
+        },
+        {
+          "word": "warning",
+          "def": "A statement that there may be a problem or danger",
+          "ipa": "/ˈwɔrnɪŋ/",
+          "ex": [
+            "The doctor gave him a warning about his diet.",
+            "There is a warning on the bottle.",
+            "She ignored my warning about the icy road."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "Two countries that had a serious fight finished talks on a major trade deal. Canada and India want to sell more to each other, but the leaders did not sign the deal during the visit.",
+          "a": true,
+          "why": "Canada and India finished their talks on December 12, 2026. They hoped to sign the deal in 2027."
+        },
+        {
+          "s": "Canada and India ended years of anger by signing a trade agreement. It took effect right away, and companies in the two nations can already do business without paying any tariffs.",
+          "a": false,
+          "why": "Close, but the deal was not signed on December 12 and had not started. It would also lower some tariffs, not remove all of them."
+        },
+        {
+          "s": "Thousands of students from India are choosing Canadian colleges again this winter. School leaders say lower prices and faster visas helped, while some cities worry about housing.",
+          "a": false,
+          "why": "This news is not about students or colleges. Canada and India finished talks on a deal to lower or remove tariffs on most of their trade."
+        }
+      ],
+      "tf": [
+        {
+          "s": "Canada and India kicked out each other's diplomats during their feud.",
+          "a": true,
+          "why": "The feud began in 2023, and the two countries forced each other's diplomats to leave in October 2024."
+        },
+        {
+          "s": "Canada and India continued their trade talks without a break during the feud.",
+          "a": false,
+          "why": "The two countries broke off their trade talks. They reached a deal only after a new prime minister took over in Canada."
+        },
+        {
+          "s": "The deal would remove some tariffs between Canada and India.",
+          "a": true,
+          "why": "The deal would bring down or remove tariffs on more than 95 percent of trade between the two countries."
+        },
+        {
+          "s": "Canada wants to branch out and do business with more countries.",
+          "a": true,
+          "why": "Canada sells most of its exported goods to the United States, and it wants to depend less on that one country."
+        },
+        {
+          "s": "The two leaders signed the final trade deal during the visit.",
+          "a": false,
+          "why": "The talks were finished, but the deal was not signed. Lawyers still had to look over the full text."
+        },
+        {
+          "s": "Most Canadians in the survey said they trusted India.",
+          "a": false,
+          "why": "About 65 percent said they did not trust India. Canada's prime minister had not won over everyone in his country."
+        }
+      ]
+    },
+    {
       "id": "japan-farm-workers-south-asia-2026",
       "number": 307,
       "headline": "Japan seeks more farm workers from South Asia",
