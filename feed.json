@@ -2,6 +2,476 @@
   "updated": "2026-12-14",
   "stories": [
     {
+      "id": "digital-euro-deal-2026",
+      "number": 312,
+      "headline": "Europe agrees on rules for a digital euro",
+      "badge": "Money",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n312-digital-euro-deal-2026-flat.webp",
+      "position": "center 40%",
+      "sources": [
+        {
+          "title": "Digital euro deal: innovation to secure sovereignty, privacy and stability (European Parliament)",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/digital-euro-deal-innovation-to-secure-sovereignty-privacy-and-stability"
+        },
+        {
+          "title": "EU agrees on deal to create a digital version of the euro (Euronews via Yahoo Finance)",
+          "url": "https://sg.finance.yahoo.com/news/eu-agrees-deal-create-digital-065108003.html"
+        },
+        {
+          "title": "Digital Euro Deal: Free Payments, 2027 Pilot, No-Cash Ban (FinanceFeeds)",
+          "url": "https://financefeeds.com/eu-digital-euro-deal-clears-way-for-2027-pilot/"
+        },
+        {
+          "title": "FAQs on the digital euro (European Central Bank)",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.en.html"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "On December 10, 2026, European Union [[negotiators]] agreed on rules for a digital euro, an electronic form of cash. It could work even without an [[internet connection]]. The deal would protect cash. Under the new rules, stores could not {{put up}} \"no cash\" signs. With a few [[exceptions]], they could not {{turn away}} customers who want to pay with [[bills]] and coins. The euro is the [[currency]] of 21 countries.",
+          "verbs": [
+            {
+              "display": "put up",
+              "base": "put up",
+              "correct": "To place something where people can see it",
+              "wrong": "To give each customer a copy of something",
+              "correctFirst": true,
+              "why": "Teachers put up posters in their classrooms. Restaurants put up their menus near the door. Under the new rules, stores could not put up \"no cash\" signs."
+            },
+            {
+              "display": "turn away",
+              "base": "turn away",
+              "correct": "To refuse to serve someone",
+              "wrong": "To charge someone more money",
+              "correctFirst": false,
+              "why": "Popular restaurants turn away customers when every table is full. Some clubs turn away people who wear shorts. With a few exceptions, stores could not turn away customers who want to pay with cash."
+            }
+          ]
+        },
+        {
+          "text": "People can already pay with a card or a bank app. But a digital euro, like paper money, would be [[issued]] by the European Central Bank, which [[manages]] the euro. People would {{sign up}} for it at a bank or a post office. It would be [[free of charge]] for basic use. People could shop with it or {{pay back}} a friend, even if the internet {{went out}}. The central bank says the payment [[data]] would not {{give away}} a person's [[identity]].",
+          "verbs": [
+            {
+              "display": "sign up",
+              "base": "sign up",
+              "correct": "To join a service or program",
+              "wrong": "To get advice about money",
+              "correctFirst": true,
+              "why": "Many parents sign up for text messages from the school. New members sign up for classes at the front desk. People would sign up for a digital euro account at a bank or a post office."
+            },
+            {
+              "display": "pay back",
+              "base": "pay back",
+              "correct": "To return money to someone you owe",
+              "wrong": "To give someone money as a gift",
+              "correctFirst": false,
+              "why": "He pays back his friends as soon as he can. She pays back her brother every Friday. People could use digital euros to pay back a friend."
+            },
+            {
+              "display": "went out",
+              "base": "go out",
+              "correct": "To stop working",
+              "wrong": "To work slowly",
+              "correctFirst": true,
+              "why": "The lights often go out during big storms. The power goes out a few times every winter. People could pay with digital euros even if the internet went out."
+            },
+            {
+              "display": "give away",
+              "base": "give away",
+              "correct": "To show something private or secret",
+              "wrong": "To check that something is correct",
+              "correctFirst": false,
+              "why": "His face always gives away his feelings. Some movie ads give away the ending. The central bank says the payment data would not give away a person's identity."
+            }
+          ]
+        },
+        {
+          "text": "With the digital euro, the European Union wants to {{move away from}} U.S. payment companies such as Visa and Mastercard. But some banks fear that customers would {{pull out}} too much money and turn it into digital euros. So there would be a [[limit]] on how many digital euros each person could have. The central bank's president has mentioned about 3,000 euros per person, but the deal did not set a number. Some people worry about their [[privacy]].",
+          "verbs": [
+            {
+              "display": "move away from",
+              "base": "move away from",
+              "correct": "To slowly stop using something",
+              "wrong": "To make someone follow new rules",
+              "correctFirst": true,
+              "why": "Many families move away from sugary drinks. Some offices move away from paper and keep their files online. The European Union wants to move away from companies such as Visa and Mastercard."
+            },
+            {
+              "display": "pull out",
+              "base": "pull out",
+              "correct": "To take money from a bank or investment",
+              "wrong": "To borrow more money than you can repay",
+              "correctFirst": false,
+              "why": "Nervous investors pull out their money when prices fall. People pull out their savings when they do not trust a bank. Some banks fear that customers would pull out too much money."
+            }
+          ]
+        },
+        {
+          "text": "First, the European Parliament and the [[member countries]] had to [[approve]] the deal. The central bank planned to {{try out}} the digital euro in a [[pilot program]] in 2027. Later, it would decide whether to {{roll out}} the new money, which was not expected before 2029. The central bank says the digital euro would not [[replace]] cash. People could {{fall back on}} bills and coins if [[electronic payments]] stopped working.",
+          "verbs": [
+            {
+              "display": "try out",
+              "base": "try out",
+              "correct": "To test something to see if it works",
+              "wrong": "To advertise something to the public",
+              "correctFirst": true,
+              "why": "Shoppers try out new phones in the store. Cooks try out new recipes before they add them to the menu. The central bank planned to try out the digital euro in 2027."
+            },
+            {
+              "display": "roll out",
+              "base": "roll out",
+              "correct": "To make something new available",
+              "wrong": "To raise the value of something",
+              "correctFirst": false,
+              "why": "Phone companies roll out new models every year. Big restaurants roll out new menus in the spring. The central bank would decide whether to roll out the digital euro."
+            },
+            {
+              "display": "fall back on",
+              "base": "fall back on",
+              "correct": "To use something when other things fail",
+              "wrong": "To borrow something for a short time",
+              "correctFirst": false,
+              "why": "Drivers fall back on paper maps when their phones lose power. Many people fall back on their savings when they lose a job. People could fall back on bills and coins if electronic payments stopped working."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Put up",
+          "def": "To place something where people can see it",
+          "ipa": "/pʊt ʌp/",
+          "ex": [
+            "We put up a sign for our garage sale.",
+            "The library put up a notice about its new hours.",
+            "She put up photos of her trip on the office wall."
+          ]
+        },
+        {
+          "verb": "Turn away",
+          "def": "To refuse to serve someone",
+          "ipa": "/tɝn əˈweɪ/",
+          "ex": [
+            "The bakery had to turn away customers because it had no bread.",
+            "The hotel was full and turned us away.",
+            "The doctor's office never turns away new patients."
+          ]
+        },
+        {
+          "verb": "Sign up",
+          "def": "To join a service or program",
+          "ipa": "/saɪn ʌp/",
+          "ex": [
+            "I signed up for a swimming class.",
+            "You can sign up for the library program online.",
+            "More than 50 people signed up for the cooking course."
+          ]
+        },
+        {
+          "verb": "Pay back",
+          "def": "To return money to someone you owe",
+          "ipa": "/peɪ bæk/",
+          "ex": [
+            "I'll pay you back on Monday.",
+            "He paid back his parents after he got a job.",
+            "Can you pay me back for the tickets?"
+          ]
+        },
+        {
+          "verb": "Go out",
+          "def": "To stop working",
+          "ipa": "/ɡoʊ aʊt/",
+          "ex": [
+            "The Wi-Fi went out in the middle of my meeting.",
+            "The lights went out, so we used candles.",
+            "Our heat went out on the coldest night of the year."
+          ]
+        },
+        {
+          "verb": "Give away",
+          "def": "To show something private or secret",
+          "ipa": "/ɡɪv əˈweɪ/",
+          "ex": [
+            "Please don't give away the surprise.",
+            "Her voice gave away how nervous she was.",
+            "He told us about the movie but didn't give away the ending."
+          ]
+        },
+        {
+          "verb": "Move away from",
+          "def": "To slowly stop using something",
+          "ipa": "/muv əˈweɪ frʌm/",
+          "ex": [
+            "Our school is moving away from printed textbooks.",
+            "The company moved away from plastic bags.",
+            "Many cities want to move away from gas-powered buses."
+          ]
+        },
+        {
+          "verb": "Pull out",
+          "def": "To take money from a bank or investment",
+          "ipa": "/pʊl aʊt/",
+          "ex": [
+            "She pulled out all her money and closed the account.",
+            "Investors pulled out millions of dollars in one day.",
+            "He pulled out some of his savings to buy a car."
+          ]
+        },
+        {
+          "verb": "Try out",
+          "def": "To test something to see if it works",
+          "ipa": "/traɪ aʊt/",
+          "ex": [
+            "I want to try out the new app before I pay for it.",
+            "We tried out three sofas at the store.",
+            "The nurses tried out the new machine for a month."
+          ]
+        },
+        {
+          "verb": "Roll out",
+          "def": "To make something new available",
+          "ipa": "/roʊl aʊt/",
+          "ex": [
+            "The bank rolled out a new app in June.",
+            "The city will roll out electric buses next year.",
+            "The store rolled out a home delivery service."
+          ]
+        },
+        {
+          "verb": "Fall back on",
+          "def": "To use something when other things fail",
+          "ipa": "/fɔl bæk ɑn/",
+          "ex": [
+            "If the printer breaks, we can fall back on the old one.",
+            "She has a teaching degree to fall back on.",
+            "When the GPS failed, we fell back on a paper map."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "negotiators",
+          "def": "People who try to reach a deal for a group or country",
+          "ipa": "/nəˈɡoʊʃiˌeɪtərz/",
+          "ex": [
+            "The workers sent two negotiators to the meeting.",
+            "Good negotiators listen carefully to the other side.",
+            "The negotiators talked until midnight."
+          ]
+        },
+        {
+          "word": "internet connection",
+          "def": "A link that lets a phone or computer use the internet",
+          "ipa": "/ˈɪntərˌnɛt kəˈnɛkʃən/",
+          "ex": [
+            "The hotel has a fast internet connection.",
+            "You need an internet connection to watch the class.",
+            "My internet connection is slow in the evening."
+          ]
+        },
+        {
+          "word": "exceptions",
+          "def": "People or things that a rule does not include",
+          "ipa": "/ɪkˈsɛpʃənz/",
+          "ex": [
+            "The museum is open every day, with a few exceptions.",
+            "Our teacher makes no exceptions for late homework.",
+            "There are exceptions to this spelling rule."
+          ]
+        },
+        {
+          "word": "bills",
+          "def": "Pieces of paper money",
+          "ipa": "/bɪlz/",
+          "ex": [
+            "He had three ten-dollar bills in his pocket.",
+            "The machine does not accept old bills.",
+            "She counted the bills twice."
+          ]
+        },
+        {
+          "word": "currency",
+          "def": "The type of money a country uses",
+          "ipa": "/ˈkɝənsi/",
+          "ex": [
+            "The dollar is the currency of the United States.",
+            "You can change your currency at the airport.",
+            "What currency do they use in Japan?"
+          ]
+        },
+        {
+          "word": "issued",
+          "def": "Officially made and provided for people to use",
+          "ipa": "/ˈɪʃud/",
+          "ex": [
+            "The passport was issued in 2024.",
+            "My library card was issued last week.",
+            "Every worker wears a card issued by the company."
+          ]
+        },
+        {
+          "word": "manages",
+          "def": "Controls something and makes decisions about it",
+          "ipa": "/ˈmænɪdʒɪz/",
+          "ex": [
+            "She manages a small hotel near the beach.",
+            "My brother manages the money for our family.",
+            "A city office manages the parks."
+          ]
+        },
+        {
+          "word": "free of charge",
+          "def": "Without having to pay",
+          "ipa": "/fri əv tʃɑrdʒ/",
+          "ex": [
+            "Children can enter the zoo free of charge.",
+            "The store fixed my watch free of charge.",
+            "Parking is free of charge on Sundays."
+          ]
+        },
+        {
+          "word": "data",
+          "def": "Information, often stored on a computer",
+          "ipa": "/ˈdeɪtə/",
+          "ex": [
+            "The phone company keeps data about your calls.",
+            "Scientists collected data about the weather.",
+            "Save your data before you turn the computer off."
+          ]
+        },
+        {
+          "word": "identity",
+          "def": "Who a person is",
+          "ipa": "/aɪˈdɛntəti/",
+          "ex": [
+            "You need a passport to prove your identity.",
+            "The police do not know the man's identity.",
+            "The winner wanted to keep her identity secret."
+          ]
+        },
+        {
+          "word": "limit",
+          "def": "The largest amount that is allowed",
+          "ipa": "/ˈlɪmɪt/",
+          "ex": [
+            "There is a limit of two bags for each traveler.",
+            "The limit on my credit card is $1,000.",
+            "The class has a limit of 20 students."
+          ]
+        },
+        {
+          "word": "privacy",
+          "def": "The right to keep your personal life and information to yourself",
+          "ipa": "/ˈpraɪvəsi/",
+          "ex": [
+            "Many people worry about their privacy online.",
+            "The website has strong rules about privacy.",
+            "The bank protects the privacy of its customers."
+          ]
+        },
+        {
+          "word": "member countries",
+          "def": "Countries that belong to a group",
+          "ipa": "/ˈmɛmbər ˈkʌntriz/",
+          "ex": [
+            "The member countries meet twice a year.",
+            "All member countries pay money to the group.",
+            "Two member countries voted no."
+          ]
+        },
+        {
+          "word": "approve",
+          "def": "To officially say yes to a plan",
+          "ipa": "/əˈpruv/",
+          "ex": [
+            "The manager has to approve my vacation.",
+            "The city did not approve the new parking lot.",
+            "Parents must approve the school trip."
+          ]
+        },
+        {
+          "word": "pilot program",
+          "def": "A small test of a new idea or service",
+          "ipa": "/ˈpaɪlət ˈproʊˌɡræm/",
+          "ex": [
+            "The school started a pilot program with ten students.",
+            "The city's pilot program for free buses lasted a year.",
+            "If the pilot program works, every store will get the machines."
+          ]
+        },
+        {
+          "word": "replace",
+          "def": "To take the place of something",
+          "ipa": "/rɪˈpleɪs/",
+          "ex": [
+            "Video calls cannot replace a real visit.",
+            "New lights will replace the old ones.",
+            "Email replaced most paper letters at our office."
+          ]
+        },
+        {
+          "word": "electronic payments",
+          "def": "Ways to pay with a card, phone or computer",
+          "ipa": "/ɪˌlɛkˈtrɑnɪk ˈpeɪmənts/",
+          "ex": [
+            "The small café does not take electronic payments.",
+            "Electronic payments are faster than checks.",
+            "Most taxis in the city accept electronic payments."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "Europe agreed on rules for a digital form of cash that could work without the internet. The same deal would protect paper money, but the new system still needed approval and testing.",
+          "a": true,
+          "why": "Negotiators agreed on the rules, but the European Parliament and the member countries had to approve them. The central bank planned to try out the digital euro first."
+        },
+        {
+          "s": "European leaders made a deal to replace bills and coins with a digital euro. Shoppers would have to pay by phone, and businesses could refuse any customer who only had paper money.",
+          "a": false,
+          "why": "Close, but the deal would protect cash, not replace it. With a few exceptions, stores could not turn away customers who pay with bills and coins."
+        },
+        {
+          "s": "Several big banks in Europe raised their fees for using credit cards in other countries. Many travelers complained about the higher costs, so some banks promised to lower them again.",
+          "a": false,
+          "why": "The news is about a deal on a digital euro, not about credit card fees. It would be a new form of money that people sign up for at a bank or a post office."
+        }
+      ],
+      "tf": [
+        {
+          "s": "Under the deal, stores could not put up \"no cash\" signs.",
+          "a": true,
+          "why": "The deal would protect cash. Under the new rules, these signs would not be allowed."
+        },
+        {
+          "s": "The digital euro would work only with an internet connection.",
+          "a": false,
+          "why": "People could pay with digital euros even if the internet went out."
+        },
+        {
+          "s": "The European Union wants to move away from U.S. payment companies.",
+          "a": true,
+          "why": "With the digital euro, it wants people to use companies such as Visa and Mastercard less."
+        },
+        {
+          "s": "Some banks fear that customers would pull out too much money.",
+          "a": true,
+          "why": "Banks worry that people would turn too much of their money into digital euros. This is why there would be a limit."
+        },
+        {
+          "s": "The central bank plans to replace all cash with digital euros.",
+          "a": false,
+          "why": "Paper money would remain in use. People could fall back on bills and coins if electronic payments stopped working."
+        },
+        {
+          "s": "The digital euro was ready to use as soon as the deal was made.",
+          "a": false,
+          "why": "It was not ready. The central bank planned to try out the digital euro before it decided whether to roll it out."
+        }
+      ]
+    },
+    {
       "id": "world-oldest-person-whitehead-2026",
       "number": 311,
       "headline": "Naomi Whitehead, 116, is named world's oldest person",
