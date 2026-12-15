@@ -2,6 +2,506 @@
   "updated": "2026-12-15",
   "stories": [
     {
+      "id": "serbia-factory-blast-2026",
+      "number": 315,
+      "headline": "Factory explosions in Serbia force thousands to leave",
+      "badge": "World",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n315-serbia-factory-blast-2026-flat.webp",
+      "position": "center 40%",
+      "sources": [
+        {
+          "title": "Serbia explosion: Blast at Prva Iskra explosives factory kills 11 and injures more than 1,700 (BBC News)",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o"
+        },
+        {
+          "title": "Serbia explosion: Survivors describe waking to screams and blasts rocking homes (BBC News)",
+          "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o"
+        },
+        {
+          "title": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring over 1,700 (PBS News)",
+          "url": "https://www.pbs.org/newshour/world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700"
+        },
+        {
+          "title": "After blasts at explosives plant kill 11 and injure 1,700 Serbia declares three days of mourning (ABC News Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-13/serbia-mourns-explosives-factory-blasts-11-dead/107493680"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Before dawn on December 12, 2026, explosions {{woke people up}} in a small town near the [[capital]] of Serbia, a country in southeast Europe. Many thought it was an earthquake. But [[explosives]] had {{gone off}} at a factory in the town. Scientists [[recorded]] more than 10 [[blasts]] in 15 minutes. The shaking was as strong as a [[magnitude]] 2.8 earthquake. The blasts {{blew out}} windows and badly damaged many homes. By that evening, officials said at least 11 people had died and more than 1,700 were [[injured]].",
+          "verbs": [
+            {
+              "display": "woke people up",
+              "base": "wake up",
+              "correct": "To make someone stop sleeping",
+              "wrong": "To make someone call the police",
+              "correctFirst": true,
+              "why": "Loud trucks wake up the whole street every morning. My dog wakes me up at six o'clock. The explosions woke people up in a small town in Serbia."
+            },
+            {
+              "display": "gone off",
+              "base": "go off",
+              "correct": "To explode suddenly",
+              "wrong": "To fall and hit the ground",
+              "correctFirst": false,
+              "why": "Fireworks go off over the lake every Fourth of July. Old bombs sometimes go off when workers move them. Explosives had gone off at a factory in the town."
+            },
+            {
+              "display": "blew out",
+              "base": "blow out",
+              "correct": "To break something with great force",
+              "wrong": "To cover something with thick dust",
+              "correctFirst": true,
+              "why": "Very strong storms blow out windows in tall buildings. A gas explosion often blows out the windows of nearby homes. The blasts at the factory blew out windows in the town."
+            }
+          ]
+        },
+        {
+          "text": "The factory made explosives for [[military]] and [[civilian]] use. Its director told [[local media]] that the first blast happened in a building used for drying explosives. A huge fire {{broke out}}, and many factory buildings were {{wiped out}}. Firefighters stopped the fire before it reached a part of the factory with more explosives. One firefighter died. On December 12, the [[cause]] of the explosions was not clear, and the [[authorities]] were {{looking into}} it.",
+          "verbs": [
+            {
+              "display": "broke out",
+              "base": "break out",
+              "correct": "To start suddenly",
+              "wrong": "To burn for many days",
+              "correctFirst": false,
+              "why": "Fires break out in dry forests every summer. Fights sometimes break out after big games. A huge fire broke out at the factory."
+            },
+            {
+              "display": "wiped out",
+              "base": "wipe out",
+              "correct": "To destroy completely",
+              "wrong": "To lock for safety",
+              "correctFirst": true,
+              "why": "Big floods wipe out roads and bridges. Forest fires wipe out many homes every year. Many factory buildings were wiped out."
+            },
+            {
+              "display": "looking into",
+              "base": "look into",
+              "correct": "To try to learn more about something",
+              "wrong": "To expect more news about something",
+              "correctFirst": false,
+              "why": "The police look into every car accident on this road. Our manager looks into complaints from customers. The authorities were looking into the cause of the explosions."
+            }
+          ]
+        },
+        {
+          "text": "Officials feared more explosions and ordered an [[evacuation]] of the town, which has about 6,000 residents. By that night, about 95 percent of them had {{gotten out}}, according to Serbia's [[state broadcaster]]. About 300 people went to [[temporary shelters]] in elementary schools. Serbia's [[acting president]] told residents to {{stay away}} because the town was not safe. Health officials asked people in the area not to drink the [[tap water]].",
+          "verbs": [
+            {
+              "display": "gotten out",
+              "base": "get out",
+              "correct": "To leave a dangerous place",
+              "wrong": "To receive medical care",
+              "correctFirst": true,
+              "why": "Workers get out quickly when they smell gas. Families get out before the storm reaches the coast. About 95 percent of the town's residents had gotten out by that night."
+            },
+            {
+              "display": "stay away",
+              "base": "stay away",
+              "correct": "To not go near a place",
+              "wrong": "To walk in small groups",
+              "correctFirst": false,
+              "why": "Swimmers stay away when the ocean is rough. Smart hikers stay away from the edge of the cliff. The acting president told residents to stay away because the town was not safe."
+            }
+          ]
+        },
+        {
+          "text": "In the capital, people waited in line to [[donate blood]] for the injured. Others {{dropped off}} food and clothes downtown. Doctors and nurses worked on their [[days off]], and volunteers {{gave out}} [[blankets]] and bottled water. Many people offered to {{take in}} residents who had to leave. After the evacuation, animal groups organized help for pets left in the town. Serbia declared three days of [[national mourning]], starting December 13.",
+          "verbs": [
+            {
+              "display": "dropped off",
+              "base": "drop off",
+              "correct": "To bring something and leave it there",
+              "wrong": "To sell something to raise money",
+              "correctFirst": true,
+              "why": "Neighbors drop off old clothes at the church. He drops off his shirts at the dry cleaner every Monday. People dropped off food and clothes downtown."
+            },
+            {
+              "display": "gave out",
+              "base": "give out",
+              "correct": "To provide things to many people",
+              "wrong": "To buy things with your own money",
+              "correctFirst": false,
+              "why": "The bank gives out free calendars every January. Teachers give out books on the first day of school. Volunteers gave out blankets and bottled water."
+            },
+            {
+              "display": "take in",
+              "base": "take in",
+              "correct": "To give someone a place to stay",
+              "wrong": "To drive someone to a hospital",
+              "correctFirst": false,
+              "why": "Some families take in foreign students for the school year. My grandparents take in relatives who need a home. Many people offered to take in residents who had to leave the town."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Wake up",
+          "def": "To make someone stop sleeping",
+          "ipa": "/weɪk ʌp/",
+          "ex": [
+            "The thunder woke up the baby.",
+            "Please wake me up at seven.",
+            "A phone call woke us up in the middle of the night."
+          ]
+        },
+        {
+          "verb": "Go off",
+          "def": "To explode suddenly",
+          "ipa": "/ɡoʊ ɔf/",
+          "ex": [
+            "The bomb went off in an empty field.",
+            "The fireworks went off too early.",
+            "A firecracker went off in their backyard."
+          ]
+        },
+        {
+          "verb": "Blow out",
+          "def": "To break something with great force",
+          "ipa": "/bloʊ aʊt/",
+          "ex": [
+            "The storm blew out two windows in our kitchen.",
+            "The explosion blew out the doors of the shop.",
+            "Strong winds blew out the glass in the office building."
+          ]
+        },
+        {
+          "verb": "Break out",
+          "def": "To start suddenly",
+          "ipa": "/breɪk aʊt/",
+          "ex": [
+            "A fire broke out in the hotel kitchen.",
+            "An argument broke out at the meeting.",
+            "A fight broke out after the soccer game."
+          ]
+        },
+        {
+          "verb": "Wipe out",
+          "def": "To destroy completely",
+          "ipa": "/waɪp aʊt/",
+          "ex": [
+            "The hurricane wiped out the fishing village.",
+            "The flood wiped out three bridges.",
+            "A fire wiped out the old market."
+          ]
+        },
+        {
+          "verb": "Look into",
+          "def": "To try to learn more about something",
+          "ipa": "/lʊk ˈɪntu/",
+          "ex": [
+            "The airline promised to look into the delay.",
+            "Two detectives are looking into the robbery.",
+            "The school will look into the problem with the heating."
+          ]
+        },
+        {
+          "verb": "Get out",
+          "def": "To leave a dangerous place",
+          "ipa": "/ɡɛt aʊt/",
+          "ex": [
+            "Everyone got out before the roof fell.",
+            "The smoke was thick, but we got out safely.",
+            "The alarm rang, so we got out fast."
+          ]
+        },
+        {
+          "verb": "Stay away",
+          "def": "To not go near a place",
+          "ipa": "/steɪ əˈweɪ/",
+          "ex": [
+            "The bridge is icy, so please stay away.",
+            "The sign tells visitors to stay away from the old mine.",
+            "The police asked drivers to stay away from downtown."
+          ]
+        },
+        {
+          "verb": "Drop off",
+          "def": "To bring something and leave it there",
+          "ipa": "/drɑp ɔf/",
+          "ex": [
+            "I need to drop off these books at the library.",
+            "She dropped off a cake for the school party.",
+            "You can drop off the forms at the front desk."
+          ]
+        },
+        {
+          "verb": "Give out",
+          "def": "To provide things to many people",
+          "ipa": "/ɡɪv aʊt/",
+          "ex": [
+            "The hotel gives out maps of the city.",
+            "They gave out free hats at the game.",
+            "Volunteers will give out water during the race."
+          ]
+        },
+        {
+          "verb": "Take in",
+          "def": "To give someone a place to stay",
+          "ipa": "/teɪk ɪn/",
+          "ex": [
+            "Our neighbors took us in after the flood.",
+            "She took in her cousin when he lost his apartment.",
+            "The couple took in two students from Brazil."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "explosives",
+          "def": "Materials that can explode",
+          "ipa": "/ɪkˈsploʊsɪvz/",
+          "ex": [
+            "The workers used explosives to make a tunnel.",
+            "Trucks that carry explosives must drive slowly.",
+            "The company keeps its explosives in a locked building."
+          ]
+        },
+        {
+          "word": "capital",
+          "def": "The city where a country's government is",
+          "ipa": "/ˈkæpətəl/",
+          "ex": [
+            "Ottawa is the capital of Canada.",
+            "The president lives in the capital.",
+            "We took a train to the capital to see the museums."
+          ]
+        },
+        {
+          "word": "recorded",
+          "def": "Measured something and saved the information",
+          "ipa": "/rɪˈkɔrdɪd/",
+          "ex": [
+            "The weather station recorded three inches of rain.",
+            "The nurse recorded my temperature every hour.",
+            "Scientists recorded the highest wind speed at noon."
+          ]
+        },
+        {
+          "word": "blasts",
+          "def": "Explosions",
+          "ipa": "/blæsts/",
+          "ex": [
+            "We heard two loud blasts from the mine.",
+            "The blasts broke windows across the street.",
+            "Workers stood far from the blasts."
+          ]
+        },
+        {
+          "word": "magnitude",
+          "def": "A number that shows how strong an earthquake is",
+          "ipa": "/ˈmæɡnəˌtud/",
+          "ex": [
+            "A magnitude 7 earthquake can destroy buildings.",
+            "What was the magnitude of the earthquake?",
+            "The website shows the magnitude of each earthquake."
+          ]
+        },
+        {
+          "word": "injured",
+          "def": "Hurt, often in an accident",
+          "ipa": "/ˈɪndʒərd/",
+          "ex": [
+            "Two people were injured in the car accident.",
+            "The injured player left the game.",
+            "Luckily, nobody was injured in the fire."
+          ]
+        },
+        {
+          "word": "military",
+          "def": "Connected with a country's army, navy or air force",
+          "ipa": "/ˈmɪləˌtɛri/",
+          "ex": [
+            "He drove a military truck in the army.",
+            "The old military airport is a park today.",
+            "My sister works at a military hospital."
+          ]
+        },
+        {
+          "word": "civilian",
+          "def": "Not connected with the army, navy or air force",
+          "ipa": "/səˈvɪljən/",
+          "ex": [
+            "The airport has both army planes and civilian planes.",
+            "He left the army and found a civilian job.",
+            "The road is open to civilian cars."
+          ]
+        },
+        {
+          "word": "local media",
+          "def": "News companies that report on one area",
+          "ipa": "/ˈloʊkəl ˈmidiə/",
+          "ex": [
+            "The mayor spoke to local media after the meeting.",
+            "The new school got a lot of attention from local media.",
+            "The fire was the top story in local media."
+          ]
+        },
+        {
+          "word": "cause",
+          "def": "The thing that makes something happen",
+          "ipa": "/kɔz/",
+          "ex": [
+            "The cause of the accident was ice on the road.",
+            "Doctors found the cause of her headaches.",
+            "Nobody knows the cause of the fire."
+          ]
+        },
+        {
+          "word": "authorities",
+          "def": "The people or groups with official power in a place",
+          "ipa": "/əˈθɔrətiz/",
+          "ex": [
+            "The authorities closed the beach after the storm.",
+            "She reported the stolen car to the authorities.",
+            "The authorities asked people to drive slowly."
+          ]
+        },
+        {
+          "word": "evacuation",
+          "def": "The act of moving people from a dangerous place",
+          "ipa": "/ɪˌvækjuˈeɪʃən/",
+          "ex": [
+            "The flood led to the evacuation of the whole village.",
+            "Our school practices an evacuation twice a year.",
+            "The evacuation of the hotel took ten minutes."
+          ]
+        },
+        {
+          "word": "state broadcaster",
+          "def": "A TV and radio company that the government owns",
+          "ipa": "/steɪt ˈbrɔdˌkæstər/",
+          "ex": [
+            "The state broadcaster showed the president's speech.",
+            "He reads the news for the state broadcaster.",
+            "The state broadcaster has three TV channels."
+          ]
+        },
+        {
+          "word": "temporary shelters",
+          "def": "Safe places where people stay for a short time",
+          "ipa": "/ˈtɛmpəˌrɛri ˈʃɛltərz/",
+          "ex": [
+            "The city opened temporary shelters during the cold week.",
+            "Families slept in temporary shelters after the hurricane.",
+            "Volunteers cooked meals at the temporary shelters."
+          ]
+        },
+        {
+          "word": "acting president",
+          "def": "A person who does the president's job for a short time",
+          "ipa": "/ˈæktɪŋ ˈprɛzədənt/",
+          "ex": [
+            "The vice president became acting president for two weeks.",
+            "The college has an acting president until June.",
+            "The acting president spoke to the country on TV."
+          ]
+        },
+        {
+          "word": "tap water",
+          "def": "Water that comes through the pipes in a building",
+          "ipa": "/tæp ˈwɔtər/",
+          "ex": [
+            "Is the tap water safe to drink here?",
+            "I use tap water to make coffee.",
+            "The tap water in our town tastes good."
+          ]
+        },
+        {
+          "word": "donate blood",
+          "def": "To give some of your blood to help sick or hurt people",
+          "ipa": "/ˈdoʊneɪt blʌd/",
+          "ex": [
+            "I donate blood twice a year.",
+            "You can donate blood at the hospital on Friday.",
+            "Healthy adults can donate blood in about an hour."
+          ]
+        },
+        {
+          "word": "days off",
+          "def": "Days when you do not have to work",
+          "ipa": "/deɪz ɔf/",
+          "ex": [
+            "I have two days off every week.",
+            "She spends her days off with her kids.",
+            "Nurses often have days off in the middle of the week."
+          ]
+        },
+        {
+          "word": "blankets",
+          "def": "Warm covers for a bed or a person",
+          "ipa": "/ˈblæŋkəts/",
+          "ex": [
+            "We keep extra blankets in the closet.",
+            "It was cold, so I asked for two more blankets.",
+            "The hotel washes its blankets every week."
+          ]
+        },
+        {
+          "word": "national mourning",
+          "def": "A time when a whole country shows sadness about deaths",
+          "ipa": "/ˈnæʃənəl ˈmɔrnɪŋ/",
+          "ex": [
+            "The concert was canceled during national mourning.",
+            "Flags were lowered for a week of national mourning.",
+            "The country had a day of national mourning after the plane crash."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "Explosions at a factory in Serbia killed at least 11 people and damaged many homes. Most people in the town had to leave, and many others gave blood and supplies or offered a place to stay.",
+          "a": true,
+          "why": "Explosives went off at the factory before dawn. People dropped off food and clothes in the capital, and many offered to take in residents."
+        },
+        {
+          "s": "A strong earthquake hit a small town in Serbia and caused a deadly explosion at a factory. Residents were told to leave, and volunteers from the capital brought them food and clothes.",
+          "a": false,
+          "why": "Close, but there was no earthquake before the explosions. Many residents only thought it was one when the explosions woke them up."
+        },
+        {
+          "s": "Serbia plans to close an old factory because it makes the air and water in one town dirty. Hundreds of workers may lose their jobs, so the government promised to help them find new ones.",
+          "a": false,
+          "why": "Serbia did not announce a plan to close a dirty factory. Explosives went off at a factory, and at least 11 people died."
+        }
+      ],
+      "tf": [
+        {
+          "s": "Many people first thought that the explosions were an earthquake.",
+          "a": true,
+          "why": "The explosions woke people up before dawn, and the ground shook as it does in a small earthquake."
+        },
+        {
+          "s": "The explosions damaged the factory but did not damage any homes.",
+          "a": false,
+          "why": "The blasts blew out windows and badly damaged many homes in the town."
+        },
+        {
+          "s": "Officials knew the cause of the explosions on December 12.",
+          "a": false,
+          "why": "The cause was not clear that day, and the authorities were looking into it."
+        },
+        {
+          "s": "Most of the town's residents left after the explosions.",
+          "a": true,
+          "why": "Officials ordered an evacuation, and about 95 percent of the residents had gotten out by that night."
+        },
+        {
+          "s": "The acting president told residents to return home that evening.",
+          "a": false,
+          "why": "He told them to stay away because the town was not safe."
+        },
+        {
+          "s": "People in Serbia's capital brought supplies to help others.",
+          "a": true,
+          "why": "They dropped off food and clothes downtown. Others waited in line to donate blood."
+        }
+      ]
+    },
+    {
       "id": "us-vietnam-india-trade-deals-2026",
       "number": 314,
       "headline": "The U.S. signs trade deals with Vietnam and India",
