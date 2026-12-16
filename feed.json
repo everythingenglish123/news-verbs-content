@@ -2,6 +2,524 @@
   "updated": "2026-12-16",
   "stories": [
     {
+      "id": "fukushima-town-reopens-2026",
+      "number": 318,
+      "headline": "Japan decides to reopen part of a Fukushima town",
+      "badge": "World",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n318-fukushima-town-reopens-2026-flat.webp",
+      "position": "center 50%",
+      "sources": [
+        {
+          "title": "Evacuation Order to Be Lifted for Part of Futaba on Dec. 21 (Jiji Press)",
+          "url": "https://jen.jiji.com/japan/politics/2026121101127/"
+        },
+        {
+          "title": "How Two Fukushima Towns Rebuilt Their Centers After Everyone Left, and Who Actually Uses Them (Built Responses)",
+          "url": "https://builtresponses.substack.com/p/coming-back-not-moving-back"
+        },
+        {
+          "title": "Fukushima town lifts evacuation order, allowing former residents to return 11 years after nuclear disaster (CNN via ABC 17 News)",
+          "url": "https://abc17news.com/news/2022/08/30/fukushima-town-lifts-evacuation-order-allowing-former-residents-to-return-11-years-after-nuclear-disaster/"
+        },
+        {
+          "title": "Evacuation order lifted for Fukushima plant host town 11 years after disaster (Xinhua)",
+          "url": "https://english.news.cn/asiapacific/20220830/58e77425554f4a1ebd208c703b646247/c.html"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "In 2011, a [[nuclear accident]] forced everyone to leave a town in northeastern Japan. On December 11, 2026, Japan's government decided to let people {{move back}} to another part of the town. The [[evacuation order]] there would end on December 21. The area covers about 280 [[acres]] and was {{closed off}} after the accident. Officials said [[radiation]] there was certain to fall below the government's limit. On December 1, 146 people were still [[registered]] as [[residents]] there, even though the evacuation order was in place. The government did not say how many planned to return.",
+          "verbs": [
+            {
+              "display": "move back",
+              "base": "move back",
+              "correct": "To return to live in a place you left",
+              "wrong": "To take your business to a new place",
+              "correctFirst": true,
+              "why": "Many students move back to their hometown after college. Some workers move back to the city when their children grow up. Japan's government decided to let people move back to another part of the town."
+            },
+            {
+              "display": "closed off",
+              "base": "close off",
+              "correct": "To stop people from entering a place",
+              "wrong": "To make a place bigger than before",
+              "correctFirst": false,
+              "why": "The police close off the street after a bad accident. Workers close off the beach when the water is dirty. This part of the town was closed off after the nuclear accident."
+            }
+          ]
+        },
+        {
+          "text": "On March 11, 2011, a [[magnitude]] 9.0 earthquake near Japan's coast caused a [[tsunami]]. This led to a [[meltdown]] at a [[nuclear power plant]] that is partly in the town. About 7,100 people in the town {{left behind}} homes, shops and cars. The radiation {{kept people away}} for years. Workers {{cleaned up}} some areas, and part of the town reopened in August 2022.",
+          "verbs": [
+            {
+              "display": "left behind",
+              "base": "leave behind",
+              "correct": "To not take something when you go",
+              "wrong": "To sell something for a low price",
+              "correctFirst": true,
+              "why": "Hotel guests often leave behind phone chargers. Families leave behind old furniture when they move. The town's people left behind homes, shops and cars."
+            },
+            {
+              "display": "kept people away",
+              "base": "keep away",
+              "correct": "To make someone avoid a place",
+              "wrong": "To make someone stay indoors",
+              "correctFirst": false,
+              "why": "High prices keep shoppers away from that store. Bad weather keeps tourists away from the beach. Radiation kept people away from the town for years."
+            },
+            {
+              "display": "cleaned up",
+              "base": "clean up",
+              "correct": "To remove dirt or danger from a place",
+              "wrong": "To build new homes and roads in a place",
+              "correctFirst": true,
+              "why": "Volunteers clean up the park every spring. City workers clean up the streets after a storm. Workers cleaned up some areas of the town, and one part reopened in August 2022."
+            }
+          ]
+        },
+        {
+          "text": "In March 2026, a newspaper in Japan reported that 193 people lived in the town, and more than half were [[newcomers]]. In fall 2025, officials did a [[survey]] to {{find out}} if families planned to return. About a quarter of the [[households]] that answered were {{thinking it over}}. About 53 percent said they would not return. Many of those families had {{started over}} in new homes [[elsewhere]]. Many also said their old homes had been {{torn down}}.",
+          "verbs": [
+            {
+              "display": "find out",
+              "base": "find out",
+              "correct": "To get information about something",
+              "wrong": "To help people decide something",
+              "correctFirst": false,
+              "why": "Parents call the school to find out when classes start. Shoppers go online to find out the price of a new phone. Officials did a survey to find out if the town's families planned to return."
+            },
+            {
+              "display": "thinking it over",
+              "base": "think over",
+              "correct": "To consider something carefully",
+              "wrong": "To wait for news about something",
+              "correctFirst": true,
+              "why": "Smart buyers think over a big purchase for a few days. She always thinks over a job offer before she answers. About a quarter of the households were thinking it over."
+            },
+            {
+              "display": "started over",
+              "base": "start over",
+              "correct": "To begin again after a big change",
+              "wrong": "To live with other family members",
+              "correctFirst": false,
+              "why": "Some people start over in a new city after they lose a job. Many families start over in another country. Many of the families who decided not to return had started over in new homes elsewhere."
+            },
+            {
+              "display": "torn down",
+              "base": "tear down",
+              "correct": "To destroy a building on purpose",
+              "wrong": "To sell a building to someone new",
+              "correctFirst": true,
+              "why": "Builders tear down old houses to make space for apartments. The city tears down empty buildings that are not safe. Many families also said their old homes had been torn down."
+            }
+          ]
+        },
+        {
+          "text": "Many families wanted to keep [[ties]] with the town. Among those who were not returning or [[undecided]], 68 percent wanted to visit [[from time to time]]. People can {{stop by}} a new [[town hall]] with space for [[public events]]. The town wants to {{bring people back}} to live there. Workers at the [[damaged]] plant may need another 30 to 40 years to {{take it apart}}.",
+          "verbs": [
+            {
+              "display": "stop by",
+              "base": "stop by",
+              "correct": "To visit a place for a short time",
+              "wrong": "To rent a place for a short time",
+              "correctFirst": false,
+              "why": "Many people stop by the bakery on their way to work. My neighbors often stop by our house on Sundays. People can stop by the town's new town hall."
+            },
+            {
+              "display": "bring people back",
+              "base": "bring back",
+              "correct": "To make people return to a place",
+              "wrong": "To find work for people in a place",
+              "correctFirst": true,
+              "why": "Good food brings customers back to the same restaurant. Low prices bring tourists back every summer. The town wants to bring people back to live there."
+            },
+            {
+              "display": "take it apart",
+              "base": "take apart",
+              "correct": "To separate something into pieces",
+              "wrong": "To make something safe to use again",
+              "correctFirst": false,
+              "why": "Mechanics take apart an engine to repair it. Movers take apart large beds before they carry them. Workers at the damaged plant may need another 30 to 40 years to take it apart."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Move back",
+          "def": "To return to live in a place you left",
+          "ipa": "/muv bæk/",
+          "ex": [
+            "She moved back to Chicago to be near her parents.",
+            "We want to move back to our old neighborhood.",
+            "He moved back home after two years abroad."
+          ]
+        },
+        {
+          "verb": "Close off",
+          "def": "To stop people from entering a place",
+          "ipa": "/kloʊz ɔf/",
+          "ex": [
+            "The museum closed off two rooms for repairs.",
+            "They closed off the bridge because of the ice.",
+            "The school will close off the gym this weekend."
+          ]
+        },
+        {
+          "verb": "Leave behind",
+          "def": "To not take something when you go",
+          "ipa": "/liv bɪˈhaɪnd/",
+          "ex": [
+            "Someone left behind a blue jacket on the bus.",
+            "We had to leave behind most of our books.",
+            "The last owners left behind an old piano."
+          ]
+        },
+        {
+          "verb": "Keep away",
+          "def": "To make someone avoid a place",
+          "ipa": "/kip əˈweɪ/",
+          "ex": [
+            "The loud noise kept customers away all day.",
+            "A tall fence keeps strangers away from the pool.",
+            "The rain kept many fans away from the game."
+          ]
+        },
+        {
+          "verb": "Clean up",
+          "def": "To remove dirt or danger from a place",
+          "ipa": "/klin ʌp/",
+          "ex": [
+            "It took two days to clean up the oil on the beach.",
+            "We cleaned up the kitchen after dinner.",
+            "The company paid to clean up the dirty river."
+          ]
+        },
+        {
+          "verb": "Find out",
+          "def": "To get information about something",
+          "ipa": "/faɪnd aʊt/",
+          "ex": [
+            "I need to find out what time the train leaves.",
+            "She found out where the meeting was.",
+            "Call the doctor to find out your test results."
+          ]
+        },
+        {
+          "verb": "Think over",
+          "def": "To consider something carefully",
+          "ipa": "/θɪŋk ˈoʊvər/",
+          "ex": [
+            "Please think over our offer and call me on Monday.",
+            "I thought it over and decided to take the class.",
+            "Take a few days to think it over."
+          ]
+        },
+        {
+          "verb": "Start over",
+          "def": "To begin again after a big change",
+          "ipa": "/stɑrt ˈoʊvər/",
+          "ex": [
+            "After the divorce, he started over in a new town.",
+            "The fire destroyed their shop, so they had to start over.",
+            "She quit her job and started over as a nurse."
+          ]
+        },
+        {
+          "verb": "Tear down",
+          "def": "To destroy a building on purpose",
+          "ipa": "/tɛr daʊn/",
+          "ex": [
+            "They tore down the old theater last summer.",
+            "The city plans to tear down the empty factory.",
+            "Workers tore down our garage in one day."
+          ]
+        },
+        {
+          "verb": "Stop by",
+          "def": "To visit a place for a short time",
+          "ipa": "/stɑp baɪ/",
+          "ex": [
+            "Can you stop by my office after lunch?",
+            "We stopped by the farmers market this morning.",
+            "I'll stop by the pharmacy on my way home."
+          ]
+        },
+        {
+          "verb": "Bring back",
+          "def": "To make people return to a place",
+          "ipa": "/brɪŋ bæk/",
+          "ex": [
+            "The free concerts brought visitors back to downtown.",
+            "Higher pay may bring teachers back to our schools.",
+            "The new menu brought many customers back."
+          ]
+        },
+        {
+          "verb": "Take apart",
+          "def": "To separate something into pieces",
+          "ipa": "/teɪk əˈpɑrt/",
+          "ex": [
+            "He took apart his bike to clean it.",
+            "We had to take the desk apart to move it.",
+            "My daughter loves to take old radios apart."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "nuclear accident",
+          "def": "A dangerous event at a place that makes nuclear energy",
+          "ipa": "/ˈnukliər ˈæksədənt/",
+          "ex": [
+            "The film is about a nuclear accident in the 1980s.",
+            "Workers train for what to do in a nuclear accident.",
+            "A nuclear accident can make land unsafe for years."
+          ]
+        },
+        {
+          "word": "evacuation order",
+          "def": "An official order to leave a dangerous place",
+          "ipa": "/ɪˌvækjuˈeɪʃən ˈɔrdər/",
+          "ex": [
+            "The fire was close, so the city gave an evacuation order.",
+            "We packed a bag after we heard the evacuation order.",
+            "The evacuation order ended when the storm passed."
+          ]
+        },
+        {
+          "word": "acres",
+          "def": "Units used to measure the size of land",
+          "ipa": "/ˈeɪkərz/",
+          "ex": [
+            "My uncle's farm has 50 acres of corn.",
+            "The new park covers ten acres.",
+            "They bought two acres of land near the lake."
+          ]
+        },
+        {
+          "word": "radiation",
+          "def": "Energy that can harm the body in large amounts",
+          "ipa": "/ˌreɪdiˈeɪʃən/",
+          "ex": [
+            "X-rays use a small amount of radiation.",
+            "The machine measures radiation in the air.",
+            "Too much radiation can make people sick."
+          ]
+        },
+        {
+          "word": "registered",
+          "def": "Officially listed in public records",
+          "ipa": "/ˈrɛdʒɪstərd/",
+          "ex": [
+            "Are you registered to vote in this state?",
+            "The car is registered in my sister's name.",
+            "Our dog is registered with the city."
+          ]
+        },
+        {
+          "word": "residents",
+          "def": "People whose official home is in a place",
+          "ipa": "/ˈrɛzədənts/",
+          "ex": [
+            "City residents can use the pool for free.",
+            "The building's residents share a laundry room.",
+            "Residents asked the mayor for a safer road."
+          ]
+        },
+        {
+          "word": "magnitude",
+          "def": "A number that shows how strong an earthquake is",
+          "ipa": "/ˈmæɡnəˌtud/",
+          "ex": [
+            "The earthquake had a magnitude of 4.8.",
+            "Scientists reported the magnitude a few minutes later.",
+            "A magnitude 3 earthquake rarely causes damage."
+          ]
+        },
+        {
+          "word": "tsunami",
+          "def": "Very large ocean waves, often caused by an earthquake",
+          "ipa": "/tsuˈnɑmi/",
+          "ex": [
+            "The hotel has a plan in case of a tsunami.",
+            "People ran to high ground before the tsunami.",
+            "The tsunami reached the island in 20 minutes."
+          ]
+        },
+        {
+          "word": "meltdown",
+          "def": "A serious accident when nuclear fuel gets too hot and melts",
+          "ipa": "/ˈmɛltˌdaʊn/",
+          "ex": [
+            "The plant has a special system to prevent a meltdown.",
+            "Our teacher showed us a film about a nuclear meltdown.",
+            "A meltdown can put radiation into the air."
+          ]
+        },
+        {
+          "word": "nuclear power plant",
+          "def": "A place that makes electricity from nuclear energy",
+          "ipa": "/ˈnukliər ˈpaʊər plænt/",
+          "ex": [
+            "My cousin is an engineer at a nuclear power plant.",
+            "The nuclear power plant makes electricity for two states.",
+            "The country plans to build a new nuclear power plant."
+          ]
+        },
+        {
+          "word": "newcomers",
+          "def": "People who have just started living in a place",
+          "ipa": "/ˈnuˌkʌmərz/",
+          "ex": [
+            "The library has free English classes for newcomers.",
+            "Newcomers to our building get a welcome letter.",
+            "The club holds a dinner for newcomers every fall."
+          ]
+        },
+        {
+          "word": "survey",
+          "def": "A set of questions you ask many people",
+          "ipa": "/ˈsɝˌveɪ/",
+          "ex": [
+            "The store sent me a survey about its service.",
+            "In a survey, most workers asked for longer breaks.",
+            "Our class did a survey about sleep."
+          ]
+        },
+        {
+          "word": "households",
+          "def": "Groups of people who live together in one home",
+          "ipa": "/ˈhaʊsˌhoʊldz/",
+          "ex": [
+            "Most households in our town have a car.",
+            "Many households spend less on food in the summer.",
+            "The program helps households with low pay."
+          ]
+        },
+        {
+          "word": "elsewhere",
+          "def": "In or to another place",
+          "ipa": "/ˈɛlsˌwɛr/",
+          "ex": [
+            "The café was full, so we ate elsewhere.",
+            "If you can't find the book here, look elsewhere.",
+            "Homes cost less elsewhere in the state."
+          ]
+        },
+        {
+          "word": "ties",
+          "def": "Feelings or connections that join people to a person or place",
+          "ipa": "/taɪz/",
+          "ex": [
+            "She has strong family ties in Mexico.",
+            "The two schools have close ties.",
+            "He keeps his ties with friends from college."
+          ]
+        },
+        {
+          "word": "undecided",
+          "def": "Not having made a choice yet",
+          "ipa": "/ˌʌndɪˈsaɪdɪd/",
+          "ex": [
+            "I am undecided about which class to take.",
+            "Many voters are undecided before the election.",
+            "We want to travel in May, but we are undecided about where."
+          ]
+        },
+        {
+          "word": "from time to time",
+          "def": "Sometimes, but not often",
+          "ipa": "/frəm taɪm tə taɪm/",
+          "ex": [
+            "I eat fast food from time to time.",
+            "From time to time, we go camping with friends.",
+            "My old boss calls me from time to time."
+          ]
+        },
+        {
+          "word": "town hall",
+          "def": "The building where a town's government works",
+          "ipa": "/taʊn hɔl/",
+          "ex": [
+            "You can pay the parking ticket at the town hall.",
+            "We got married at the town hall.",
+            "The town hall is closed on weekends."
+          ]
+        },
+        {
+          "word": "public events",
+          "def": "Activities that anyone can attend",
+          "ipa": "/ˈpʌblɪk ɪˈvɛnts/",
+          "ex": [
+            "The park has free public events in the summer.",
+            "The mayor speaks at many public events.",
+            "The library lists its public events online."
+          ]
+        },
+        {
+          "word": "damaged",
+          "def": "Broken or harmed, but not completely destroyed",
+          "ipa": "/ˈdæmɪdʒd/",
+          "ex": [
+            "The store gave me a new phone for the damaged one.",
+            "The damaged road is closed until Friday.",
+            "We fixed the damaged roof after the storm."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "Japan decided to reopen another part of a town that everyone left after a nuclear accident in 2011. Many families have built lives in other places, but most would like to visit.",
+          "a": true,
+          "why": "The government decided to let people move back to the area. In a survey, about half of the households said they would not return, but many wanted to visit."
+        },
+        {
+          "s": "Japan decided to reopen part of a town years after a nuclear disaster. Almost all the families who left in 2011 said in a survey that they wanted to live there again very soon.",
+          "a": false,
+          "why": "Close, but about half of the households that answered the survey said they would not return. Many had started over in new homes elsewhere."
+        },
+        {
+          "s": "Japan will build a large nuclear plant near a small fishing town in the northeast. Local leaders support the project since it creates jobs, while some parents worry about safety.",
+          "a": false,
+          "why": "No new plant is being built here. Japan decided to let people move back to part of a town near a plant that was damaged in 2011."
+        }
+      ],
+      "tf": [
+        {
+          "s": "Japan's government decided to let people move back to another part of the town.",
+          "a": true,
+          "why": "On December 11, 2026, the government chose a date to end the evacuation order for an area that was closed off after the accident."
+        },
+        {
+          "s": "Everyone in the town had to leave after the nuclear accident.",
+          "a": true,
+          "why": "The whole town had to leave in 2011. People left behind their homes, shops and cars."
+        },
+        {
+          "s": "Most families in the survey planned to return to the town.",
+          "a": false,
+          "why": "About 53 percent of the households that answered said they would not return. About a quarter were thinking it over."
+        },
+        {
+          "s": "Many families who are not returning have started over in other places.",
+          "a": true,
+          "why": "Many of the families who decided not to return had started over in new homes elsewhere."
+        },
+        {
+          "s": "Most of the people living in the town were former residents.",
+          "a": false,
+          "why": "In March 2026, more than half of the people living there were newcomers. The town also wants to bring back people who lived there before."
+        },
+        {
+          "s": "Workers have finished taking the damaged nuclear plant apart.",
+          "a": false,
+          "why": "The work is not finished. Workers at the damaged plant may need another 30 to 40 years to take it apart."
+        }
+      ]
+    },
+    {
       "id": "philippines-vietnam-pact-2026",
       "number": 317,
       "headline": "Philippines and Vietnam sign a deal on disaster help",
