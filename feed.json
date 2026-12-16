@@ -1,6 +1,490 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "stories": [
+    {
+      "id": "cozy-comfort-culture-2026",
+      "number": 316,
+      "headline": "Cozy rooms and old TV shows are trending online",
+      "badge": "Culture",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n316-cozy-comfort-culture-2026-flat.webp",
+      "position": "center 50%",
+      "sources": [
+        {
+          "title": "The Vogue Business TikTok Trend Tracker (Vogue Business)",
+          "url": "https://www.vogue.com/article/the-vogue-business-tiktok-trend-tracker"
+        },
+        {
+          "title": "Pinterest Predicts™: Nonconformity, self-preservation, and escapism drive 21 trends for 2026 (Pinterest Newsroom)",
+          "url": "https://newsroom.pinterest.com/news/pinterest-predicts-nonconformity-self-preservation-and-escapism-drive-21-trends-for-2026/"
+        },
+        {
+          "title": "Cozy Aesthetic 2026: Why Young People Are Choosing Cosiness (UkrMedia)",
+          "url": "https://ukrmedia.news/en/lifestyle/cozy-aesthetic-2026-trend-tiktok/"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Each fall, many young people on TikTok {{kick off}} the season in a quiet way. They post videos of [[baked goods]], candles and soft [[knitwear]]. Many {{curl up}} under blankets to [[rewatch]] old favorites like Harry Potter. In September 2026, users were also {{showing off}} their cozy hoodies. A year earlier, the Vogue Business [[trend tracker]], a weekly column about TikTok, counted 125,000 posts tagged \"cozy aesthetic.\"",
+          "verbs": [
+            {
+              "display": "kick off",
+              "base": "kick off",
+              "correct": "To begin a season or event",
+              "wrong": "To remember a season or event",
+              "correctFirst": true,
+              "why": "Many towns kick off the holiday season with a parade. Sports teams often kick off the year with a home game. Each fall, many young people on TikTok kick off the season in a quiet way."
+            },
+            {
+              "display": "curl up",
+              "base": "curl up",
+              "correct": "To sit or lie comfortably with legs bent",
+              "wrong": "To hide from others in a quiet place",
+              "correctFirst": false,
+              "why": "Cats curl up on the couch in the afternoon. Many readers curl up in bed with a good book. Many curl up under blankets to rewatch old favorites like Harry Potter."
+            },
+            {
+              "display": "showing off",
+              "base": "show off",
+              "correct": "To proudly let others see something",
+              "wrong": "To make something yourself at home",
+              "correctFirst": true,
+              "why": "Proud owners show off their new cars to the neighbors. Many gardeners show off their roses every summer. In September 2026, users were also showing off their cozy hoodies."
+            }
+          ]
+        },
+        {
+          "text": "The column links this to a wider \"comfort culture.\" Young people are shaping their rooms and outfits around warmth, [[nostalgia]] and feeling good. For years, social media pushed a busy, [[productive]] life, with 5 a.m. alarms, cold showers and the gym. Now many people {{wind down}} with a book, a hot drink and [[soft lighting]]. Some turn their homes into a kind of [[den]] to {{shut out}} the outside world. Others {{stay in}} for the evening.",
+          "verbs": [
+            {
+              "display": "wind down",
+              "base": "wind down",
+              "correct": "To relax after a busy time",
+              "wrong": "To start the day slowly",
+              "correctFirst": false,
+              "why": "Many people wind down with a cup of tea. After work, some people wind down by playing the guitar. Now many people wind down with a book, a hot drink and soft lighting."
+            },
+            {
+              "display": "shut out",
+              "base": "shut out",
+              "correct": "To block something from your life",
+              "wrong": "To learn about something from home",
+              "correctFirst": true,
+              "why": "Headphones shut out the noise of the train. Some students shut out all other thoughts before a big exam. Some turn their homes into a kind of den to shut out the outside world."
+            },
+            {
+              "display": "stay in",
+              "base": "stay in",
+              "correct": "To spend the evening at home",
+              "wrong": "To visit a friend's house",
+              "correctFirst": false,
+              "why": "On rainy weekends, many families stay in. Some couples stay in on Friday nights and cook at home. Others stay in for the evening."
+            }
+          ]
+        },
+        {
+          "text": "A report from Pinterest, published in December 2025, found that 55 percent of the people it [[surveyed]] around the world see comfort as a [[daily need]]. More than half were watching classic TV shows or movies again. Nearly four in 10 were cooking or eating traditional [[comfort food]]. Pinterest says people {{look back on}} childhood because the past brings comfort. Some young adults fill their rooms with old toys and magazines from the 1990s and 2000s, when they {{grew up}}. Old cameras and [[vinyl records]] are {{coming back}} too.",
+          "verbs": [
+            {
+              "display": "look back on",
+              "base": "look back on",
+              "correct": "To remember an earlier part of life",
+              "wrong": "To write stories about your life",
+              "correctFirst": true,
+              "why": "Many grandparents look back on their school days with joy. Old friends often look back on a shared trip and laugh. Pinterest says people look back on childhood because the past brings comfort."
+            },
+            {
+              "display": "grew up",
+              "base": "grow up",
+              "correct": "To become an adult",
+              "wrong": "To start a first job",
+              "correctFirst": false,
+              "why": "Many Americans grow up in small towns. Children of soldiers often grow up in several countries. Some young adults fill their rooms with old toys and magazines from the 1990s and 2000s, when they grew up."
+            },
+            {
+              "display": "coming back",
+              "base": "come back",
+              "correct": "To become popular again",
+              "wrong": "To become more expensive",
+              "correctFirst": true,
+              "why": "Wide jeans come back every twenty years or so. Some old hairstyles come back after many years. Old cameras and vinyl records are coming back too."
+            }
+          ]
+        },
+        {
+          "text": "Brands are {{cashing in on}} the trend. Cozy videos are full of [[seasonal mugs]], expensive candles, soft [[throws]] and pajamas. Some marketing analysts say a trend about a simpler life has become another [[excuse]] to shop. Yet the basic idea costs very little. People {{take up}} [[quiet hobbies]] like knitting and baking. They cook dinner at home, {{turn off}} their phone [[notifications]] and watch an old movie.",
+          "verbs": [
+            {
+              "display": "cashing in on",
+              "base": "cash in on",
+              "correct": "To make money from something popular",
+              "wrong": "To study why something is popular",
+              "correctFirst": false,
+              "why": "Stores cash in on Valentine's Day every year. Hotels cash in on big concerts in town. Brands are cashing in on the trend."
+            },
+            {
+              "display": "take up",
+              "base": "take up",
+              "correct": "To start doing a new hobby",
+              "wrong": "To share a hobby with friends",
+              "correctFirst": true,
+              "why": "Many retirees take up fishing. Some people take up painting in the winter. People take up quiet hobbies like knitting and baking."
+            },
+            {
+              "display": "turn off",
+              "base": "turn off",
+              "correct": "To stop a phone feature from working",
+              "wrong": "To change the sound of a phone feature",
+              "correctFirst": false,
+              "why": "Many people turn off their alarm on the weekend. Moviegoers turn off the sound on their phones during the film. They cook dinner at home, turn off their phone notifications and watch an old movie."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Kick off",
+          "def": "To begin a season or event",
+          "ipa": "/kɪk ɔf/",
+          "ex": [
+            "The city will kick off the summer with free concerts.",
+            "We kicked off the party with a short speech.",
+            "The school kicks off the new year with a big lunch."
+          ]
+        },
+        {
+          "verb": "Curl up",
+          "def": "To sit or lie comfortably with legs bent",
+          "ipa": "/kɜrl ʌp/",
+          "ex": [
+            "The kids curled up on the couch to watch cartoons.",
+            "I love to curl up by the fire on cold nights.",
+            "My dog curls up next to me every evening."
+          ]
+        },
+        {
+          "verb": "Show off",
+          "def": "To proudly let others see something",
+          "ipa": "/ʃoʊ ɔf/",
+          "ex": [
+            "She showed off her new ring to everyone at work.",
+            "He likes to show off his cooking when friends visit.",
+            "The kids showed off their drawings to their parents."
+          ]
+        },
+        {
+          "verb": "Wind down",
+          "def": "To relax after a busy time",
+          "ipa": "/waɪnd daʊn/",
+          "ex": [
+            "A warm bath helps me wind down at night.",
+            "After the long trip, we spent a day winding down at home.",
+            "He winds down by taking a slow walk after dinner."
+          ]
+        },
+        {
+          "verb": "Shut out",
+          "def": "To block something from your life",
+          "ipa": "/ʃʌt aʊt/",
+          "ex": [
+            "I closed the door to shut out the noise from the street.",
+            "She tried to shut out the bad news and focus on her work.",
+            "Thick curtains shut out the light from the parking lot."
+          ]
+        },
+        {
+          "verb": "Stay in",
+          "def": "To spend the evening at home",
+          "ipa": "/steɪ ɪn/",
+          "ex": [
+            "We're too tired to go anywhere, so let's stay in.",
+            "On Friday nights, they usually stay in and play cards.",
+            "I stayed in last night and cooked a nice meal."
+          ]
+        },
+        {
+          "verb": "Look back on",
+          "def": "To remember an earlier part of life",
+          "ipa": "/lʊk bæk ɑn/",
+          "ex": [
+            "He likes to look back on his years in the army.",
+            "When I look back on college, I remember my friends most.",
+            "She looks back on her first job with a smile."
+          ]
+        },
+        {
+          "verb": "Grow up",
+          "def": "To become an adult",
+          "ipa": "/ɡroʊ ʌp/",
+          "ex": [
+            "My mom grew up on a farm in Iowa.",
+            "He wants to be a doctor when he grows up.",
+            "We grew up in the same neighborhood."
+          ]
+        },
+        {
+          "verb": "Come back",
+          "def": "To become popular again",
+          "ipa": "/kʌm bæk/",
+          "ex": [
+            "Bell-bottom pants came back for a short time.",
+            "Many old songs are coming back thanks to new movies.",
+            "Film cameras have come back with young photographers."
+          ]
+        },
+        {
+          "verb": "Cash in on",
+          "def": "To make money from something popular",
+          "ipa": "/kæʃ ɪn ɑn/",
+          "ex": [
+            "Toy stores cashed in on the hit movie.",
+            "Local restaurants are cashing in on the busy tourist season.",
+            "The singer cashed in on her fame with a clothing line."
+          ]
+        },
+        {
+          "verb": "Take up",
+          "def": "To start doing a new hobby",
+          "ipa": "/teɪk ʌp/",
+          "ex": [
+            "I took up swimming to stay healthy.",
+            "Many retirees take up gardening.",
+            "She took up the piano at the age of 40."
+          ]
+        },
+        {
+          "verb": "Turn off",
+          "def": "To stop a phone feature from working",
+          "ipa": "/tɜrn ɔf/",
+          "ex": [
+            "I turned off the sound on my phone during the meeting.",
+            "You can turn off location tracking in the settings.",
+            "He turns off his email alerts on vacation."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "baked goods",
+          "def": "Breads, cakes and cookies made in an oven",
+          "ipa": "/beɪkt ɡʊdz/",
+          "ex": [
+            "The church sells baked goods every Sunday.",
+            "Our bakery has fresh baked goods each morning.",
+            "She brought baked goods to the office party."
+          ]
+        },
+        {
+          "word": "knitwear",
+          "def": "Clothes made from knitted yarn, like sweaters",
+          "ipa": "/ˈnɪtˌwɛr/",
+          "ex": [
+            "This store sells warm knitwear for the winter.",
+            "Wash your knitwear in cold water.",
+            "He wore gray knitwear to the job interview."
+          ]
+        },
+        {
+          "word": "rewatch",
+          "def": "To watch a show or movie again",
+          "ipa": "/riˈwɑtʃ/",
+          "ex": [
+            "I rewatch my favorite movie every Christmas.",
+            "We decided to rewatch the first season before the new one.",
+            "Kids love to rewatch the same cartoons."
+          ]
+        },
+        {
+          "word": "trend tracker",
+          "def": "A report that follows what is popular and how fast it grows",
+          "ipa": "/trɛnd ˈtrækər/",
+          "ex": [
+            "The trend tracker shows that green is this year's top color.",
+            "Our team checks a trend tracker before planning new products.",
+            "A trend tracker can help small shops know what to sell."
+          ]
+        },
+        {
+          "word": "nostalgia",
+          "def": "A happy but slightly sad feeling about the past",
+          "ipa": "/nɑˈstældʒə/",
+          "ex": [
+            "The old song filled me with nostalgia.",
+            "Many adults feel nostalgia for their school years.",
+            "The movie is full of nostalgia for the 1980s."
+          ]
+        },
+        {
+          "word": "productive",
+          "def": "Getting a lot of useful work done",
+          "ipa": "/prəˈdʌktɪv/",
+          "ex": [
+            "I feel more productive in the morning.",
+            "It was a productive meeting, and we made a plan.",
+            "A short break can make you more productive."
+          ]
+        },
+        {
+          "word": "soft lighting",
+          "def": "Gentle light that is not too bright",
+          "ipa": "/sɔft ˈlaɪtɪŋ/",
+          "ex": [
+            "The restaurant uses soft lighting in the evening.",
+            "Soft lighting can make a small room feel warm.",
+            "She likes soft lighting when she reads at night."
+          ]
+        },
+        {
+          "word": "den",
+          "def": "A small, private room or space where you can relax",
+          "ipa": "/dɛn/",
+          "ex": [
+            "Dad watches the game in the den.",
+            "Their basement is now a cozy den with a big couch.",
+            "She reads in the den after dinner."
+          ]
+        },
+        {
+          "word": "surveyed",
+          "def": "Asked a group of people the same questions",
+          "ipa": "/sərˈveɪd/",
+          "ex": [
+            "The company surveyed 2,000 shoppers about prices.",
+            "Most of the students we surveyed walk to school.",
+            "The city surveyed drivers about the new bus lanes."
+          ]
+        },
+        {
+          "word": "daily need",
+          "def": "Something you need every day",
+          "ipa": "/ˈdeɪli nid/",
+          "ex": [
+            "For most people, clean water is a daily need.",
+            "Coffee is a daily need for my sister.",
+            "A quiet hour to read has become a daily need for me."
+          ]
+        },
+        {
+          "word": "comfort food",
+          "def": "Simple food that makes you feel warm and happy",
+          "ipa": "/ˈkʌmfərt fud/",
+          "ex": [
+            "Mac and cheese is my favorite comfort food.",
+            "After a hard day, she wants comfort food.",
+            "Chicken soup is a classic comfort food when you are sick."
+          ]
+        },
+        {
+          "word": "vinyl records",
+          "def": "Large black plastic discs that play music",
+          "ipa": "/ˈvaɪnəl ˈrɛkərdz/",
+          "ex": [
+            "My uncle has hundreds of vinyl records.",
+            "Vinyl records are sold again in many music stores.",
+            "We listened to old vinyl records at my grandparents' house."
+          ]
+        },
+        {
+          "word": "seasonal mugs",
+          "def": "Cups for hot drinks with designs for one time of year",
+          "ipa": "/ˈsizənəl mʌɡz/",
+          "ex": [
+            "The coffee shop sells seasonal mugs with pumpkins on them.",
+            "She collects seasonal mugs for every holiday.",
+            "Seasonal mugs sell fast in December."
+          ]
+        },
+        {
+          "word": "throws",
+          "def": "Small blankets you put on a couch or chair",
+          "ipa": "/θroʊz/",
+          "ex": [
+            "We keep two wool throws on the couch.",
+            "The store has soft throws in many colors.",
+            "She put warm throws on the chairs for her guests."
+          ]
+        },
+        {
+          "word": "excuse",
+          "def": "A reason you give for doing something",
+          "ipa": "/ɪkˈskjus/",
+          "ex": [
+            "My birthday is a good excuse to eat cake.",
+            "He used the rain as an excuse to skip the gym.",
+            "Any sale is an excuse for her to buy new shoes."
+          ]
+        },
+        {
+          "word": "quiet hobbies",
+          "def": "Calm activities you enjoy in your free time",
+          "ipa": "/ˈkwaɪət ˈhɑbiz/",
+          "ex": [
+            "Reading and painting are quiet hobbies.",
+            "My grandfather has quiet hobbies like fishing and chess.",
+            "Quiet hobbies can help you sleep better."
+          ]
+        },
+        {
+          "word": "notifications",
+          "def": "Messages or sounds from an app that tell you something new",
+          "ipa": "/ˌnoʊtəfəˈkeɪʃənz/",
+          "ex": [
+            "I get too many notifications from my games.",
+            "Turn your notifications on to hear about sales.",
+            "Her phone was full of notifications after the flight."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "Many young people are choosing a calm, cozy life, with soft clothes, warm rooms and old TV shows. A survey shows comfort matters to many people, and brands are using the trend to sell more.",
+          "a": true,
+          "why": "Young people are building rooms and outfits around warmth and nostalgia. Pinterest found 55 percent see comfort as a daily need, and brands are cashing in."
+        },
+        {
+          "s": "Brands started the cozy trend so they could sell more mugs, candles and blankets. It has little to do with nostalgia, and few young people care about the shows of their childhood.",
+          "a": false,
+          "why": "Close, but the trend comes from young people, and brands are only cashing in on it. More than half of the people Pinterest surveyed are watching classic shows again."
+        },
+        {
+          "s": "A new study says young adults who spend most weekends at home feel lonelier than their friends. Doctors now advise teens to spend more time outside with other people in the winter.",
+          "a": false,
+          "why": "This is about young people choosing comfort and nostalgia at home. Many curl up with old shows, and a survey found comfort is a daily need for most people."
+        }
+      ],
+      "tf": [
+        {
+          "s": "Many young people curl up under blankets to rewatch old favorites.",
+          "a": true,
+          "why": "They curl up to watch familiar shows again, like Harry Potter."
+        },
+        {
+          "s": "Many young people now spend their evenings at the gym instead of winding down.",
+          "a": false,
+          "why": "For years social media pushed a busy life with the gym, but now many people wind down with a book and a hot drink."
+        },
+        {
+          "s": "Some people turn their homes into a kind of den to shut out the outside world.",
+          "a": true,
+          "why": "They make their homes warm and private so they can shut out the outside world."
+        },
+        {
+          "s": "Pinterest says people look back on childhood because it makes them sad.",
+          "a": false,
+          "why": "Pinterest says people look back on childhood because the past brings comfort."
+        },
+        {
+          "s": "Old cameras and vinyl records are coming back.",
+          "a": true,
+          "why": "They are coming back along with old toys and magazines from the 1990s and 2000s."
+        },
+        {
+          "s": "Brands are refusing to make money from the cozy trend.",
+          "a": false,
+          "why": "Brands are cashing in on it, and cozy videos are full of mugs, candles, throws and pajamas."
+        }
+      ]
+    },
     {
       "id": "serbia-factory-blast-2026",
       "number": 315,
