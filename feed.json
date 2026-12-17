@@ -1,6 +1,462 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "stories": [
+    {
+      "id": "depression-five-brain-patterns-2026",
+      "number": 319,
+      "headline": "Depression may show up as five brain patterns",
+      "badge": "Health",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n319-depression-five-brain-patterns-2026-flat.webp",
+      "position": "center 45%",
+      "sources": [
+        {
+          "title": "Scientists discover 5 hidden brain patterns behind depression (ScienceDaily)",
+          "url": "https://www.sciencedaily.com/releases/2026/10/261008005251.htm"
+        },
+        {
+          "title": "Brain activity study reveals five distinct profiles for depression (News-Medical)",
+          "url": "https://www.news-medical.net/news/20260923/Brain-activity-study-reveals-five-distinct-profiles-for-depression.aspx"
+        },
+        {
+          "title": "Five Brain Profiles of Depression Identified (Neuroscience News)",
+          "url": "https://neurosciencenews.com/five-brain-profiles-depression-31246/"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Two people with the same [[diagnosis]] of depression can {{go through}} different experiences. One person may have strong [[anxiety]] and the same [[negative thoughts]] again and again. Another may have symptoms linked to past [[trauma]], or problems with alcohol or drugs. Researchers at the University of Helsinki in Finland wanted to {{find out}} whether these differences also {{show up}} in the brain. Their study appeared on August 31, 2026, in Nature Mental Health, a [[science journal]].",
+          "verbs": [
+            {
+              "display": "go through",
+              "base": "go through",
+              "correct": "To experience something hard",
+              "wrong": "To describe something hard",
+              "correctFirst": true,
+              "why": "Many families go through hard times after losing a job. Many students go through a lot of stress during exams. Two people with the same diagnosis of depression can go through different experiences."
+            },
+            {
+              "display": "find out",
+              "base": "find out",
+              "correct": "To learn a fact you did not know",
+              "wrong": "To ask others what they think",
+              "correctFirst": false,
+              "why": "Most people find out about local problems from their neighbors. Patients often find out their test results online. Researchers at the University of Helsinki in Finland wanted to find out whether these differences also show up in the brain."
+            },
+            {
+              "display": "show up",
+              "base": "show up",
+              "correct": "To appear or be seen clearly",
+              "wrong": "To grow stronger over time",
+              "correctFirst": true,
+              "why": "The stain only shows up in bright light. Stress often shows up in a person's voice. Researchers at the University of Helsinki in Finland wanted to find out whether these differences also show up in the brain."
+            }
+          ]
+        },
+        {
+          "text": "The team {{looked into}} the [[brain activity]] of 263 adults with [[major depression]] and 75 healthy people. They used a brain scan that {{picks up}} very weak [[magnetic signals]] made by the brain. The researchers measured how closely different [[brain regions]] worked together. Then they {{broke the results down}} into five groups of patients.",
+          "verbs": [
+            {
+              "display": "looked into",
+              "base": "look into",
+              "correct": "To study something carefully",
+              "wrong": "To try to improve something",
+              "correctFirst": false,
+              "why": "Schools look into the cause of every safety problem. Banks look into every strange payment on a card. The team looked into the brain activity of 263 adults with major depression and 75 healthy people."
+            },
+            {
+              "display": "picks up",
+              "base": "pick up",
+              "correct": "To notice or detect a signal",
+              "wrong": "To make a signal stronger",
+              "correctFirst": true,
+              "why": "A basic radio picks up signals from far away. The camera picks up even small movements. They used a brain scan that picks up very weak magnetic signals made by the brain."
+            },
+            {
+              "display": "broke the results down",
+              "base": "break down",
+              "correct": "To make smaller groups from a whole",
+              "wrong": "To copy facts from one place to another",
+              "correctFirst": false,
+              "why": "The store breaks its sales down by department. Most budgets break the costs down by month. Then they broke the results down into five groups of patients."
+            }
+          ]
+        },
+        {
+          "text": "In some groups, the [[connections]] between brain regions were stronger than usual. In others, they were weaker. Each pattern {{lined up with}} a different mix of [[symptoms]]. One group with fairly strong connections had more [[severe]] depression and anxiety. A group with weak connections had more trauma symptoms. The group with the strongest connections had more problems with alcohol or drugs. Differences in [[brain rhythms]] also {{set all five groups apart}} from the healthy people.",
+          "verbs": [
+            {
+              "display": "lined up with",
+              "base": "line up with",
+              "correct": "To match something closely",
+              "wrong": "To cause something directly",
+              "correctFirst": true,
+              "why": "His story lines up with what the other driver said. Our sales numbers line up with last year's. Each pattern lined up with a different mix of symptoms."
+            },
+            {
+              "display": "set all five groups apart",
+              "base": "set apart",
+              "correct": "To make different from others",
+              "wrong": "To make harder to test than others",
+              "correctFirst": false,
+              "why": "Her kindness sets her apart from other nurses. Fresh bread sets this bakery apart. Differences in brain rhythms also set all five groups apart from the healthy people."
+            }
+          ]
+        },
+        {
+          "text": "The researchers say this may explain why earlier brain research on depression reached [[conflicting]] results. It also suggests that one diagnosis may cover several different [[conditions]]. Today, many patients {{end up}} trying more than one medicine or [[therapy]] before one works. Brain scans might one day help doctors {{narrow down}} the choices. One of the study's leaders, who directs the university's brain research center, said the method is not ready for patients yet. The study looked at each person only once, so more research is needed to {{back up}} the results.",
+          "verbs": [
+            {
+              "display": "end up",
+              "base": "end up",
+              "correct": "To finally be in a situation",
+              "wrong": "To be afraid of a situation",
+              "correctFirst": true,
+              "why": "Many travelers end up at the wrong station after a late train. Some workers end up staying at their first company for years. Today, many patients end up trying more than one medicine or therapy before one works."
+            },
+            {
+              "display": "narrow down",
+              "base": "narrow down",
+              "correct": "To make a list of choices smaller",
+              "wrong": "To explain choices in simple words",
+              "correctFirst": false,
+              "why": "Most renters narrow down their list of apartments to three. Students narrow down their choice of colleges in the fall. Brain scans might one day help doctors narrow down the choices."
+            },
+            {
+              "display": "back up",
+              "base": "back up",
+              "correct": "To show that something is true",
+              "wrong": "To use something with patients",
+              "correctFirst": true,
+              "why": "A good writer backs up every claim with facts. The photos back up her story. The study looked at each person only once, so more research is needed to back up the results."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Go through",
+          "def": "To experience something hard",
+          "ipa": "/goʊ θru/",
+          "ex": [
+            "My grandparents went through a lot when they first moved here.",
+            "Nobody should have to go through a long illness alone.",
+            "Our town went through a very dry summer."
+          ]
+        },
+        {
+          "verb": "Find out",
+          "def": "To learn a fact you did not know",
+          "ipa": "/faɪnd aʊt/",
+          "ex": [
+            "I need to find out what time the train leaves.",
+            "She found out that her bank had charged her twice.",
+            "How did you find out about this job?"
+          ]
+        },
+        {
+          "verb": "Show up",
+          "def": "To appear or be seen clearly",
+          "ipa": "/ʃoʊ ʌp/",
+          "ex": [
+            "The broken bone showed up clearly on the X-ray.",
+            "Small cracks in the wall only show up after rain.",
+            "His tiredness showed up in his work."
+          ]
+        },
+        {
+          "verb": "Look into",
+          "def": "To study something carefully",
+          "ipa": "/lʊk ˈɪntu/",
+          "ex": [
+            "The city is looking into complaints about noise.",
+            "I'll look into cheaper flights for our trip.",
+            "The manager promised to look into the mistake."
+          ]
+        },
+        {
+          "verb": "Pick up",
+          "def": "To notice or detect a signal",
+          "ipa": "/pɪk ʌp/",
+          "ex": [
+            "The smoke alarm picks up even a little smoke.",
+            "Our radio can't pick up that station here.",
+            "Dogs can pick up sounds that people can't hear."
+          ]
+        },
+        {
+          "verb": "Break down",
+          "def": "To make smaller groups from a whole",
+          "ipa": "/breɪk daʊn/",
+          "ex": [
+            "The report breaks the money down by city.",
+            "Can you break the plan down into simple steps?",
+            "We broke the survey answers down by age."
+          ]
+        },
+        {
+          "verb": "Line up with",
+          "def": "To match something closely",
+          "ipa": "/laɪn ʌp wɪð/",
+          "ex": [
+            "The new numbers line up with the old ones.",
+            "Her plans don't line up with mine this summer.",
+            "Does his answer line up with the facts?"
+          ]
+        },
+        {
+          "verb": "Set apart",
+          "def": "To make different from others",
+          "ipa": "/sɛt əˈpɑrt/",
+          "ex": [
+            "Good service sets a small store apart.",
+            "What sets this phone apart from the others?",
+            "Her clear voice set her apart in the choir."
+          ]
+        },
+        {
+          "verb": "End up",
+          "def": "To finally be in a situation",
+          "ipa": "/ɛnd ʌp/",
+          "ex": [
+            "I wanted pizza, but we ended up eating tacos.",
+            "She ended up working as a nurse.",
+            "If you don't plan, you might end up paying more."
+          ]
+        },
+        {
+          "verb": "Narrow down",
+          "def": "To make a list of choices smaller",
+          "ipa": "/ˈnɛroʊ daʊn/",
+          "ex": [
+            "We narrowed down the names for the baby to two.",
+            "The police narrowed down the list of cars.",
+            "It took me a week to narrow down my choices."
+          ]
+        },
+        {
+          "verb": "Back up",
+          "def": "To show that something is true",
+          "ipa": "/bæk ʌp/",
+          "ex": [
+            "The numbers back up what the coach said.",
+            "You need to back up your idea with data.",
+            "Two witnesses backed up his story."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "diagnosis",
+          "def": "A doctor's decision about what illness a person has",
+          "ipa": "/ˌdaɪəɡˈnoʊsɪs/",
+          "ex": [
+            "The doctor gave a diagnosis after a few tests.",
+            "An early diagnosis can make treatment easier.",
+            "She wanted a second doctor to check the diagnosis."
+          ]
+        },
+        {
+          "word": "anxiety",
+          "def": "A strong feeling of worry or fear",
+          "ipa": "/æŋˈzaɪəti/",
+          "ex": [
+            "Many students feel anxiety before a big test.",
+            "Flying gives my uncle a lot of anxiety.",
+            "Deep breathing can calm feelings of anxiety."
+          ]
+        },
+        {
+          "word": "negative thoughts",
+          "def": "Ideas in your mind that are sad, worried or unkind to yourself",
+          "ipa": "/ˈnɛɡətɪv θɔts/",
+          "ex": [
+            "Writing in a journal helps her notice negative thoughts.",
+            "Negative thoughts can make a small problem feel big.",
+            "He tries to replace negative thoughts with kind ones."
+          ]
+        },
+        {
+          "word": "trauma",
+          "def": "Deep emotional harm caused by a very bad or frightening event",
+          "ipa": "/ˈtrɔmə/",
+          "ex": [
+            "Some people feel the effects of trauma for many years.",
+            "The counselor helps children who have faced trauma.",
+            "A car accident can cause trauma as well as injuries."
+          ]
+        },
+        {
+          "word": "science journal",
+          "def": "A magazine that publishes new research by scientists",
+          "ipa": "/ˈsaɪəns ˈdʒɜrnəl/",
+          "ex": [
+            "Her research was printed in a science journal.",
+            "Experts check each article before a science journal prints it.",
+            "My professor reads a science journal every month."
+          ]
+        },
+        {
+          "word": "brain activity",
+          "def": "The work the brain does, seen as electrical signals",
+          "ipa": "/breɪn ækˈtɪvəti/",
+          "ex": [
+            "Sleep changes your brain activity.",
+            "The test measured brain activity while he read.",
+            "Music can increase brain activity in some areas."
+          ]
+        },
+        {
+          "word": "major depression",
+          "def": "A serious form of depression that lasts for weeks or more",
+          "ipa": "/ˈmeɪdʒər dɪˈprɛʃən/",
+          "ex": [
+            "Major depression is a real medical condition.",
+            "Doctors can treat major depression in several ways.",
+            "Her sister was treated for major depression in college."
+          ]
+        },
+        {
+          "word": "magnetic signals",
+          "def": "Very small forces that can be measured with special tools",
+          "ipa": "/mæɡˈnɛtɪk ˈsɪɡnəlz/",
+          "ex": [
+            "Some birds may use magnetic signals when they fly south.",
+            "The machine measures magnetic signals from the heart.",
+            "Phones contain parts that respond to magnetic signals."
+          ]
+        },
+        {
+          "word": "brain regions",
+          "def": "Different parts of the brain that have different jobs",
+          "ipa": "/breɪn ˈridʒənz/",
+          "ex": [
+            "Different brain regions control speech and movement.",
+            "Some brain regions become more active when we learn.",
+            "Scientists mapped the brain regions used for memory."
+          ]
+        },
+        {
+          "word": "connections",
+          "def": "Links that let two things work together",
+          "ipa": "/kəˈnɛkʃənz/",
+          "ex": [
+            "The city improved the connections between bus lines.",
+            "The engineer checked the connections between the two machines.",
+            "The electrician fixed the connections between the wires."
+          ]
+        },
+        {
+          "word": "symptoms",
+          "def": "Signs that a person has an illness",
+          "ipa": "/ˈsɪmptəmz/",
+          "ex": [
+            "A cough and fever are common symptoms of the flu.",
+            "Call your doctor if your symptoms get worse.",
+            "Her symptoms went away after a few days."
+          ]
+        },
+        {
+          "word": "severe",
+          "def": "Very serious or strong",
+          "ipa": "/səˈvɪr/",
+          "ex": [
+            "He has a severe allergy to peanuts.",
+            "The storm caused severe damage to the roads.",
+            "She was in severe pain after the fall."
+          ]
+        },
+        {
+          "word": "brain rhythms",
+          "def": "Regular patterns in the brain's electrical signals",
+          "ipa": "/breɪn ˈrɪðəmz/",
+          "ex": [
+            "Brain rhythms slow down when we fall asleep.",
+            "Scientists record brain rhythms with small sensors.",
+            "Loud noise can change brain rhythms for a short time."
+          ]
+        },
+        {
+          "word": "conflicting",
+          "def": "Disagreeing with each other",
+          "ipa": "/kənˈflɪktɪŋ/",
+          "ex": [
+            "We got conflicting directions from two people.",
+            "The news gave conflicting reports about the storm.",
+            "I have conflicting feelings about moving away."
+          ]
+        },
+        {
+          "word": "conditions",
+          "def": "Illnesses or health problems",
+          "ipa": "/kənˈdɪʃənz/",
+          "ex": [
+            "Heart conditions are common in older adults.",
+            "The clinic treats skin conditions.",
+            "Some conditions get better with rest and care."
+          ]
+        },
+        {
+          "word": "therapy",
+          "def": "Treatment that helps a person heal, often by talking with an expert",
+          "ipa": "/ˈθɛrəpi/",
+          "ex": [
+            "She started therapy to help with her stress.",
+            "Talk therapy helped him after his father's death.",
+            "Many people find therapy useful during hard times."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "Scientists in Finland measured brain activity in adults with depression and found five separate patterns. Each pattern matched certain symptoms, which may later help doctors pick treatment.",
+          "a": true,
+          "why": "Each brain pattern lined up with a different mix of symptoms. Brain scans might one day help doctors narrow down treatment choices."
+        },
+        {
+          "s": "A brain scan can now tell which medicine will work for each person with depression. Patients in Finland already receive care that is chosen by their brain type, out of five possible types.",
+          "a": false,
+          "why": "Close, but the method is not ready for patients yet. More research is needed to back up the results."
+        },
+        {
+          "s": "A survey of thousands of Finnish workers shows that people who sleep less than six hours report more stress. The authors asked adults about their sleep and mood every month for two years.",
+          "a": false,
+          "why": "This story is about a brain scan study. Researchers broke the results down into five groups of people with depression."
+        }
+      ],
+      "tf": [
+        {
+          "s": "The team looked into the brain activity of adults with depression.",
+          "a": true,
+          "why": "They used a brain scan and compared adults with major depression to healthy people."
+        },
+        {
+          "s": "Everyone with depression goes through the same experiences.",
+          "a": false,
+          "why": "Two people with the same diagnosis can go through different experiences. The study suggests one diagnosis may cover several conditions."
+        },
+        {
+          "s": "The researchers broke the results down into three groups.",
+          "a": false,
+          "why": "They broke the results down into five groups of patients."
+        },
+        {
+          "s": "Each brain pattern lined up with a different mix of symptoms.",
+          "a": true,
+          "why": "For example, the group with the strongest connections had more problems with alcohol or drugs."
+        },
+        {
+          "s": "Doctors already use these scans to narrow down treatment choices.",
+          "a": false,
+          "why": "One of the study's leaders, who directs the university's brain research center, said the method is not ready for patients yet."
+        },
+        {
+          "s": "More research is needed to back up the results.",
+          "a": true,
+          "why": "The study looked at each person only once, and one of the study's leaders said the method is not ready for patients yet."
+        }
+      ]
+    },
     {
       "id": "fukushima-town-reopens-2026",
       "number": 318,
