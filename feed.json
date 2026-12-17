@@ -2,6 +2,512 @@
   "updated": "2026-12-17",
   "stories": [
     {
+      "id": "mounjaro-rush-japan-island-2026",
+      "number": 321,
+      "headline": "Koreans rush to Japanese island for cheap Mounjaro",
+      "badge": "World",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n321-mounjaro-rush-japan-island-2026-flat.webp",
+      "position": "center 45%",
+      "sources": [
+        {
+          "title": "South Korean Mounjaro rush strains parcel services on Japan's remote island (Reuters)",
+          "url": "https://www.yahoo.com/news/world/articles/south-korean-mounjaro-rush-strains-111926411.html"
+        },
+        {
+          "title": "Koreans eye day trips to Japan for cheaper Mounjaro (The Korea Herald)",
+          "url": "https://www.koreaherald.com/article/10936552"
+        },
+        {
+          "title": "S. Korea allows up to 3-month supply of obesity drugs brought in from abroad (The Herald Business)",
+          "url": "https://mbiz.heraldcorp.com/article/10934623"
+        },
+        {
+          "title": "対馬での局留めチルドゆうパック引き受け停止 来日韓国人の「スシジャロ」受け取りが影響 (Sankei, in Japanese)",
+          "url": "https://news.yahoo.co.jp/articles/bc3acd17dbd3572a683a7e5e4712d63a1ec10637"
+        },
+        {
+          "title": "国境の島の郵便局がパンク (NBC Nagasaki, in Japanese)",
+          "url": "https://news.yahoo.co.jp/articles/e709fbb39cd2199625072317fb80b86a8fa03493"
+        },
+        {
+          "title": "대마도 스시자로 '황금루트' 막혔다 (Seoul Shinmun, in Korean)",
+          "url": "https://www.twig24.com/news/world/global-topic/2026/11/27/20261127500308"
+        },
+        {
+          "title": "일본 여행 '기념품' 된 마운자로? 한국인 원정구매 제동 (Etoday, in Korean)",
+          "url": "https://www.etoday.co.kr/news/view/2655681"
+        },
+        {
+          "title": "「マンジャロ」薬価引き下げに懸念 イーライリリーが声明 (Kobe Shimbun, in Japanese)",
+          "url": "https://www.kobe-np.co.jp/news/economy/202608/0020666925.shtml"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "In November 2026, many South Korean visitors {{headed over}} by ferry to a small Japanese island between the two countries. They wanted a popular weight-loss drug. In Japan, it can cost about a third of the South Korean price, Reuters reported. Japanese media said some buyers saw Japanese doctors online and had the drug mailed to the island. In [[online forums]], people {{passed along}} [[tips]] about where to get it.",
+          "verbs": [
+            {
+              "display": "headed over",
+              "base": "head over",
+              "correct": "To go to a place nearby",
+              "wrong": "To take a guided group trip",
+              "correctFirst": true,
+              "why": "My kids head over to the park after school. We head over to my sister's house on Sundays. Many South Korean visitors headed over by ferry to a small Japanese island."
+            },
+            {
+              "display": "passed along",
+              "base": "pass along",
+              "correct": "To share information with other people",
+              "wrong": "To pay money for useful information",
+              "correctFirst": false,
+              "why": "Good managers pass along important news to their teams. My neighbor always passes along tips about cheap restaurants. In online forums, people passed along tips about where to get the drug."
+            }
+          ]
+        },
+        {
+          "text": "The trend {{took off}} after November 12, when South Korea [[eased]] its rules on medicine from [[overseas]]. The new rules let travelers {{bring back}} up to a [[three-month supply]] that a doctor [[prescribed]] for them. Before that, on August 1, Japan {{brought down}} the drug's [[official price]] by 25 percent. It is [[approved]] there for type 2 [[diabetes]]. Some clinics also prescribe it for weight loss, a use it was not approved for.",
+          "verbs": [
+            {
+              "display": "took off",
+              "base": "take off",
+              "correct": "To quickly become popular",
+              "wrong": "To move to other countries",
+              "correctFirst": true,
+              "why": "Some songs take off on social media in one night. New diets take off every January. The trend took off after November 12, when South Korea eased its rules on medicine from overseas."
+            },
+            {
+              "display": "bring back",
+              "base": "bring back",
+              "correct": "To return home with something",
+              "wrong": "To order something by mail",
+              "correctFirst": false,
+              "why": "Tourists often bring back chocolate from Switzerland. My parents bring back small gifts from every trip. The new rules let travelers bring back up to a three-month supply of prescribed medicine."
+            },
+            {
+              "display": "brought down",
+              "base": "bring down",
+              "correct": "To make a price lower",
+              "wrong": "To help people pay a price",
+              "correctFirst": true,
+              "why": "Large stores bring down the price of food with big orders. New factories often bring down the cost of computers. On August 1, Japan brought down the drug's official price by 25 percent."
+            }
+          ]
+        },
+        {
+          "text": "Many [[packages]], often [[chilled]], {{poured in}} at a [[delivery company]]'s office near the [[ferry terminal]]. The number rose from a few a day to more than 200. The [[storage space]] {{filled up}}, and workers could not {{keep up}}. On November 25, the company stopped accepting new packages for pickup there. On social media, some visitors said they {{waited around}} for three hours or missed the ferry home.",
+          "verbs": [
+            {
+              "display": "poured in",
+              "base": "pour in",
+              "correct": "To arrive in large numbers",
+              "wrong": "To be lost for several days",
+              "correctFirst": false,
+              "why": "Letters pour in after every show. Orders pour in before Christmas. Many packages poured in at a delivery company's office near the ferry terminal."
+            },
+            {
+              "display": "filled up",
+              "base": "fill up",
+              "correct": "To have no more free space",
+              "wrong": "To become too warm to use",
+              "correctFirst": true,
+              "why": "The parking lot fills up by nine every morning. Our freezer fills up before Thanksgiving. The storage space filled up at the delivery company's office."
+            },
+            {
+              "display": "keep up",
+              "base": "keep up",
+              "correct": "To work fast enough to do it all",
+              "wrong": "To find things in a short time",
+              "correctFirst": true,
+              "why": "Our cooks keep up even on busy nights. Nurses rarely keep up when the emergency room is full. Workers at the delivery office could not keep up with all the packages."
+            },
+            {
+              "display": "waited around",
+              "base": "wait around",
+              "correct": "To stay somewhere doing little",
+              "wrong": "To go from one store to another",
+              "correctFirst": false,
+              "why": "Fans wait around outside the theater to see the actors. I often wait around at the airport when my flight is late. Some visitors said they waited around for three hours."
+            }
+          ]
+        },
+        {
+          "text": "On December 1, Japan's post office stopped accepting most chilled packages for pickup on the island. About 200 had arrived in one weekend. The delivery company and the post office did not {{give out}} information about what was inside. Japanese media said the drug's maker and seller may {{hold back}} [[supplies]] from [[clinics]] that do not prescribe it [[properly]]. Japan's [[health minister]] said too much medicine for foreign travelers is not right for [[patient safety]].",
+          "verbs": [
+            {
+              "display": "give out",
+              "base": "give out",
+              "correct": "To tell people certain facts",
+              "wrong": "To check information for mistakes",
+              "correctFirst": false,
+              "why": "Banks never give out customers' phone numbers. This office gives out information about city buses. The delivery company and the post office did not give out information about what was inside."
+            },
+            {
+              "display": "hold back",
+              "base": "hold back",
+              "correct": "To not give or send something",
+              "wrong": "To ask people to return something",
+              "correctFirst": true,
+              "why": "Some store owners hold back payment until the goods arrive. The school holds back a student's final grades if there are unpaid fees. Japanese media said the drug's maker and seller may hold back supplies from clinics that do not prescribe it properly."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Head over",
+          "def": "To go to a place nearby",
+          "ipa": "/hɛd ˈoʊvər/",
+          "ex": [
+            "Let's head over to the coffee shop.",
+            "She headed over to the bank at noon.",
+            "They headed over to the stadium by bus."
+          ]
+        },
+        {
+          "verb": "Pass along",
+          "def": "To share information with other people",
+          "ipa": "/pæs əˈlɔŋ/",
+          "ex": [
+            "Please pass along the message to your sister.",
+            "She passed along some good advice about job interviews.",
+            "Can you pass along the news to the rest of the class?"
+          ]
+        },
+        {
+          "verb": "Take off",
+          "def": "To quickly become popular",
+          "ipa": "/teɪk ɔf/",
+          "ex": [
+            "His cooking channel took off last summer.",
+            "The new dance took off in high schools.",
+            "Electric bikes are taking off in our city."
+          ]
+        },
+        {
+          "verb": "Bring back",
+          "def": "To return home with something",
+          "ipa": "/brɪŋ bæk/",
+          "ex": [
+            "She brought back coffee from Colombia.",
+            "Did you bring back anything from your vacation?",
+            "We brought back a rug from Turkey."
+          ]
+        },
+        {
+          "verb": "Bring down",
+          "def": "To make a price lower",
+          "ipa": "/brɪŋ daʊn/",
+          "ex": [
+            "The new law brought down the cost of insulin.",
+            "More houses could bring down rents.",
+            "The airline brought down its ticket prices."
+          ]
+        },
+        {
+          "verb": "Pour in",
+          "def": "To arrive in large numbers",
+          "ipa": "/pɔr ɪn/",
+          "ex": [
+            "Donations poured in after the fire.",
+            "Calls poured in from worried parents.",
+            "Job applications are pouring in."
+          ]
+        },
+        {
+          "verb": "Fill up",
+          "def": "To have no more free space",
+          "ipa": "/fɪl ʌp/",
+          "ex": [
+            "The train filled up at the second stop.",
+            "The restaurant fills up fast on Fridays.",
+            "My phone's memory filled up with videos."
+          ]
+        },
+        {
+          "verb": "Keep up",
+          "def": "To work fast enough to do it all",
+          "ipa": "/kip ʌp/",
+          "ex": [
+            "Orders are coming so fast that we can't keep up.",
+            "The small bakery could not keep up in December.",
+            "The office hired two people so it could keep up."
+          ]
+        },
+        {
+          "verb": "Wait around",
+          "def": "To stay somewhere doing little",
+          "ipa": "/weɪt əˈraʊnd/",
+          "ex": [
+            "I waited around for an hour, but the plumber never came.",
+            "Don't wait around for me.",
+            "They waited around in the lobby until noon."
+          ]
+        },
+        {
+          "verb": "Give out",
+          "def": "To tell people certain facts",
+          "ipa": "/ɡɪv aʊt/",
+          "ex": [
+            "We can't give out patients' names.",
+            "The website gave out wrong information about the test.",
+            "Never give out your address to strangers online."
+          ]
+        },
+        {
+          "verb": "Hold back",
+          "def": "To not give or send something",
+          "ipa": "/hoʊld bæk/",
+          "ex": [
+            "The state held back money from the school district.",
+            "The factory held back the parts until the bill was paid.",
+            "The landlord held back part of the deposit."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "online forums",
+          "def": "Websites where people discuss a subject together",
+          "ipa": "/ˈɔnˌlaɪn ˈfɔrəmz/",
+          "ex": [
+            "Gamers share ideas on online forums.",
+            "He reads online forums about old cars.",
+            "Online forums helped her fix her computer."
+          ]
+        },
+        {
+          "word": "tips",
+          "def": "Small pieces of useful advice",
+          "ipa": "/tɪps/",
+          "ex": [
+            "My coach gave me tips about running.",
+            "The book has tips for saving money.",
+            "She shared her best cooking tips."
+          ]
+        },
+        {
+          "word": "eased",
+          "def": "Made less strict",
+          "ipa": "/izd/",
+          "ex": [
+            "The school eased its rules on phones.",
+            "The city eased its parking limits.",
+            "The airline eased its rules about pets."
+          ]
+        },
+        {
+          "word": "overseas",
+          "def": "In or from another country",
+          "ipa": "/ˌoʊvərˈsiz/",
+          "ex": [
+            "Her son works overseas.",
+            "The shop sells furniture from overseas.",
+            "They moved overseas for a new job."
+          ]
+        },
+        {
+          "word": "three-month supply",
+          "def": "Enough of something to last three months",
+          "ipa": "/ˌθriˈmʌnθ səˈplaɪ/",
+          "ex": [
+            "I ordered a three-month supply of vitamins.",
+            "The shelter has a three-month supply of dog food.",
+            "We bought a three-month supply of coffee."
+          ]
+        },
+        {
+          "word": "prescribed",
+          "def": "Told someone to take a certain medicine (said of a doctor)",
+          "ipa": "/prɪˈskraɪbd/",
+          "ex": [
+            "The doctor prescribed an eye cream.",
+            "The dentist prescribed medicine for the pain.",
+            "She takes pills that her doctor prescribed."
+          ]
+        },
+        {
+          "word": "official price",
+          "def": "The price set by the government or a company",
+          "ipa": "/əˈfɪʃəl praɪs/",
+          "ex": [
+            "The official price of a train ticket is 40 dollars.",
+            "Some shops sell the phone below its official price.",
+            "The government raised the official price of bread."
+          ]
+        },
+        {
+          "word": "approved",
+          "def": "Officially accepted as safe or correct",
+          "ipa": "/əˈpruvd/",
+          "ex": [
+            "This car seat is approved for small babies.",
+            "The vaccine was approved in May.",
+            "The new toy is approved for young children."
+          ]
+        },
+        {
+          "word": "diabetes",
+          "def": "A disease that causes too much sugar in the blood",
+          "ipa": "/ˌdaɪəˈbitiz/",
+          "ex": [
+            "My uncle has diabetes and watches what he eats.",
+            "Diabetes can damage the eyes.",
+            "Exercise can help people with diabetes."
+          ]
+        },
+        {
+          "word": "chilled",
+          "def": "Kept cold but not frozen",
+          "ipa": "/tʃɪld/",
+          "ex": [
+            "Chilled soup is popular in summer.",
+            "Chilled drinks are by the door.",
+            "Chilled fruit tastes great on a hot day."
+          ]
+        },
+        {
+          "word": "packages",
+          "def": "Boxes or bags sent by mail",
+          "ipa": "/ˈpækɪdʒɪz/",
+          "ex": [
+            "Two packages came for you today.",
+            "Thieves stole packages from the porch.",
+            "She mailed three packages to her family."
+          ]
+        },
+        {
+          "word": "delivery company",
+          "def": "A business that takes packages to people",
+          "ipa": "/dɪˈlɪvəri ˈkʌmpəni/",
+          "ex": [
+            "The delivery company lost my box.",
+            "He drives a truck for a delivery company.",
+            "Our shop uses a local delivery company."
+          ]
+        },
+        {
+          "word": "ferry terminal",
+          "def": "A building where people get on and off ferries",
+          "ipa": "/ˈfɛri ˈtɜrmənəl/",
+          "ex": [
+            "We bought tickets at the ferry terminal.",
+            "The ferry terminal has a small cafe.",
+            "Take the bus to the ferry terminal."
+          ]
+        },
+        {
+          "word": "storage space",
+          "def": "Room where things can be kept",
+          "ipa": "/ˈstɔrɪdʒ speɪs/",
+          "ex": [
+            "Our apartment has little storage space.",
+            "The garage gives us more storage space.",
+            "The museum needs storage space for its paintings."
+          ]
+        },
+        {
+          "word": "supplies",
+          "def": "Amounts of something ready to be used",
+          "ipa": "/səˈplaɪz/",
+          "ex": [
+            "The hospital needs more blood supplies.",
+            "Water supplies are low after the dry summer.",
+            "Gas supplies are low before Thanksgiving."
+          ]
+        },
+        {
+          "word": "clinics",
+          "def": "Places where people get medical care without staying",
+          "ipa": "/ˈklɪnɪks/",
+          "ex": [
+            "Many clinics close on Sundays.",
+            "The county opened two free clinics.",
+            "Some clinics treat only children."
+          ]
+        },
+        {
+          "word": "properly",
+          "def": "In the correct way",
+          "ipa": "/ˈprɑpərli/",
+          "ex": [
+            "Wash your hands properly before dinner.",
+            "My old printer does not work properly.",
+            "The door is not properly closed."
+          ]
+        },
+        {
+          "word": "health minister",
+          "def": "The government leader in charge of health",
+          "ipa": "/hɛlθ ˈmɪnɪstər/",
+          "ex": [
+            "The health minister visited a new hospital.",
+            "Canada's health minister spoke about smoking.",
+            "The health minister promised more nurses."
+          ]
+        },
+        {
+          "word": "patient safety",
+          "def": "Keeping sick people from being harmed during care",
+          "ipa": "/ˈpeɪʃənt ˈseɪfti/",
+          "ex": [
+            "Clean hands are important for patient safety.",
+            "The hospital has a course on patient safety.",
+            "Tired doctors can be a risk to patient safety."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "South Koreans went to a Japanese island to get a weight-loss drug for less money. So many cold packages arrived that two companies stopped accepting them for pickup at island offices.",
+          "a": true,
+          "why": "The drug is much cheaper in Japan. Packages poured in, storage filled up, and a delivery company and the post office limited pickups."
+        },
+        {
+          "s": "A delivery company and Japan's post office ended island pickups because packages had illegal drugs. Officials said the buyers had never talked to a doctor before ordering the medicine.",
+          "a": false,
+          "why": "Close, but the delivery company stopped pickups after its storage space filled up. Buyers reportedly spoke with Japanese doctors online, and the companies did not say what was inside."
+        },
+        {
+          "s": "Japan and South Korea agreed to start a new ferry line between two of their islands. Local leaders hope it will attract more tourists and create jobs at hotels and restaurants there.",
+          "a": false,
+          "why": "This story is about a rush for a cheaper drug. Packages poured in on one Japanese island, and two companies limited pickups."
+        }
+      ],
+      "tf": [
+        {
+          "s": "Mounjaro buyers headed over to Japan because the drug is cheaper there.",
+          "a": true,
+          "why": "In Japan, the drug can cost about a third of the South Korean price."
+        },
+        {
+          "s": "The trips took off after South Korea made its medicine rules stricter.",
+          "a": false,
+          "why": "South Korea eased its rules, so travelers could bring back prescribed medicine for themselves."
+        },
+        {
+          "s": "In Japan, Mounjaro is approved as a weight-loss drug.",
+          "a": false,
+          "why": "Many visitors headed over for a weight-loss drug, but in Japan it is approved for type 2 diabetes."
+        },
+        {
+          "s": "Workers at the delivery company could not keep up with the packages.",
+          "a": true,
+          "why": "Packages poured in, and the storage space filled up."
+        },
+        {
+          "s": "Japan's post office gave out details about what was in the packages.",
+          "a": false,
+          "why": "The post office and the delivery company did not give out that information."
+        },
+        {
+          "s": "Drug companies may hold back supplies from some clinics.",
+          "a": true,
+          "why": "This could happen to clinics that do not prescribe the drug properly."
+        }
+      ]
+    },
+    {
       "id": "us-skip-care-costs-2026",
       "number": 320,
       "headline": "One in three Americans skip medical care over cost",
