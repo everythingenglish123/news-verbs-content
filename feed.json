@@ -2,6 +2,466 @@
   "updated": "2026-12-18",
   "stories": [
     {
+      "id": "los-angeles-earthquake-2026",
+      "number": 323,
+      "headline": "A magnitude 5.0 earthquake shakes Los Angeles",
+      "badge": "World",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n323-los-angeles-earthquake-2026-flat.webp",
+      "position": "center 55%",
+      "sources": [
+        {
+          "title": "'We lost a lot': Thousands of dollars of wine shatters on shop floor in LA earthquake (BBC)",
+          "url": "https://www.bbc.com/news/articles/cr8684v6p73wo"
+        },
+        {
+          "title": "Dozens of aftershocks follow magnitude-5 earthquake near Los Angeles (NBC News)",
+          "url": "https://www.nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686"
+        },
+        {
+          "title": "Numerous aftershocks felt after preliminary 5.0 earthquake strikes off the coast near Los Angeles (CNN)",
+          "url": "https://www.cnn.com/2026/11/28/us/earthquake-california"
+        },
+        {
+          "title": "Magnitude 5.0 earthquake shakes Los Angeles (video, CBS New York)",
+          "url": "https://www.youtube.com/watch?v=7wEXr5Wf-Wc"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "On Saturday, November 28, 2026, an earthquake shook the Los Angeles area in California. In a grocery store in a beach town southwest of [[downtown]] Los Angeles, the shaking {{knocked over}} hundreds of bottles of wine. A video of the bottles [[crashing]] to the floor quickly {{took off}} on social media. Hours later, a second video showed the same thing during an [[aftershock]].",
+          "verbs": [
+            {
+              "display": "knocked over",
+              "base": "knock over",
+              "correct": "To make something fall by hitting or shaking it",
+              "wrong": "To make something roll from one side to another",
+              "correctFirst": true,
+              "why": "Our dog knocks over his water bowl every day. A ball sometimes knocks over a lamp in the living room. In a grocery store, the shaking knocked over hundreds of bottles of wine."
+            },
+            {
+              "display": "took off",
+              "base": "take off",
+              "correct": "To become popular very quickly",
+              "wrong": "To get many angry comments",
+              "correctFirst": false,
+              "why": "Some funny videos take off in just a few hours. A new song sometimes takes off on social media before it reaches the radio. A video of the bottles crashing to the floor quickly took off on social media."
+            }
+          ]
+        },
+        {
+          "text": "The earthquake hit at 9:30 a.m. under the ocean, a few miles off the coast. It had a [[magnitude]] of 5.0, according to the U.S. Geological Survey, a government science agency. The quake {{set off}} more than 40 aftershocks on Saturday, state officials said. In one home's [[security video]], the first shaking {{went on}} for about 20 seconds.",
+          "verbs": [
+            {
+              "display": "set off",
+              "base": "set off",
+              "correct": "To cause something to start happening",
+              "wrong": "To make something harder to measure",
+              "correctFirst": true,
+              "why": "One small mistake sometimes sets off a long argument. Heavy rain often sets off floods in the valley. The quake set off more than 40 aftershocks on Saturday."
+            },
+            {
+              "display": "went on",
+              "base": "go on",
+              "correct": "To continue for a period of time",
+              "wrong": "To grow stronger little by little",
+              "correctFirst": false,
+              "why": "The meeting often goes on for three hours. In the spring, the rain goes on all night. In one home's security video, the first shaking went on for about 20 seconds."
+            }
+          ]
+        },
+        {
+          "text": "The city's fire department reported no [[injuries]] or [[structural damage]]. At Los Angeles International Airport, some windows [[shattered]] and [[ceiling tiles]] fell. Part of one airport [[walkway]] was {{closed off}}. Car alarms {{went off}} in [[parking lots]]. At the store, the cost of the lost wine {{came to}} about 45,000 dollars. A store worker said the [[shelves]] had no [[protection]], such as wires that hold bottles in place.",
+          "verbs": [
+            {
+              "display": "closed off",
+              "base": "close off",
+              "correct": "To stop people from entering a place",
+              "wrong": "To clean a place after an accident",
+              "correctFirst": true,
+              "why": "Police close off the street during the parade. The museum closes off one room while workers paint it. Part of one airport walkway was closed off."
+            },
+            {
+              "display": "went off",
+              "base": "go off",
+              "correct": "To start making a loud noise",
+              "wrong": "To break and need repair",
+              "correctFirst": false,
+              "why": "My alarm goes off at six every morning. The smoke alarm goes off when I burn the toast. Car alarms went off in parking lots."
+            },
+            {
+              "display": "came to",
+              "base": "come to",
+              "correct": "To be equal to a total amount",
+              "wrong": "To grow by a certain amount",
+              "correctFirst": true,
+              "why": "Our dinner bill usually comes to about 80 dollars. The cost of the school trip comes to 40 dollars for each child. At the store, the cost of the lost wine came to about 45,000 dollars."
+            }
+          ]
+        },
+        {
+          "text": "It was the area's strongest earthquake since 2014. Many people there {{lived through}} a much stronger one in 1994, which killed 57 people. An earthquake scientist expected more aftershocks for a week or two. The state's geology agency said they should {{taper off}} over time. Beach town officials told people to {{stay away from}} damaged buildings and fallen [[power lines]]. The mayor of Los Angeles told people to drop to the ground in an earthquake, [[take cover]] under a [[sturdy]] table and {{hold on}}.",
+          "verbs": [
+            {
+              "display": "lived through",
+              "base": "live through",
+              "correct": "To experience a bad event and survive it",
+              "wrong": "To learn about a bad event from other people",
+              "correctFirst": false,
+              "why": "People who live through a war never forget it. Children who live through a flood often fear heavy rain. Many people in the area lived through a much stronger earthquake in 1994."
+            },
+            {
+              "display": "taper off",
+              "base": "taper off",
+              "correct": "To slowly become fewer or weaker",
+              "wrong": "To move slowly to another place",
+              "correctFirst": true,
+              "why": "The rain usually tapers off by late afternoon. Sales at the toy store taper off after Christmas. The state's geology agency said the aftershocks should taper off over time."
+            },
+            {
+              "display": "stay away from",
+              "base": "stay away from",
+              "correct": "To avoid going near something",
+              "wrong": "To report something to officials",
+              "correctFirst": false,
+              "why": "Small children stay away from the stove when it is hot. Many swimmers stay away from the beach after a storm. Beach town officials told people to stay away from damaged buildings and fallen power lines."
+            },
+            {
+              "display": "hold on",
+              "base": "hold on",
+              "correct": "To grip something firmly",
+              "wrong": "To protect your head",
+              "correctFirst": true,
+              "why": "On a crowded bus, I hold on so I don't fall. Riders hold on tightly when the roller coaster starts. The mayor of Los Angeles told people to drop to the ground in an earthquake, take cover under a sturdy table and hold on."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Knock over",
+          "def": "To make something fall by hitting or shaking it",
+          "ipa": "/nɑk ˈoʊvər/",
+          "ex": [
+            "Please don't knock over my coffee.",
+            "The kids knocked over a lamp while they were playing.",
+            "A big wave knocked over our beach chairs."
+          ]
+        },
+        {
+          "verb": "Take off",
+          "def": "To become popular very quickly",
+          "ipa": "/teɪk ɔf/",
+          "ex": [
+            "Her small cooking channel took off last spring.",
+            "The new app took off with college students.",
+            "Nobody expected the singer's first song to take off like that."
+          ]
+        },
+        {
+          "verb": "Set off",
+          "def": "To cause something to start happening",
+          "ipa": "/sɛt ɔf/",
+          "ex": [
+            "His joke set off a fight between the two brothers.",
+            "The news set off a rush to buy gas.",
+            "A small fire set off a much bigger one in the dry hills."
+          ]
+        },
+        {
+          "verb": "Go on",
+          "def": "To continue for a period of time",
+          "ipa": "/ɡoʊ ɑn/",
+          "ex": [
+            "The party went on until midnight.",
+            "How long will this storm go on?",
+            "The noise from the street went on all day."
+          ]
+        },
+        {
+          "verb": "Close off",
+          "def": "To stop people from entering a place",
+          "ipa": "/kloʊz ɔf/",
+          "ex": [
+            "Workers closed off the bridge after the storm.",
+            "The school closed off the gym for repairs.",
+            "They closed off the top floor of the hotel."
+          ]
+        },
+        {
+          "verb": "Go off",
+          "def": "To start making a loud noise",
+          "ipa": "/ɡoʊ ɔf/",
+          "ex": [
+            "The fire alarm went off during our math test.",
+            "My phone went off in the middle of the movie.",
+            "Did your alarm go off this morning?"
+          ]
+        },
+        {
+          "verb": "Come to",
+          "def": "To be equal to a total amount",
+          "ipa": "/kʌm tu/",
+          "ex": [
+            "The repairs came to more than 2,000 dollars.",
+            "How much does the total come to?",
+            "With tax, the bill came to 52 dollars."
+          ]
+        },
+        {
+          "verb": "Live through",
+          "def": "To experience a bad event and survive it",
+          "ipa": "/lɪv θru/",
+          "ex": [
+            "My grandmother lived through two wars.",
+            "The town lived through a terrible flood in 1998.",
+            "They lived through a hard winter with no heat."
+          ]
+        },
+        {
+          "verb": "Taper off",
+          "def": "To slowly become fewer or weaker",
+          "ipa": "/ˈteɪpər ɔf/",
+          "ex": [
+            "The snow tapered off after midnight.",
+            "Her fever tapered off after two days.",
+            "Calls to the help line taper off late at night."
+          ]
+        },
+        {
+          "verb": "Stay away from",
+          "def": "To avoid going near something",
+          "ipa": "/steɪ əˈweɪ frʌm/",
+          "ex": [
+            "Please stay away from the edge of the cliff.",
+            "Please stay away from the river when the water is high.",
+            "Our cat stays away from the dog next door."
+          ]
+        },
+        {
+          "verb": "Hold on",
+          "def": "To grip something firmly",
+          "ipa": "/hoʊld ɑn/",
+          "ex": [
+            "Hold on tight, because the boat is moving fast.",
+            "The little girl held on as the horse started to walk.",
+            "I held on with both hands during the bumpy flight."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "downtown",
+          "def": "The main business area in the center of a city",
+          "ipa": "/ˌdaʊnˈtaʊn/",
+          "ex": [
+            "She works in an office downtown.",
+            "We took the train to downtown Chicago.",
+            "Parking downtown is very expensive."
+          ]
+        },
+        {
+          "word": "crashing",
+          "def": "Falling or hitting something with a loud noise",
+          "ipa": "/ˈkræʃɪŋ/",
+          "ex": [
+            "I heard plates crashing in the kitchen.",
+            "Waves were crashing against the rocks.",
+            "A tree came crashing through the roof."
+          ]
+        },
+        {
+          "word": "aftershock",
+          "def": "A smaller earthquake that comes after a big one",
+          "ipa": "/ˈæftərˌʃɑk/",
+          "ex": [
+            "We felt a small aftershock an hour after the quake.",
+            "An aftershock can damage weak buildings again.",
+            "Nobody slept well after the strong aftershock."
+          ]
+        },
+        {
+          "word": "magnitude",
+          "def": "A number that shows how strong an earthquake is",
+          "ipa": "/ˈmæɡnəˌtud/",
+          "ex": [
+            "The quake had a magnitude of 6.2.",
+            "Each step up in magnitude means much stronger shaking.",
+            "Scientists measured the magnitude within minutes."
+          ]
+        },
+        {
+          "word": "security video",
+          "def": "A video from a camera that watches a home or business",
+          "ipa": "/sɪˈkjʊrəti ˈvɪdioʊ/",
+          "ex": [
+            "Police asked neighbors for their security video.",
+            "The security video showed a man taking a package.",
+            "Our security video caught a deer in the yard."
+          ]
+        },
+        {
+          "word": "injuries",
+          "def": "Harm done to a person's body",
+          "ipa": "/ˈɪndʒəriz/",
+          "ex": [
+            "The driver had only minor injuries.",
+            "Basketball players often play with small injuries.",
+            "Wearing a helmet can prevent head injuries."
+          ]
+        },
+        {
+          "word": "structural damage",
+          "def": "Damage to the main parts of a building, like walls and floors",
+          "ipa": "/ˈstrʌktʃərəl ˈdæmɪdʒ/",
+          "ex": [
+            "The fire caused structural damage to the old church.",
+            "Engineers checked the bridge for structural damage.",
+            "The house had water in it but no structural damage."
+          ]
+        },
+        {
+          "word": "shattered",
+          "def": "Broke suddenly into many small pieces",
+          "ipa": "/ˈʃætərd/",
+          "ex": [
+            "The glass shattered when it hit the floor.",
+            "Our kitchen window shattered when a baseball hit it.",
+            "Her phone screen shattered when she dropped it."
+          ]
+        },
+        {
+          "word": "ceiling tiles",
+          "def": "Flat squares that cover the ceiling of a room",
+          "ipa": "/ˈsilɪŋ taɪlz/",
+          "ex": [
+            "Water from the roof stained the ceiling tiles.",
+            "Workers replaced the old ceiling tiles in the office.",
+            "Some ceiling tiles in the classroom are loose."
+          ]
+        },
+        {
+          "word": "walkway",
+          "def": "A path or hallway that people walk along",
+          "ipa": "/ˈwɔkˌweɪ/",
+          "ex": [
+            "A covered walkway connects the two buildings.",
+            "The hotel has a walkway along the beach.",
+            "Please keep the walkway clear of bikes."
+          ]
+        },
+        {
+          "word": "parking lots",
+          "def": "Outdoor areas where people leave their cars",
+          "ipa": "/ˈpɑrkɪŋ lɑts/",
+          "ex": [
+            "The mall parking lots are full in December.",
+            "Our school has two parking lots for teachers.",
+            "Many parking lots in the city charge by the hour."
+          ]
+        },
+        {
+          "word": "shelves",
+          "def": "Flat boards on a wall or in a cabinet that hold things",
+          "ipa": "/ʃɛlvz/",
+          "ex": [
+            "The shelves in my room are full of books.",
+            "Store workers stock the shelves at night.",
+            "He built shelves in the garage for his tools."
+          ]
+        },
+        {
+          "word": "protection",
+          "def": "Something that keeps a person or thing safe from harm",
+          "ipa": "/prəˈtɛkʃən/",
+          "ex": [
+            "Sunscreen gives your skin protection from the sun.",
+            "The dog offers the family some protection.",
+            "Wear gloves for protection when you use the cleaner."
+          ]
+        },
+        {
+          "word": "power lines",
+          "def": "Wires that carry electricity to homes and businesses",
+          "ipa": "/ˈpaʊər laɪnz/",
+          "ex": [
+            "Never touch power lines that are on the ground.",
+            "Birds like to sit on the power lines.",
+            "Ice on the power lines left the town in the dark."
+          ]
+        },
+        {
+          "word": "take cover",
+          "def": "To get under or behind something for safety",
+          "ipa": "/teɪk ˈkʌvər/",
+          "ex": [
+            "We had to take cover when the hail began.",
+            "Hikers take cover in a cave during storms.",
+            "The teacher told the students to take cover under their desks."
+          ]
+        },
+        {
+          "word": "sturdy",
+          "def": "Strong and not easy to break",
+          "ipa": "/ˈstɜrdi/",
+          "ex": [
+            "Buy a sturdy ladder for the high windows.",
+            "These boots are sturdy enough for hiking.",
+            "The old wooden table is still sturdy."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "A magnitude 5.0 earthquake under the ocean near Los Angeles caused dozens of aftershocks. It broke windows and wine bottles, but officials reported no injuries or serious damage.",
+          "a": true,
+          "why": "The quake set off more than 40 aftershocks. Windows shattered at the airport and a store lost its wine, but the fire department reported no injuries."
+        },
+        {
+          "s": "A strong quake near California's biggest city hurt dozens of people and left many buildings unsafe. Scientists now warn that a much larger earthquake is sure to hit within days.",
+          "a": false,
+          "why": "Close, but the fire department reported no injuries or structural damage. An earthquake scientist said more aftershocks were likely, not that a bigger quake is sure to come."
+        },
+        {
+          "s": "Schools across Los Angeles held a large earthquake drill for students and teachers. Children practiced hiding under their desks while staff checked emergency food and water supplies.",
+          "a": false,
+          "why": "This story is about a real magnitude 5.0 earthquake. Its shaking knocked over wine bottles and set off more than 40 aftershocks."
+        }
+      ],
+      "tf": [
+        {
+          "s": "A video of falling wine bottles took off on social media.",
+          "a": true,
+          "why": "The shaking knocked over hundreds of bottles in a grocery store, and the video became popular very quickly."
+        },
+        {
+          "s": "The earthquake set off only one small aftershock.",
+          "a": false,
+          "why": "It set off more than 40 aftershocks on Saturday, state officials said."
+        },
+        {
+          "s": "The fire department reported many serious injuries after the quake.",
+          "a": false,
+          "why": "The fire department reported no injuries, even though part of an airport walkway was closed off."
+        },
+        {
+          "s": "A store worker said the shelves had strong protection.",
+          "a": false,
+          "why": "The shelves had no protection, and the lost wine came to about 45,000 dollars."
+        },
+        {
+          "s": "Scientists expect the aftershocks to taper off over time.",
+          "a": true,
+          "why": "The state's geology agency said aftershocks should slowly become fewer and weaker as time passes."
+        },
+        {
+          "s": "The mayor told people to take cover and hold on in an earthquake.",
+          "a": true,
+          "why": "The mayor of Los Angeles said to drop to the ground, get under a sturdy table and hold on."
+        }
+      ]
+    },
+    {
       "id": "oldest-appalachian-hiker-2026",
       "number": 322,
       "headline": "A 91-year-old hiker walks the Appalachian Trail again",
