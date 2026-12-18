@@ -1,6 +1,474 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "stories": [
+    {
+      "id": "oldest-appalachian-hiker-2026",
+      "number": 322,
+      "headline": "A 91-year-old hiker walks the Appalachian Trail again",
+      "badge": "World",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n322-oldest-appalachian-hiker-2026-flat.webp",
+      "position": "center 50%",
+      "sources": [
+        {
+          "title": "91-year-old becomes oldest person to hike the Appalachian Trail after 359 days and 71 falls",
+          "url": "https://www.goodnewsnetwork.org/91-yo-greybeard-becomes-oldest-person-to-hike-the-appalachian-trial-after-359-days-and-71-falls/"
+        },
+        {
+          "title": "At 91, Dale 'Grey Beard' Sanders reclaims record as oldest hiker to complete the Appalachian Trail (AP, via WCAX)",
+          "url": "https://www.wcax.com/2026/08/31/91-dale-grey-beard-sanders-reclaims-record-oldest-hiker-complete-appalachian-trail/"
+        },
+        {
+          "title": "At 91, Tennessee hiker survives 71 falls to reclaim Appalachian Trail record (NewsChannel 9 WTVC)",
+          "url": "https://newschannel9.com/news/local/at-91-tennessee-hiker-survives-71-falls-to-reclaim-appalachian-trail-record-dale-sanders-grey-beard-mount-katahdin-springer-mountain-thru-hike"
+        },
+        {
+          "title": "91-year-old 'Grey Beard' is oldest person to hike entire Appalachian Trail (video, PBS NewsHour)",
+          "url": "https://www.youtube.com/watch?v=ptE3z2t2SJI"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "A 91-year-old [[hiker]] from Tennessee has walked the whole Appalachian Trail, a 2,193-mile [[trail]] through the mountains of the eastern US. He {{set out}} on September 6, 2025, and reached the end on August 31, 2026, on top of Maine's highest mountain. With that, he {{took back}} his [[record]] as the oldest person to finish the trail. He first set it in 2017, at 82, but four years later an 83-year-old friend took it.",
+          "verbs": [
+            {
+              "display": "set out",
+              "base": "set out",
+              "correct": "To start a long journey from a place",
+              "wrong": "To finish the plans for a long trip",
+              "correctFirst": true,
+              "why": "Many hikers set out early to avoid the afternoon heat. Truck drivers often set out before sunrise. He set out on September 6, 2025, and reached the end on August 31, 2026, on top of Maine's highest mountain."
+            },
+            {
+              "display": "took back",
+              "base": "take back",
+              "correct": "To get something that was yours again",
+              "wrong": "To share something with another person",
+              "correctFirst": true,
+              "why": "Former champions sometimes take back their titles years later. Some parents take back the car keys after a speeding ticket. With that, he took back his record as the oldest person to finish the trail."
+            }
+          ]
+        },
+        {
+          "text": "This time, the walk was much harder. He fell 71 times [[along the way]], and the damage {{added up}}. In the summer, his left arm lost all feeling, and he {{ended up}} in a hospital in Maine with a [[pinched nerve]]. In early August, his wife's mother {{passed away}}, and he went home to Tennessee [[for a while]]. His wife told him to finish, so he {{came back}} and {{kept on}} walking.",
+          "verbs": [
+            {
+              "display": "added up",
+              "base": "add up",
+              "correct": "To slowly become a large total",
+              "wrong": "To heal more slowly than before",
+              "correctFirst": false,
+              "why": "Small daily coffees add up over a year. Extra hours at work add up over a busy season. He fell 71 times along the way, and the damage added up."
+            },
+            {
+              "display": "ended up",
+              "base": "end up",
+              "correct": "To finally be in a place or situation",
+              "wrong": "To spend only one night in a place",
+              "correctFirst": true,
+              "why": "Tourists without a map often end up on the wrong street. Many old sofas end up in the garbage. In the summer, his left arm lost all feeling, and he ended up in a hospital in Maine with a pinched nerve."
+            },
+            {
+              "display": "passed away",
+              "base": "pass away",
+              "correct": "To die, said in a soft, polite way",
+              "wrong": "To become sick and need some help",
+              "correctFirst": false,
+              "why": "People often send flowers when a neighbor passes away. When an old pet passes away, the whole family feels sad. In early August, his wife's mother passed away, and he went home to Tennessee for a while."
+            },
+            {
+              "display": "came back",
+              "base": "come back",
+              "correct": "To return after being away for a time",
+              "wrong": "To feel better after resting at home",
+              "correctFirst": true,
+              "why": "Most students come back to school rested after summer break. Many workers come back to the office after a week with the flu. His wife told him to finish, so he came back and kept on walking."
+            },
+            {
+              "display": "kept on",
+              "base": "keep on",
+              "correct": "To continue doing something hard",
+              "wrong": "To do something at a slower speed",
+              "correctFirst": true,
+              "why": "Many nurses keep on working through long night shifts. Good runners keep on running even when their legs hurt. His wife told him to finish, so he came back and kept on walking."
+            }
+          ]
+        },
+        {
+          "text": "The group that manages the trail counts a full walk if a hiker finishes every [[section]] within a year, [[in any order]]. He started in the middle, at Harpers Ferry in West Virginia, and walked south to Georgia. After a winter break, he returned to Harpers Ferry and walked north toward Maine. He {{left out}} the Great Smoky Mountains at first. Later he {{went back}} and {{got through}} that section [[separately]]. He {{took on}} the whole [[journey]] after six months of [[training]].",
+          "verbs": [
+            {
+              "display": "left out",
+              "base": "leave out",
+              "correct": "To not include one part of something",
+              "wrong": "To do one part of something too fast",
+              "correctFirst": true,
+              "why": "New cooks often leave out the salt. Short news reports leave out many details. He left out the Great Smoky Mountains at first."
+            },
+            {
+              "display": "went back",
+              "base": "go back",
+              "correct": "To return somewhere you were before",
+              "wrong": "To ask a friend to walk with you",
+              "correctFirst": false,
+              "why": "Many adults go back to their hometown every summer. Some diners go back to the same restaurant every week. Later he went back and got through that section separately."
+            },
+            {
+              "display": "got through",
+              "base": "get through",
+              "correct": "To reach the end of something hard",
+              "wrong": "To study a map of a difficult place",
+              "correctFirst": true,
+              "why": "Most students get through exam week with a lot of coffee. Many families get through a cold winter with help from neighbors. Later he went back and got through that section separately."
+            },
+            {
+              "display": "took on",
+              "base": "take on",
+              "correct": "To accept a big or hard job",
+              "wrong": "To make a hard job easier",
+              "correctFirst": false,
+              "why": "Small companies often take on big projects to grow. New teachers often take on extra work in their first year. He took on the whole journey after six months of training."
+            }
+          ]
+        },
+        {
+          "text": "He holds other age records, too. He is the oldest person to hike across the Grand Canyon from one [[rim]] to the other, and at 87 he [[paddled]] the whole Mississippi River. Thousands of people followed his walk on social media. He says encouraging others now matters more to him than the record. He loves the [[outdoors]], and he {{cheers up}} whenever he is in the [[woods]] and the sun is shining.",
+          "verbs": [
+            {
+              "display": "cheers up",
+              "base": "cheer up",
+              "correct": "To become happier than before",
+              "wrong": "To feel younger than before",
+              "correctFirst": false,
+              "why": "Most children cheer up after a good snack. Tired workers often cheer up on Friday afternoon. He loves the outdoors, and he cheers up whenever he is in the woods and the sun is shining."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Set out",
+          "def": "To start a long journey from a place",
+          "ipa": "/sɛt aʊt/",
+          "ex": [
+            "We set out for the mountains before the sun was up.",
+            "The ship set out from the harbor with a full crew.",
+            "She set out on a long bike trip across the state."
+          ]
+        },
+        {
+          "verb": "Take back",
+          "def": "To get something that was yours again",
+          "ipa": "/teɪk bæk/",
+          "ex": [
+            "The champion took back her title after two years.",
+            "He took back the bike his cousin had borrowed all summer.",
+            "Our team took back first place in the final game."
+          ]
+        },
+        {
+          "verb": "Add up",
+          "def": "To slowly become a large total",
+          "ipa": "/æd ʌp/",
+          "ex": [
+            "Small daily expenses add up over a year.",
+            "The delays added up until the train was an hour late.",
+            "All those late nights added up, and he got sick."
+          ]
+        },
+        {
+          "verb": "End up",
+          "def": "To finally be in a place or situation",
+          "ipa": "/ɛnd ʌp/",
+          "ex": [
+            "We took a wrong turn and ended up at the lake.",
+            "The old sofa ended up in the garbage.",
+            "After three job changes, she ended up in Denver."
+          ]
+        },
+        {
+          "verb": "Pass away",
+          "def": "To die, said in a soft, polite way",
+          "ipa": "/pæs əˈweɪ/",
+          "ex": [
+            "My grandfather passed away peacefully last spring.",
+            "Their old dog passed away after fifteen years.",
+            "She still misses her aunt, who passed away in June."
+          ]
+        },
+        {
+          "verb": "Come back",
+          "def": "To return after being away for a time",
+          "ipa": "/kʌm bæk/",
+          "ex": [
+            "She came back to work after two weeks in the hospital.",
+            "The birds come back to the lake every spring.",
+            "He left the city at 18 and came back at 40."
+          ]
+        },
+        {
+          "verb": "Keep on",
+          "def": "To continue doing something hard",
+          "ipa": "/kip ɑn/",
+          "ex": [
+            "The nurse kept on working through a double shift.",
+            "Even in the rain, the workers kept on fixing the road.",
+            "He kept on studying after the accident."
+          ]
+        },
+        {
+          "verb": "Leave out",
+          "def": "To not include one part of something",
+          "ipa": "/liv aʊt/",
+          "ex": [
+            "The recipe left out one important step.",
+            "We had to leave out two songs to keep the show short.",
+            "Don't leave out your middle name on the form."
+          ]
+        },
+        {
+          "verb": "Go back",
+          "def": "To return somewhere you were before",
+          "ipa": "/goʊ bæk/",
+          "ex": [
+            "She went back to the store for the bag she forgot.",
+            "We went back to the same beach the next summer.",
+            "The teacher went back to the classroom after lunch."
+          ]
+        },
+        {
+          "verb": "Get through",
+          "def": "To reach the end of something hard",
+          "ipa": "/gɛt θru/",
+          "ex": [
+            "The students got through a hard week of exams.",
+            "The family got through the winter with one small heater.",
+            "We got through the long drive with music and snacks."
+          ]
+        },
+        {
+          "verb": "Take on",
+          "def": "To accept a big or hard job",
+          "ipa": "/teɪk ɑn/",
+          "ex": [
+            "The small company took on a huge new contract.",
+            "She took on the job of planning the whole wedding.",
+            "He took on the school play in his first year as a teacher."
+          ]
+        },
+        {
+          "verb": "Cheer up",
+          "def": "To become happier than before",
+          "ipa": "/tʃɪr ʌp/",
+          "ex": [
+            "The kids cheered up as soon as the rain stopped.",
+            "The whole office cheered up when the pizza arrived.",
+            "She cheered up after a long walk in the park."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "hiker",
+          "def": "A person who takes long walks in nature",
+          "ipa": "/ˈhaɪkər/",
+          "ex": [
+            "The hiker carried a map and two liters of water.",
+            "A group of hikers reached the lake before noon.",
+            "Every hiker on the trail waved as we passed."
+          ]
+        },
+        {
+          "word": "trail",
+          "def": "A path through the countryside for walking",
+          "ipa": "/treɪl/",
+          "ex": [
+            "The trail follows the river for three miles.",
+            "We lost the trail in the fog and had to wait.",
+            "This trail is popular with families on weekends."
+          ]
+        },
+        {
+          "word": "record",
+          "def": "The best result anyone has ever reached",
+          "ipa": "/ˈrɛkərd/",
+          "ex": [
+            "She broke the school record in the 400 meters.",
+            "The summer set a record for high temperatures.",
+            "He holds the record for the fastest swim in the pool."
+          ]
+        },
+        {
+          "word": "along the way",
+          "def": "During a trip, at different points",
+          "ipa": "/əˈlɔŋ ðə ˈweɪ/",
+          "ex": [
+            "We stopped for lunch twice along the way.",
+            "The bus had engine trouble twice along the way.",
+            "He took photos of every town along the way."
+          ]
+        },
+        {
+          "word": "pinched nerve",
+          "def": "A nerve in the body that is pressed and hurts",
+          "ipa": "/ˈpɪntʃt ˈnɜrv/",
+          "ex": [
+            "A pinched nerve in his neck kept him awake all night.",
+            "The doctor said the pain in her arm came from a pinched nerve.",
+            "Rest and ice can help a pinched nerve heal."
+          ]
+        },
+        {
+          "word": "for a while",
+          "def": "For some time, not very long",
+          "ipa": "/fər ə ˈwaɪl/",
+          "ex": [
+            "Let's sit here for a while and rest.",
+            "She lived in Chicago for a while after college.",
+            "The store was closed for a while last spring."
+          ]
+        },
+        {
+          "word": "section",
+          "def": "One part of something larger",
+          "ipa": "/ˈsɛkʃən/",
+          "ex": [
+            "The first section of the road is closed for repairs.",
+            "I read the sports section every morning.",
+            "This section of the beach is quiet in the evening."
+          ]
+        },
+        {
+          "word": "in any order",
+          "def": "With no fixed first, second or last part",
+          "ipa": "/ɪn ˈɛni ˈɔrdər/",
+          "ex": [
+            "You can answer the questions in any order.",
+            "We can visit the three museums in any order.",
+            "Put the books back on the shelf in any order."
+          ]
+        },
+        {
+          "word": "separately",
+          "def": "Not together with the rest",
+          "ipa": "/ˈsɛpərətli/",
+          "ex": [
+            "The twins were interviewed separately.",
+            "Please pack the fragile items separately.",
+            "We paid for our meals separately."
+          ]
+        },
+        {
+          "word": "journey",
+          "def": "A long trip from one place to another",
+          "ipa": "/ˈdʒɜrni/",
+          "ex": [
+            "The journey by train took almost two days.",
+            "Their journey across the desert was slow and hot.",
+            "It was a long journey, so we packed plenty of food."
+          ]
+        },
+        {
+          "word": "training",
+          "def": "Exercise to get your body ready for a hard event",
+          "ipa": "/ˈtreɪnɪŋ/",
+          "ex": [
+            "She does her training every morning before work.",
+            "After months of training, he ran his first marathon.",
+            "Good training helps prevent injuries."
+          ]
+        },
+        {
+          "word": "rim",
+          "def": "The edge of a deep hole or a canyon",
+          "ipa": "/rɪm/",
+          "ex": [
+            "We stood at the rim and looked at the river far below.",
+            "Snow covered the north rim of the canyon.",
+            "The trail begins at the rim and drops a mile."
+          ]
+        },
+        {
+          "word": "paddled",
+          "def": "Moved a small boat through water with a short oar",
+          "ipa": "/ˈpædəld/",
+          "ex": [
+            "We paddled across the lake in a canoe.",
+            "They paddled down the river for three days.",
+            "She paddled the kayak close to the shore."
+          ]
+        },
+        {
+          "word": "outdoors",
+          "def": "Outside, in the open air",
+          "ipa": "/ˌaʊtˈdɔrz/",
+          "ex": [
+            "The kids play outdoors until dinner.",
+            "We ate outdoors because the evening was warm.",
+            "He works outdoors all year, even in snow."
+          ]
+        },
+        {
+          "word": "woods",
+          "def": "An area with many trees, smaller than a forest",
+          "ipa": "/wʊdz/",
+          "ex": [
+            "We walked the dog in the woods behind the house.",
+            "The cabin sits at the edge of the woods.",
+            "It gets dark early in the woods."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "A 91-year-old hiker from Tennessee walked all 2,193 miles of the Appalachian Trail in under a year. He took back his record as the oldest person to finish it.",
+          "a": true,
+          "why": "He set out on September 6, 2025, finished on August 31, 2026, and is once again the oldest person to complete the whole trail."
+        },
+        {
+          "s": "After 71 falls and a hospital stay, a man of 91 finished the whole Appalachian Trail in August 2026. It was the first time he had ever walked all of it.",
+          "a": false,
+          "why": "Close, but he had already walked the whole trail once before, in 2017, at 82, so this was his second full walk."
+        },
+        {
+          "s": "A hiker in his nineties had to quit the Appalachian Trail after a hospital stay for a pinched nerve. He says he will try the trail once more next spring.",
+          "a": false,
+          "why": "He did not leave the trail for good. He kept on walking after the hospital and finished all 2,193 miles on August 31, 2026."
+        }
+      ],
+      "tf": [
+        {
+          "s": "The 91-year-old hiker took back his record as the oldest to finish the trail.",
+          "a": true,
+          "why": "He finished the whole Appalachian Trail at 91, so the record is his again."
+        },
+        {
+          "s": "The hiker walked the whole trail without a single fall.",
+          "a": false,
+          "why": "He fell 71 times along the way, and he ended up in the hospital for a time."
+        },
+        {
+          "s": "Nobody had broken his first record before this walk.",
+          "a": false,
+          "why": "Four years after his first record, an 83-year-old friend took it. Now he has taken it back."
+        },
+        {
+          "s": "During the walk, he ended up in the hospital with a pinched nerve.",
+          "a": true,
+          "why": "His left arm lost all feeling, and doctors in Maine found a pinched nerve."
+        },
+        {
+          "s": "A death in his family ended his walk along the trail.",
+          "a": false,
+          "why": "He went home to Tennessee for a while, but he came back and kept on walking."
+        },
+        {
+          "s": "He did not walk the trail in one straight trip from end to end.",
+          "a": true,
+          "why": "He left out the Great Smoky Mountains at first, then went back and got through that section separately."
+        }
+      ]
+    },
     {
       "id": "mounjaro-rush-japan-island-2026",
       "number": 321,
