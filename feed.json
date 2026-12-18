@@ -2,6 +2,444 @@
   "updated": "2026-12-18",
   "stories": [
     {
+      "id": "galapagos-turtles-stay-home-2026",
+      "number": 324,
+      "headline": "Galapagos turtles stay close to home",
+      "badge": "Nature",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n324-galapagos-turtles-stay-home-2026-flat.webp",
+      "position": "center 55%",
+      "sources": [
+        {
+          "title": "Scientists expected these Galápagos sea turtles to wander. They stayed put (ScienceDaily)",
+          "url": "https://www.sciencedaily.com/releases/2026/09/260927225032.htm"
+        },
+        {
+          "title": "Some Galápagos 'yellow' sea turtles remain homebodies, surprising scientists (Frontiers)",
+          "url": "https://www.frontiersin.org/news/2026/08/27/frontiers-amphibian-and-reptile-science-yellow-morph-green-turtles-gal%c3%a1pagos-islands"
+        },
+        {
+          "title": "Most sea turtles like to wander the seas, but that's not true for Galápagos green turtles (Earth.com)",
+          "url": "https://www.earth.com/animals/some-galapagos-yellow-morph-sea-turtles-remain-homebodies-surprising-scientists/"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "The Galapagos Islands lie in the Pacific Ocean, about 1,000 kilometers off the [[coast]] of Ecuador. Green sea turtles there come in two [[forms]], black and yellow. Black ones live mostly in the eastern Pacific, but yellow ones come from the western Pacific, far away. So scientists expected the yellow turtles to {{set out}} on long ocean trips. Instead, a study published on August 27, 2026, found that they {{hung around}} the islands.",
+          "verbs": [
+            {
+              "display": "set out",
+              "base": "set out",
+              "correct": "To start a journey",
+              "wrong": "To swim in a group",
+              "correctFirst": true,
+              "why": "We usually set out for the beach at six in the morning. Many retirees set out on long road trips across the country. So scientists expected the yellow turtles to set out on long ocean trips."
+            },
+            {
+              "display": "hung around",
+              "base": "hang around",
+              "correct": "To stay close to a place",
+              "wrong": "To lay eggs near a place",
+              "correctFirst": false,
+              "why": "Kids hang around the park until dinner. Stray cats often hang around restaurants at night. Instead, a study published on August 27, 2026, found that they hung around the islands."
+            }
+          ]
+        },
+        {
+          "text": "Starting in 2015, a team caught nine yellow turtles in [[shallow water]] near four islands. Each one carried an [[electronic tag]] that {{sent out}} [[signals]] to [[satellites]] for up to 418 days. The team wanted to {{find out}} where the turtles went. Five of them stayed near a single island. The other four {{moved around}} between two or three islands, but only in the [[cooler months]]. A few {{headed out}} up to 25 kilometers from [[shore]].",
+          "verbs": [
+            {
+              "display": "sent out",
+              "base": "send out",
+              "correct": "To make a signal that travels far",
+              "wrong": "To connect one thing to another",
+              "correctFirst": true,
+              "why": "Lost hikers send out a call for help on their radio. A ship's beacon sends out a signal every few minutes. Each one carried an electronic tag that sent out signals to satellites for up to 418 days."
+            },
+            {
+              "display": "find out",
+              "base": "find out",
+              "correct": "To learn a fact you did not know",
+              "wrong": "To decide where something goes",
+              "correctFirst": false,
+              "why": "Students find out their grades online. Many people find out about new jobs from friends. The team wanted to find out where the turtles went."
+            },
+            {
+              "display": "moved around",
+              "base": "move around",
+              "correct": "To travel from place to place",
+              "wrong": "To find food in deep water",
+              "correctFirst": false,
+              "why": "Some families move around a lot for work. The band moves around the country all summer. The other four moved around between two or three islands, but only in the cooler months."
+            },
+            {
+              "display": "headed out",
+              "base": "head out",
+              "correct": "To go farther from the shore",
+              "wrong": "To be carried by ocean water",
+              "correctFirst": true,
+              "why": "Fishing boats head out into the bay at sunrise. Surfers head out past the waves early in the morning. A few headed out up to 25 kilometers from shore."
+            }
+          ]
+        },
+        {
+          "text": "None of the turtles left the Galapagos Marine Reserve, a [[protected area]] of about 198,000 [[square kilometers]]. The Galapagos is the only known place where black and yellow turtles share the same [[feeding areas]]. They eat the same [[sea plants]], but they are not exactly [[alike]]. Young yellow turtles grow faster than young black ones. Their bodies may work differently, and scientists still need to {{look into}} it.",
+          "verbs": [
+            {
+              "display": "look into",
+              "base": "look into",
+              "correct": "To study something to learn more",
+              "wrong": "To explain something to the public",
+              "correctFirst": true,
+              "why": "The bank looks into strange charges on your card. Good teachers look into problems quickly. Their bodies may work differently, and scientists still need to look into it."
+            }
+          ]
+        },
+        {
+          "text": "The yellow turtles may not stay forever. The females are not known to [[lay eggs]] in the Galapagos, so the team believes they will [[one day]] {{head back}} to their [[home beaches]] in the western Pacific. Each tag tracked a turtle only until it {{came off}} or stopped working, so the team cannot {{rule out}} long trips. Because many turtles use waters around several islands, an American professor on the team says the feeding waters around all of them need protection.",
+          "verbs": [
+            {
+              "display": "head back",
+              "base": "head back",
+              "correct": "To return to a place",
+              "wrong": "To lead others to a place",
+              "correctFirst": false,
+              "why": "When it gets dark, we head back to the hotel. After lunch, she heads back to the office. The females are not known to lay eggs in the Galapagos, so the team believes they will one day head back to their home beaches in the western Pacific."
+            },
+            {
+              "display": "came off",
+              "base": "come off",
+              "correct": "To stop being attached to something",
+              "wrong": "To fill with water and become heavy",
+              "correctFirst": false,
+              "why": "A button comes off a coat after many washes. A sticker comes off a wet bottle. Each tag tracked a turtle only until it came off or stopped working, so the team cannot rule out long trips."
+            },
+            {
+              "display": "rule out",
+              "base": "rule out",
+              "correct": "To say something is not possible",
+              "wrong": "To explain why something happens",
+              "correctFirst": true,
+              "why": "Doctors often rule out a broken bone with an X-ray. Police rarely rule out a second driver early in a case. Each tag tracked a turtle only until it came off or stopped working, so the team cannot rule out long trips."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Set out",
+          "def": "To start a journey",
+          "ipa": "/sɛt aʊt/",
+          "ex": [
+            "We set out early to miss the traffic.",
+            "They set out on a bike trip across the state.",
+            "The hikers set out before sunrise."
+          ]
+        },
+        {
+          "verb": "Hang around",
+          "def": "To stay close to a place",
+          "ipa": "/hæŋ əˈraʊnd/",
+          "ex": [
+            "Teenagers like to hang around the mall on weekends.",
+            "Don't hang around the airport too long after you land.",
+            "A few fans hung around the stadium after the game."
+          ]
+        },
+        {
+          "verb": "Send out",
+          "def": "To make a signal that travels far",
+          "ipa": "/sɛnd aʊt/",
+          "ex": [
+            "The phone sends out its location every few minutes.",
+            "The radio tower sends out a strong signal.",
+            "The lighthouse sends out a flash of light all night."
+          ]
+        },
+        {
+          "verb": "Find out",
+          "def": "To learn a fact you did not know",
+          "ipa": "/faɪnd aʊt/",
+          "ex": [
+            "Did you find out what time the movie starts?",
+            "He found out about the party from a friend.",
+            "We need to find out how much the tickets cost."
+          ]
+        },
+        {
+          "verb": "Move around",
+          "def": "To travel from place to place",
+          "ipa": "/muv əˈraʊnd/",
+          "ex": [
+            "Her dad was in the army, so they moved around a lot.",
+            "Food trucks move around the city during the week.",
+            "Some workers move around from job site to job site."
+          ]
+        },
+        {
+          "verb": "Head out",
+          "def": "To go farther from the shore",
+          "ipa": "/hɛd aʊt/",
+          "ex": [
+            "The sailors headed out to open water at dawn.",
+            "We headed out past the pier in a small boat.",
+            "The whale-watching boat heads out two miles from the coast."
+          ]
+        },
+        {
+          "verb": "Look into",
+          "def": "To study something to learn more",
+          "ipa": "/lʊk ˈɪntu/",
+          "ex": [
+            "The company will look into your complaint.",
+            "Scientists are looking into why the bees are dying.",
+            "The city is looking into a new bus route."
+          ]
+        },
+        {
+          "verb": "Head back",
+          "def": "To return to a place",
+          "ipa": "/hɛd bæk/",
+          "ex": [
+            "Let's head back home before the rain starts.",
+            "The students headed back to school after the break.",
+            "After a week in Florida, we headed back to Chicago."
+          ]
+        },
+        {
+          "verb": "Come off",
+          "def": "To stop being attached to something",
+          "ipa": "/kʌm ɔf/",
+          "ex": [
+            "The handle came off the old suitcase.",
+            "A wheel came off the cart on the way home.",
+            "The label comes off easily in warm water."
+          ]
+        },
+        {
+          "verb": "Rule out",
+          "def": "To say something is not possible",
+          "ipa": "/rul aʊt/",
+          "ex": [
+            "The coach has not ruled out a return next season.",
+            "The weather service can't rule out snow on Friday.",
+            "Tests ruled out a serious illness."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "coast",
+          "def": "The land next to the sea",
+          "ipa": "/koʊst/",
+          "ex": [
+            "We drove along the coast for two days.",
+            "The town is on the north coast.",
+            "Strong winds hit the coast last night."
+          ]
+        },
+        {
+          "word": "forms",
+          "def": "Different types of the same thing",
+          "ipa": "/fɔrmz/",
+          "ex": [
+            "Ice and steam are two forms of water.",
+            "The flu comes in several forms.",
+            "Exercise can take many forms, like dancing or swimming."
+          ]
+        },
+        {
+          "word": "shallow water",
+          "def": "Water that is not deep",
+          "ipa": "/ˈʃæloʊ ˈwɔtər/",
+          "ex": [
+            "Small children should swim in shallow water.",
+            "The boat got stuck in shallow water.",
+            "Crabs hide in the shallow water near the rocks."
+          ]
+        },
+        {
+          "word": "electronic tag",
+          "def": "A small device fixed to something to track where it goes",
+          "ipa": "/ɪˌlɛkˈtrɑnɪk tæɡ/",
+          "ex": [
+            "The store puts an electronic tag on every jacket.",
+            "Each package has an electronic tag for tracking.",
+            "The farmer's cows wear an electronic tag on one ear."
+          ]
+        },
+        {
+          "word": "signals",
+          "def": "Messages sent by radio waves or light",
+          "ipa": "/ˈsɪɡnəlz/",
+          "ex": [
+            "My phone gets weak signals in the mountains.",
+            "Our old radio gets signals from far away.",
+            "The ship sent signals to the coast guard."
+          ]
+        },
+        {
+          "word": "satellites",
+          "def": "Machines sent into space that circle the earth and send information",
+          "ipa": "/ˈsætəˌlaɪts/",
+          "ex": [
+            "Weather satellites take pictures of storms.",
+            "Your phone uses satellites to find your location.",
+            "TV signals can travel through satellites."
+          ]
+        },
+        {
+          "word": "cooler months",
+          "def": "The part of the year when the weather is less hot",
+          "ipa": "/ˈkulər mʌnθs/",
+          "ex": [
+            "Many people visit Arizona in the cooler months.",
+            "We hike more often in the cooler months.",
+            "Our heating bills rise in the cooler months."
+          ]
+        },
+        {
+          "word": "shore",
+          "def": "The land at the edge of a sea or lake",
+          "ipa": "/ʃɔr/",
+          "ex": [
+            "We walked along the shore at sunset.",
+            "The boat stayed close to the shore.",
+            "We found pretty shells on the shore after the storm."
+          ]
+        },
+        {
+          "word": "protected area",
+          "def": "A place where nature is kept safe by law",
+          "ipa": "/prəˈtɛktɪd ˈɛriə/",
+          "ex": [
+            "Hunting is not allowed in the protected area.",
+            "The forest became a protected area in 1990.",
+            "Visitors to the protected area must stay on the paths."
+          ]
+        },
+        {
+          "word": "square kilometers",
+          "def": "A unit for measuring the size of land or water",
+          "ipa": "/skwɛr kɪˈlɑmətərz/",
+          "ex": [
+            "The city covers about 600 square kilometers.",
+            "The fire burned 50 square kilometers of forest.",
+            "The lake is about 30 square kilometers in size."
+          ]
+        },
+        {
+          "word": "feeding areas",
+          "def": "Places where animals go to find food",
+          "ipa": "/ˈfidɪŋ ˈɛriəz/",
+          "ex": [
+            "Geese return to the same feeding areas every winter.",
+            "Boats must not enter the whales' feeding areas.",
+            "The river has rich feeding areas for young fish."
+          ]
+        },
+        {
+          "word": "sea plants",
+          "def": "Plants that grow in the sea, such as seaweed",
+          "ipa": "/si plænts/",
+          "ex": [
+            "Some fish eat only sea plants.",
+            "Sea plants grow well in warm, shallow water.",
+            "The divers took photos of the sea plants."
+          ]
+        },
+        {
+          "word": "alike",
+          "def": "Very similar to each other",
+          "ipa": "/əˈlaɪk/",
+          "ex": [
+            "The two sisters look alike.",
+            "No two snowflakes are exactly alike.",
+            "My brother and I think alike about money."
+          ]
+        },
+        {
+          "word": "lay eggs",
+          "def": "Produce eggs from the body, as birds and many other animals do",
+          "ipa": "/leɪ ɛɡz/",
+          "ex": [
+            "Our hens lay eggs almost every morning.",
+            "Frogs lay eggs in ponds in the spring.",
+            "Some insects lay eggs on the backs of leaves."
+          ]
+        },
+        {
+          "word": "one day",
+          "def": "At some time in the future",
+          "ipa": "/wʌn deɪ/",
+          "ex": [
+            "One day I want to visit Japan.",
+            "She hopes to open her own bakery one day.",
+            "One day you will thank me for this advice."
+          ]
+        },
+        {
+          "word": "home beaches",
+          "def": "The beaches where sea turtles were born and later return to",
+          "ipa": "/hoʊm ˈbitʃəz/",
+          "ex": [
+            "Sea turtles swim back to their home beaches to lay eggs.",
+            "Volunteers guard the home beaches of the turtles.",
+            "Some turtles travel thousands of miles to reach their home beaches."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "Tags showed that nine yellow sea turtles never left the Galapagos Marine Reserve. Scientists had expected long ocean trips, so the waters near the islands may matter more than they knew.",
+          "a": true,
+          "why": "The scientists expected the turtles to set out across the Pacific, but they hung around the islands for the whole study."
+        },
+        {
+          "s": "Yellow sea turtles spend their entire lives around the Galapagos, a new tracking study shows. Because the females also nest on beaches there, researchers say they never need to cross the Pacific.",
+          "a": false,
+          "why": "Close, but female yellow turtles are not known to lay eggs in the Galapagos. The team believes they will one day head back to the western Pacific."
+        },
+        {
+          "s": "Officials in the Galapagos have closed several beaches to visitors so that sea turtles can nest in peace. The new rules will stay in place until the end of the turtle nesting season next spring.",
+          "a": false,
+          "why": "No beaches were closed. Tags showed that nine yellow turtles stayed inside the marine reserve the whole time."
+        }
+      ],
+      "tf": [
+        {
+          "s": "The scientists expected the turtles to set out on long trips across the Pacific.",
+          "a": true,
+          "why": "Yellow turtles come from the western Pacific, so researchers thought they would leave. Instead, the turtles hung around the islands."
+        },
+        {
+          "s": "Most of the tagged turtles moved around between several islands.",
+          "a": false,
+          "why": "Only four of the nine moved around between two or three islands. The other five stayed near one island."
+        },
+        {
+          "s": "The team wanted to find out where the turtles went after they were tagged.",
+          "a": true,
+          "why": "Each tag sent out signals to satellites for up to 418 days, so the team could follow the turtles."
+        },
+        {
+          "s": "The tagged turtles swam far away from the Galapagos Islands.",
+          "a": false,
+          "why": "The turtles hung around the islands, and none of them left the protected marine reserve."
+        },
+        {
+          "s": "The team believes the yellow turtles will stay in the Galapagos forever.",
+          "a": false,
+          "why": "The team believes they will one day head back to their home beaches in the western Pacific."
+        },
+        {
+          "s": "The team cannot rule out long trips that the tags did not record.",
+          "a": true,
+          "why": "Each tag worked only until it came off or stopped, so some long trips may have been missed."
+        }
+      ]
+    },
+    {
       "id": "los-angeles-earthquake-2026",
       "number": 323,
       "headline": "A magnitude 5.0 earthquake shakes Los Angeles",
