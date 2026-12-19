@@ -1,6 +1,470 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "stories": [
+    {
+      "id": "bangladesh-wage-orders-india-2026",
+      "number": 325,
+      "headline": "Bangladesh raises pay as clothing orders move to India",
+      "badge": "Money",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n325-bangladesh-wage-orders-india-2026-flat.webp",
+      "position": "center 50%",
+      "sources": [
+        {
+          "title": "Global fashion brands shift orders from Bangladesh to India amid unrest (Reuters via The Hindu)",
+          "url": "https://www.thehindu.com/business/global-fashion-brands-shift-orders-from-bangladesh-to-india-amid-unrest/article71752292.ece"
+        },
+        {
+          "title": "Bangladesh raises minimum wage for garment workers after weeks of protests (AP via ABC News)",
+          "url": "https://abcnews.com/International/wireStory/bangladesh-raises-minimum-wage-garment-workers-after-weeks-138432725"
+        },
+        {
+          "title": "Minimum RMG wage set at Tk17,000 after vote; workers' side accept with reservations (The Business Standard)",
+          "url": "https://www.tbsnews.net/economy/rmg/wage-board-fixes-tk17000-minimum-wage-garment-workers-36-1613156"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Bangladesh, a country in South Asia, raised the lowest monthly pay for its [[garment workers]] on November 25, 2026. The new [[minimum wage]] is 17,000 taka, about 136 dollars, up 36 percent. Protests over pay had {{dragged on}} since October. Meanwhile, many [[fashion brands]] moved orders away, and factory owners fear the business may never {{come back}}.",
+          "verbs": [
+            {
+              "display": "dragged on",
+              "base": "drag on",
+              "correct": "To last longer than people want",
+              "wrong": "To become more violent each day",
+              "correctFirst": true,
+              "why": "Long meetings often drag on past lunch. A trial drags on for months when lawyers ask for more time. Protests over pay in Bangladesh had dragged on since October."
+            },
+            {
+              "display": "come back",
+              "base": "come back",
+              "correct": "To return after leaving",
+              "wrong": "To grow larger than before",
+              "correctFirst": false,
+              "why": "Customers come back when a store fixes its problems. Some birds come back to the same tree every spring. Factory owners fear the lost orders may never come back to Bangladesh."
+            }
+          ]
+        },
+        {
+          "text": "A government [[wage board]] voted 4 to 2 for the new amount. Protesting workers had {{held out for}} 30,000 taka. The [[raise]] {{fell short of}} that [[demand]]. It is the smallest percentage increase since this wage began in 1986. [[Clashes]] with police {{broke out}} after the vote. A top official at the [[labor ministry]] called the raise [[satisfactory]]. The new pay should start in December, once the ministry {{signs off on}} it.",
+          "verbs": [
+            {
+              "display": "held out for",
+              "base": "hold out for",
+              "correct": "To refuse to accept less than something",
+              "wrong": "To be promised something by a leader",
+              "correctFirst": false,
+              "why": "Some sellers hold out for a higher price before they agree. Good players often hold out for a bigger contract. Protesting workers in Bangladesh had held out for 30,000 taka."
+            },
+            {
+              "display": "fell short of",
+              "base": "fall short of",
+              "correct": "To be less than what people wanted",
+              "wrong": "To be the main cause of something",
+              "correctFirst": true,
+              "why": "Our sales often fall short of the goal in January. Many raises fall short of what workers need. The new wage fell short of the 30,000 taka that protesting workers wanted."
+            },
+            {
+              "display": "broke out",
+              "base": "break out",
+              "correct": "To begin suddenly",
+              "wrong": "To spread to other cities",
+              "correctFirst": false,
+              "why": "Fights sometimes break out at big soccer games. A fire breaks out when someone leaves a candle burning. New clashes with police broke out after the wage board vote."
+            },
+            {
+              "display": "signs off on",
+              "base": "sign off on",
+              "correct": "To give official approval to",
+              "wrong": "To collect public comments on",
+              "correctFirst": false,
+              "why": "My manager signs off on every order over 500 dollars. The city council signs off on each new building plan. The new pay should start once the labor ministry signs off on it."
+            }
+          ]
+        },
+        {
+          "text": "Factory owners say brands moved orders out of Bangladesh between November 1 and 18. The orders {{add up to}} about 254 million dollars, nearly a tenth of their monthly orders. Most of the business {{ended up}} in India. The head of one clothing company said buyers have {{put off}} or [[canceled]] orders. The factory owners' group says the protests caused more than 400 million dollars in [[lost production]].",
+          "verbs": [
+            {
+              "display": "add up to",
+              "base": "add up to",
+              "correct": "To make a total of",
+              "wrong": "To bring a profit of",
+              "correctFirst": true,
+              "why": "Small coffee costs add up to a lot of money each year. Ten minutes a day adds up to an hour a week. The orders that left Bangladesh add up to about 254 million dollars."
+            },
+            {
+              "display": "ended up",
+              "base": "end up",
+              "correct": "To finally arrive somewhere",
+              "wrong": "To stay for a short time",
+              "correctFirst": false,
+              "why": "Lost bags often end up at the wrong airport. Many old phones end up in the trash. Most of the business that left Bangladesh ended up in India."
+            },
+            {
+              "display": "put off",
+              "base": "put off",
+              "correct": "To move to a later time",
+              "wrong": "To make smaller in size",
+              "correctFirst": true,
+              "why": "Many people put off a visit to the dentist. Families often put off big purchases when prices rise. The head of one clothing company said buyers have put off or canceled orders."
+            }
+          ]
+        },
+        {
+          "text": "Clothing is more than 80 percent of the money Bangladesh earns from [[exports]]. Industry leaders say the higher pay will {{eat into}} the country's [[cost advantage]]. Some factories may pay [[overtime]] to {{catch up}}. A workers' leader on the wage board said brands should not use the protests as an [[excuse]] to leave. An owners' group leader warned that brands will not {{stick around}} if the trouble continues.",
+          "verbs": [
+            {
+              "display": "eat into",
+              "base": "eat into",
+              "correct": "To slowly make something smaller",
+              "wrong": "To make something hard to measure",
+              "correctFirst": false,
+              "why": "High rent eats into the money a small shop makes. Gas prices eat into our budget every summer. Industry leaders say the higher pay will eat into Bangladesh's cost advantage."
+            },
+            {
+              "display": "catch up",
+              "base": "catch up",
+              "correct": "To finish work that is late",
+              "wrong": "To keep workers from leaving",
+              "correctFirst": true,
+              "why": "After a sick day, I stay late to catch up. Students often use the weekend to catch up. Some factories in Bangladesh may pay overtime to catch up."
+            },
+            {
+              "display": "stick around",
+              "base": "stick around",
+              "correct": "To remain and not leave",
+              "wrong": "To pay more than before",
+              "correctFirst": true,
+              "why": "Good workers stick around when the boss treats them well. Fans stick around after the game to meet the players. An owners' group leader warned that brands will not stick around if the trouble continues."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Drag on",
+          "def": "To last longer than people want",
+          "ipa": "/dræɡ ɑn/",
+          "ex": [
+            "The meeting dragged on until nine at night.",
+            "The strike could drag on for weeks.",
+            "Winter seems to drag on forever this year."
+          ]
+        },
+        {
+          "verb": "Come back",
+          "def": "To return after leaving",
+          "ipa": "/kʌm bæk/",
+          "ex": [
+            "The customers came back after the store reopened.",
+            "Will the tourists come back next summer?",
+            "My old job offer may never come back."
+          ]
+        },
+        {
+          "verb": "Hold out for",
+          "def": "To refuse to accept less than something",
+          "ipa": "/hoʊld aʊt fɔr/",
+          "ex": [
+            "She held out for a better job offer.",
+            "The players are holding out for more money.",
+            "We held out for a lower price on the car."
+          ]
+        },
+        {
+          "verb": "Fall short of",
+          "def": "To be less than what people wanted",
+          "ipa": "/fɔl ʃɔrt ʌv/",
+          "ex": [
+            "The school fell short of its fundraising goal.",
+            "His test score fell short of what he needed.",
+            "The new park fell short of what the town hoped for."
+          ]
+        },
+        {
+          "verb": "Break out",
+          "def": "To begin suddenly",
+          "ipa": "/breɪk aʊt/",
+          "ex": [
+            "A fight broke out in the parking lot.",
+            "A fire broke out in the kitchen of the restaurant.",
+            "Loud clapping broke out when the team scored."
+          ]
+        },
+        {
+          "verb": "Sign off on",
+          "def": "To give official approval to",
+          "ipa": "/saɪn ɔf ɑn/",
+          "ex": [
+            "The principal signed off on the class trip.",
+            "Has the boss signed off on your vacation days?",
+            "The mayor signed off on the new bus routes."
+          ]
+        },
+        {
+          "verb": "Add up to",
+          "def": "To make a total of",
+          "ipa": "/æd ʌp tu/",
+          "ex": [
+            "The repairs on our car add up to almost 2,000 dollars.",
+            "All those small snacks add up to a lot of calories.",
+            "Her two part-time jobs add up to forty hours a week."
+          ]
+        },
+        {
+          "verb": "End up",
+          "def": "To finally arrive somewhere",
+          "ipa": "/ɛnd ʌp/",
+          "ex": [
+            "We got lost and ended up in the next town.",
+            "Most of the leaves end up in the river.",
+            "Where did my keys end up?"
+          ]
+        },
+        {
+          "verb": "Put off",
+          "def": "To move to a later time",
+          "ipa": "/pʊt ɔf/",
+          "ex": [
+            "We put off our trip until the spring.",
+            "Don't put off your homework until Sunday night.",
+            "The company put off the opening of its new store."
+          ]
+        },
+        {
+          "verb": "Eat into",
+          "def": "To slowly make something smaller",
+          "ipa": "/it ˈɪntu/",
+          "ex": [
+            "Rising costs ate into the restaurant's profits.",
+            "Long commutes eat into my free time.",
+            "Medical bills ate into their savings."
+          ]
+        },
+        {
+          "verb": "Catch up",
+          "def": "To finish work that is late",
+          "ipa": "/kætʃ ʌp/",
+          "ex": [
+            "I missed two classes, so I need to catch up.",
+            "The office worked on Saturday to catch up.",
+            "She came in early to catch up on her emails."
+          ]
+        },
+        {
+          "verb": "Stick around",
+          "def": "To remain and not leave",
+          "ipa": "/stɪk əˈraʊnd/",
+          "ex": [
+            "Can you stick around after class for a few minutes?",
+            "Most new players do not stick around for long.",
+            "We stuck around to talk with the new neighbors."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "garment workers",
+          "def": "People whose job is making clothes in factories",
+          "ipa": "/ˈɡɑrmənt ˈwɜrkərz/",
+          "ex": [
+            "Most garment workers in the town are women.",
+            "The garment workers sew shirts and pants all day.",
+            "Garment workers often stand or sit for long hours."
+          ]
+        },
+        {
+          "word": "minimum wage",
+          "def": "The lowest pay for work that the law allows",
+          "ipa": "/ˈmɪnəməm weɪdʒ/",
+          "ex": [
+            "My first job paid the minimum wage.",
+            "The state plans to raise the minimum wage next year.",
+            "Many restaurant workers earn the minimum wage."
+          ]
+        },
+        {
+          "word": "fashion brands",
+          "def": "Companies that design and sell clothes under their own name",
+          "ipa": "/ˈfæʃən brændz/",
+          "ex": [
+            "Big fashion brands open new stores every year.",
+            "Some fashion brands make their clothes in Asia.",
+            "She likes cheap fashion brands for her work clothes."
+          ]
+        },
+        {
+          "word": "wage board",
+          "def": "A group that decides the lowest pay for workers in one industry",
+          "ipa": "/weɪdʒ bɔrd/",
+          "ex": [
+            "The wage board meets once every three years.",
+            "Farm workers asked the wage board for more money.",
+            "The wage board has members from workers and owners."
+          ]
+        },
+        {
+          "word": "raise",
+          "def": "An increase in the money a worker is paid",
+          "ipa": "/reɪz/",
+          "ex": [
+            "She asked her boss for a raise.",
+            "Every teacher got a small raise this fall.",
+            "He used his raise to save for a car."
+          ]
+        },
+        {
+          "word": "demand",
+          "def": "A strong request for something",
+          "ipa": "/dɪˈmænd/",
+          "ex": [
+            "The students made one demand: a longer lunch break.",
+            "The company agreed to the nurses' demand for more staff.",
+            "Their main demand was safer working hours."
+          ]
+        },
+        {
+          "word": "Clashes",
+          "def": "Short fights between groups of people",
+          "ipa": "/ˈklæʃɪz/",
+          "ex": [
+            "There were clashes between fans after the game.",
+            "Police tried to stop clashes outside the stadium.",
+            "The clashes ended when it began to rain."
+          ]
+        },
+        {
+          "word": "labor ministry",
+          "def": "The government department that makes rules about work and workers",
+          "ipa": "/ˈleɪbər ˈmɪnəstri/",
+          "ex": [
+            "The labor ministry wants safer conditions for farm workers.",
+            "He called the labor ministry because his boss did not pay him.",
+            "The labor ministry published new rules about vacation days."
+          ]
+        },
+        {
+          "word": "satisfactory",
+          "def": "Good enough, but not excellent",
+          "ipa": "/ˌsætɪsˈfæktəri/",
+          "ex": [
+            "His grades were satisfactory but not great.",
+            "The hotel room was clean and satisfactory.",
+            "The doctor said her test results were satisfactory."
+          ]
+        },
+        {
+          "word": "canceled",
+          "def": "Stopped something that was planned from happening",
+          "ipa": "/ˈkænsəld/",
+          "ex": [
+            "The airline canceled our flight because of snow.",
+            "She canceled her gym membership in March.",
+            "We canceled the party when my aunt got sick."
+          ]
+        },
+        {
+          "word": "lost production",
+          "def": "Goods that were not made because work stopped",
+          "ipa": "/lɔst prəˈdʌkʃən/",
+          "ex": [
+            "The storm caused a week of lost production at the plant.",
+            "Lost production cost the company a lot of money.",
+            "Broken machines led to hours of lost production."
+          ]
+        },
+        {
+          "word": "exports",
+          "def": "Goods that a country sells to other countries",
+          "ipa": "/ˈɛkspɔrts/",
+          "ex": [
+            "Coffee is one of Colombia's main exports.",
+            "Farm exports bring the state a lot of money.",
+            "The country's exports grew last year."
+          ]
+        },
+        {
+          "word": "cost advantage",
+          "def": "The benefit of being able to make something more cheaply than others",
+          "ipa": "/kɔst ədˈvæntɪdʒ/",
+          "ex": [
+            "The big store has a cost advantage over small shops.",
+            "Cheap power gives the factory a cost advantage.",
+            "Their cost advantage helps them sell at low prices."
+          ]
+        },
+        {
+          "word": "overtime",
+          "def": "Extra pay for hours worked beyond the normal day",
+          "ipa": "/ˈoʊvərˌtaɪm/",
+          "ex": [
+            "The company pays overtime on weekends.",
+            "Nurses often get overtime in the winter.",
+            "He earned a lot of overtime last month."
+          ]
+        },
+        {
+          "word": "excuse",
+          "def": "A reason given to explain or defend something",
+          "ipa": "/ɪkˈskjus/",
+          "ex": [
+            "Rain is not an excuse to miss practice.",
+            "He always has an excuse for being late.",
+            "She used her headache as an excuse to leave early."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "Bangladesh raised the minimum wage for clothing workers by 36 percent after weeks of protests. At the same time, global brands moved many orders to India, and owners fear they may stay there.",
+          "a": true,
+          "why": "The raise fell short of what protesting workers wanted. Brands moved about 254 million dollars of orders, and owners fear they may never come back."
+        },
+        {
+          "s": "Clothing workers in Bangladesh won the big pay increase they asked for, so the factory protests have now ended. Because pay rose so much, fashion companies are sending their work to India.",
+          "a": false,
+          "why": "Close, but the raise fell short of the 30,000 taka workers wanted. New clashes broke out after the vote, and orders left during the protests."
+        },
+        {
+          "s": "India has opened a large new zone for clothing factories to attract buyers from Europe. Officials there say the plants will hire thousands of people and pay more than the local legal minimum.",
+          "a": false,
+          "why": "This story is about a new minimum wage in Bangladesh. Orders that left during weeks of protests mostly ended up in India."
+        }
+      ],
+      "tf": [
+        {
+          "s": "Protests over pay in Bangladesh dragged on for weeks before the new wage was set.",
+          "a": true,
+          "why": "The protests began in October, and the wage board voted on November 25, 2026."
+        },
+        {
+          "s": "The new minimum wage gives garment workers more than double their old pay.",
+          "a": false,
+          "why": "The raise is 36 percent. It fell short of the 30,000 taka that protesting workers held out for."
+        },
+        {
+          "s": "New clashes with police broke out after the wage board voted.",
+          "a": true,
+          "why": "The raise was much smaller than workers wanted, and new clashes broke out after the vote."
+        },
+        {
+          "s": "Most of the orders that left Bangladesh ended up in Vietnam.",
+          "a": false,
+          "why": "Most of the business that brands moved out of Bangladesh ended up in India."
+        },
+        {
+          "s": "Factory owners fear that orders moved to India may never come back.",
+          "a": true,
+          "why": "Brands moved orders to India during the protests, and owners fear the business may never come back."
+        },
+        {
+          "s": "Industry leaders say the higher pay will help Bangladesh keep its low costs.",
+          "a": false,
+          "why": "They say the higher pay will eat into Bangladesh's cost advantage."
+        }
+      ]
+    },
     {
       "id": "galapagos-turtles-stay-home-2026",
       "number": 324,
