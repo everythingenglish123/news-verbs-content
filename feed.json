@@ -1,6 +1,510 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "stories": [
+    {
+      "id": "africa-sinking-cities-2026",
+      "number": 328,
+      "headline": "Some big African cities are sinking faster than thought",
+      "badge": "World",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n328-africa-sinking-cities-2026-flat.webp",
+      "position": "center 40%",
+      "sources": [
+        {
+          "title": "New satellite data shows how fast some African cities are sinking (BBC News)",
+          "url": "https://www.bbc.com/news/articles/cq074p95z4llo"
+        },
+        {
+          "title": "Sinking cities: Latent flood risk in Africa's coastal megacities (Science Advances)",
+          "url": "https://www.science.org/doi/10.1126/sciadv.aeh6538"
+        },
+        {
+          "title": "Africa's Coastal Cities Are Sinking. Satellites Reveal How Fast. (Forbes)",
+          "url": "https://www.forbes.com/sites/lauriewinkless/2026/11/28/africas-coastal-cities-are-sinking-satellites-reveal-how-fast/"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "The ground under some of Africa's biggest [[coastal]] cities is [[sinking]] faster than experts thought. Scientists at Virginia Tech, a U.S. university, published the study on November 27, 2026. Africa has few ground [[measuring stations]], so the team used satellites. Each satellite {{sends out}} a [[radar signal]] that hits the ground and {{bounces back}}. By timing these trips, the team {{put together}} maps for 20 cities.",
+          "verbs": [
+            {
+              "display": "sends out",
+              "base": "send out",
+              "correct": "To make a signal that travels far",
+              "wrong": "To make a signal stronger than before",
+              "correctFirst": true,
+              "why": "A radio tower sends out a signal to the whole city. A lighthouse sends out a bright light at night. Each satellite sends out a radar signal toward the ground."
+            },
+            {
+              "display": "bounces back",
+              "base": "bounce back",
+              "correct": "To hit something and return",
+              "wrong": "To go deep under something",
+              "correctFirst": false,
+              "why": "The ball hits the wall and bounces back. Sound bounces back from the walls of a cave. The radar signal hits the ground and bounces back to the satellite."
+            },
+            {
+              "display": "put together",
+              "base": "put together",
+              "correct": "To make something from many parts",
+              "wrong": "To correct mistakes in something old",
+              "correctFirst": true,
+              "why": "She puts together a photo album every summer. Our teacher puts together a short test each week. By timing many trips, the team put together maps for 20 African cities."
+            }
+          ]
+        },
+        {
+          "text": "Sinking land makes rising seas more dangerous. Two cities {{turned out}} to be sinking much faster than UN climate experts estimated in 2021. Their worldwide estimates do not always {{factor in}} local sinking. A large [[port city]] in Egypt is sinking about 6 millimeters a year [[on average]]. Nigeria's biggest city is sinking about 5 millimeters a year. A big port city in South Africa stayed [[stable]].",
+          "verbs": [
+            {
+              "display": "turned out",
+              "base": "turn out",
+              "correct": "To be found to be something",
+              "wrong": "To be expected to be something",
+              "correctFirst": false,
+              "why": "A new job often turns out to be harder than people expect. Sometimes the quiet student turns out to be the best player. Two cities turned out to be sinking much faster than UN climate experts estimated in 2021."
+            },
+            {
+              "display": "factor in",
+              "base": "factor in",
+              "correct": "To include something when you estimate",
+              "wrong": "To explain the reasons for something",
+              "correctFirst": true,
+              "why": "Good planners factor in bad weather. She factors in the cost of gas when she plans a trip. The UN experts' worldwide estimates do not always factor in local sinking."
+            }
+          ]
+        },
+        {
+          "text": "Some causes are natural, but people cause many of them. A main cause is that [[fast-growing]] cities use too much [[groundwater]]. Without the water, the [[soil]] gets [[packed tight]] and the [[surface]] sinks. In Egypt, a [[dam]] on the Nile River may {{hold back}} mud that used to {{build up}} along the coast. In Nigeria, {{putting up}} buildings on [[loose ground]] is another possible cause.",
+          "verbs": [
+            {
+              "display": "hold back",
+              "base": "hold back",
+              "correct": "To stop something from reaching a place",
+              "wrong": "To break something into small pieces",
+              "correctFirst": false,
+              "why": "A wall holds back the water of the lake. Sandbags hold back the river during a flood. A big dam on the Nile River may hold back mud that used to reach the coast."
+            },
+            {
+              "display": "build up",
+              "base": "build up",
+              "correct": "To slowly collect in one place",
+              "wrong": "To mix slowly with the sea water",
+              "correctFirst": true,
+              "why": "Snow builds up on the roof in winter. Dust builds up under the bed. In Egypt, a dam may hold back mud that used to build up along the coast."
+            },
+            {
+              "display": "putting up",
+              "base": "put up",
+              "correct": "To build something, like a house",
+              "wrong": "To make something taller than before",
+              "correctFirst": false,
+              "why": "The town puts up a big tent for the fair each summer. Workers put up new homes near the park every year. In Nigeria, putting up buildings on loose ground may be one cause of the sinking."
+            }
+          ]
+        },
+        {
+          "text": "By 2050, more than 7 million people and about $180 billion in [[property]] could face [[flood risk]], the paper [[estimated]]. An Earth science professor who led the team said many causes are local, so local rules can help {{head off}} some of the danger. Cities can {{cut back on}} groundwater, and farmers can grow [[crops]] that need less water. He said the method could help scientists {{figure out}} risks on Pacific islands too. The study's main writer hopes African governments will {{look ahead}} and prepare for [[future generations]].",
+          "verbs": [
+            {
+              "display": "head off",
+              "base": "head off",
+              "correct": "To stop something bad before it happens",
+              "wrong": "To warn people before something happens",
+              "correctFirst": true,
+              "why": "Regular checkups head off many health problems. Good teachers head off fights by talking with students early. The team leader said local rules can help head off some of the danger."
+            },
+            {
+              "display": "cut back on",
+              "base": "cut back on",
+              "correct": "To use less of something",
+              "wrong": "To find a new source of something",
+              "correctFirst": false,
+              "why": "My dad cuts back on sugar to stay healthy. Many families cut back on driving when gas costs a lot. Cities can cut back on groundwater to slow the sinking."
+            },
+            {
+              "display": "figure out",
+              "base": "figure out",
+              "correct": "To discover something by studying it",
+              "wrong": "To lower the risk of something bad",
+              "correctFirst": true,
+              "why": "Doctors figure out the cause of a fever with a few tests. Good mechanics figure out why a car makes strange noises. The method could help scientists figure out risks on Pacific islands too."
+            },
+            {
+              "display": "look ahead",
+              "base": "look ahead",
+              "correct": "To think about what will happen in the future",
+              "wrong": "To work closely with other countries for years",
+              "correctFirst": false,
+              "why": "Good coaches look ahead to the next season. She looks ahead and saves money for college. The study's main writer hopes African governments will look ahead and prepare for future generations."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Send out",
+          "def": "To make a signal that travels far",
+          "ipa": "/sɛnd aʊt/",
+          "ex": [
+            "The phone sends out a signal to the nearest tower.",
+            "The small radio station sends out its signal for 50 miles.",
+            "The ship sent out a call for help."
+          ]
+        },
+        {
+          "verb": "Bounce back",
+          "def": "To hit something and return",
+          "ipa": "/baʊns bæk/",
+          "ex": [
+            "Light bounces back from a mirror.",
+            "His voice bounced back from the empty hall.",
+            "The tennis ball bounced back off the fence."
+          ]
+        },
+        {
+          "verb": "Put together",
+          "def": "To make something from many parts",
+          "ipa": "/pʊt təˈɡɛðər/",
+          "ex": [
+            "We put together a list of guests for the party.",
+            "He put together a report from all the notes.",
+            "The students put together a short video about their town."
+          ]
+        },
+        {
+          "verb": "Turn out",
+          "def": "To be found to be something",
+          "ipa": "/tɜrn aʊt/",
+          "ex": [
+            "The test turned out to be easy.",
+            "The stranger turned out to be my cousin.",
+            "Her guess turned out to be right."
+          ]
+        },
+        {
+          "verb": "Factor in",
+          "def": "To include something when you estimate",
+          "ipa": "/ˈfæktər ɪn/",
+          "ex": [
+            "When you buy a car, factor in the cost of insurance.",
+            "The coach factored in the heat when he planned practice.",
+            "Did you factor in the time it takes to park?"
+          ]
+        },
+        {
+          "verb": "Hold back",
+          "def": "To stop something from reaching a place",
+          "ipa": "/hoʊld bæk/",
+          "ex": [
+            "Sandbags held back the water during the storm.",
+            "The wall holds back the sea at high tide.",
+            "A wall of rocks holds back the river."
+          ]
+        },
+        {
+          "verb": "Build up",
+          "def": "To slowly collect in one place",
+          "ipa": "/bɪld ʌp/",
+          "ex": [
+            "Leaves built up in the gutter after the storm.",
+            "Sand builds up at the mouth of the river.",
+            "Ice built up on the car windows overnight."
+          ]
+        },
+        {
+          "verb": "Put up",
+          "def": "To build something, like a house",
+          "ipa": "/pʊt ʌp/",
+          "ex": [
+            "The city put up a new library downtown.",
+            "They put up a small house on the hill.",
+            "Builders put up three new stores on our street."
+          ]
+        },
+        {
+          "verb": "Head off",
+          "def": "To stop something bad before it happens",
+          "ipa": "/hɛd ɔf/",
+          "ex": [
+            "The manager headed off complaints by calling each customer.",
+            "Quick action headed off a bigger fire.",
+            "A short talk can head off an argument."
+          ]
+        },
+        {
+          "verb": "Cut back on",
+          "def": "To use less of something",
+          "ipa": "/kʌt bæk ɑn/",
+          "ex": [
+            "I want to cut back on coffee.",
+            "The office cut back on paper last year.",
+            "Doctors tell him to cut back on salt."
+          ]
+        },
+        {
+          "verb": "Figure out",
+          "def": "To discover something by studying it",
+          "ipa": "/ˈfɪɡjər aʊt/",
+          "ex": [
+            "Can you figure out why the light is not working?",
+            "She figured out the best way to get to work.",
+            "We need to figure out how much money we will need."
+          ]
+        },
+        {
+          "verb": "Look ahead",
+          "def": "To think about what will happen in the future",
+          "ipa": "/lʊk əˈhɛd/",
+          "ex": [
+            "It is smart to look ahead when you choose a job.",
+            "The mayor looked ahead and saved money for new roads.",
+            "Farmers look ahead to the next season when they buy seeds."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "coastal",
+          "def": "Near the sea or ocean",
+          "ipa": "/ˈkoʊstəl/",
+          "ex": [
+            "We drove along a coastal road with great views.",
+            "Coastal towns get many visitors in summer.",
+            "Storms often hit coastal areas first."
+          ]
+        },
+        {
+          "word": "sinking",
+          "def": "Slowly moving to a lower level",
+          "ipa": "/ˈsɪŋkɪŋ/",
+          "ex": [
+            "The old house is sinking on one side.",
+            "The small boat was sinking, so we swam to the beach.",
+            "My chair was sinking into the wet sand."
+          ]
+        },
+        {
+          "word": "measuring stations",
+          "def": "Places with tools that record changes in nature",
+          "ipa": "/ˈmɛʒərɪŋ ˈsteɪʃənz/",
+          "ex": [
+            "Measuring stations on the mountain record the snow each day.",
+            "The country added new measuring stations to track air quality.",
+            "Some measuring stations check the level of the river."
+          ]
+        },
+        {
+          "word": "radar signal",
+          "def": "A wave a machine sends to find or measure things far away",
+          "ipa": "/ˈreɪdɑr ˈsɪɡnəl/",
+          "ex": [
+            "The airport uses a radar signal to track planes.",
+            "Police use a radar signal to check how fast cars drive.",
+            "A ship's radar signal can find other boats in fog."
+          ]
+        },
+        {
+          "word": "port city",
+          "def": "A city with a place where ships stop to load and unload",
+          "ipa": "/pɔrt ˈsɪti/",
+          "ex": [
+            "The port city has a busy fish market.",
+            "Many sailors live in the port city.",
+            "Goods from all over the world arrive in that port city."
+          ]
+        },
+        {
+          "word": "on average",
+          "def": "Usually, when you study many examples together",
+          "ipa": "/ɑn ˈævərɪdʒ/",
+          "ex": [
+            "On average, I sleep seven hours a night.",
+            "The bus is late about five minutes on average.",
+            "Students read two books a month on average."
+          ]
+        },
+        {
+          "word": "stable",
+          "def": "Not changing or moving much",
+          "ipa": "/ˈsteɪbəl/",
+          "ex": [
+            "Her health is stable after the surgery.",
+            "Prices stayed stable all year.",
+            "Make sure the ladder is stable before you climb it."
+          ]
+        },
+        {
+          "word": "fast-growing",
+          "def": "Getting bigger very quickly",
+          "ipa": "/ˌfæstˈɡroʊɪŋ/",
+          "ex": [
+            "Fast-growing towns need more schools.",
+            "Some fast-growing trees give shade in a few years.",
+            "She works for a fast-growing tech company."
+          ]
+        },
+        {
+          "word": "groundwater",
+          "def": "Water that is found under the ground",
+          "ipa": "/ˈɡraʊndˌwɔtər/",
+          "ex": [
+            "Many farms use groundwater for their crops.",
+            "The well brings groundwater to the house.",
+            "Chemicals can harm groundwater for many years."
+          ]
+        },
+        {
+          "word": "soil",
+          "def": "The top layer of earth where plants grow",
+          "ipa": "/sɔɪl/",
+          "ex": [
+            "Tomatoes grow best in rich soil.",
+            "The soil in our yard is very dry.",
+            "Worms help keep the soil healthy."
+          ]
+        },
+        {
+          "word": "packed tight",
+          "def": "Pressed close together with very little space left",
+          "ipa": "/pækt taɪt/",
+          "ex": [
+            "The clothes were packed tight in my suitcase.",
+            "Snow packed tight on the steps can be slippery.",
+            "The books were packed tight in a small box."
+          ]
+        },
+        {
+          "word": "surface",
+          "def": "The top or outside part of something",
+          "ipa": "/ˈsɜrfəs/",
+          "ex": [
+            "The surface of the lake was calm.",
+            "Wipe the surface of the table with a cloth.",
+            "The road surface is wet and slippery."
+          ]
+        },
+        {
+          "word": "dam",
+          "def": "A wall built across a river to hold water",
+          "ipa": "/dæm/",
+          "ex": [
+            "The dam makes power for the whole valley.",
+            "A new dam created a large lake.",
+            "Fish cannot swim past the dam."
+          ]
+        },
+        {
+          "word": "loose ground",
+          "def": "Soil that is soft and not packed tightly",
+          "ipa": "/lus ɡraʊnd/",
+          "ex": [
+            "The truck got stuck in loose ground after the rain.",
+            "Be careful. The loose ground near the cliff can slide.",
+            "Builders do not like to work on loose ground."
+          ]
+        },
+        {
+          "word": "property",
+          "def": "Buildings and land that someone owns",
+          "ipa": "/ˈprɑpərti/",
+          "ex": [
+            "The storm damaged a lot of property in town.",
+            "Property near the beach is very expensive.",
+            "They bought a small property in the country."
+          ]
+        },
+        {
+          "word": "flood risk",
+          "def": "The chance that water will cover land that is usually dry",
+          "ipa": "/flʌd rɪsk/",
+          "ex": [
+            "Homes near the river have a high flood risk.",
+            "The city checks the flood risk before it builds new roads.",
+            "Heavy rain raises the flood risk in low areas."
+          ]
+        },
+        {
+          "word": "estimated",
+          "def": "Guessed an amount by using the facts you have",
+          "ipa": "/ˈɛstəˌmeɪtɪd/",
+          "ex": [
+            "The mechanic estimated the repair would cost 300 dollars.",
+            "We estimated that the drive would take four hours.",
+            "She estimated the size of the crowd at about 2,000."
+          ]
+        },
+        {
+          "word": "crops",
+          "def": "Plants that farmers grow for food or to sell",
+          "ipa": "/krɑps/",
+          "ex": [
+            "Corn and wheat are important crops in Kansas.",
+            "The dry summer hurt the crops.",
+            "Farmers pick their crops in the fall."
+          ]
+        },
+        {
+          "word": "future generations",
+          "def": "People who will live many years from now",
+          "ipa": "/ˈfjutʃər ˌdʒɛnəˈreɪʃənz/",
+          "ex": [
+            "We should protect forests for future generations.",
+            "The park will be open to future generations.",
+            "Clean water is a gift to future generations."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "Satellite radar shows the ground under some big African coastal cities is dropping faster than expected. With rising seas, this could put millions of people at risk of floods by 2050.",
+          "a": true,
+          "why": "Radar maps of 20 cities show strong sinking in places like Egypt and Nigeria. The paper estimated more than 7 million people could face flood risk by 2050."
+        },
+        {
+          "s": "A new study finds that rising ocean water is pressing on the land and making African cities sink. The scientists say local action cannot help, and only global climate deals can protect them.",
+          "a": false,
+          "why": "Close, but people cause many of the problems, such as pumping groundwater. The team leader said local rules can help head off some of the danger."
+        },
+        {
+          "s": "A report says many African coastal cities plan to build tall sea walls against storms. Engineers hope the walls will be finished within ten years and will keep beaches safe for tourists.",
+          "a": false,
+          "why": "Satellite radar shows the land sinking under some African coastal cities. The team put together maps for 20 cities from these signals."
+        }
+      ],
+      "tf": [
+        {
+          "s": "The satellites send out radar signals to measure how the ground moves.",
+          "a": true,
+          "why": "Each satellite sends out a radar signal that bounces back from the ground. Timing these trips shows how the land moved."
+        },
+        {
+          "s": "The study found that every African coastal city in it is sinking fast.",
+          "a": false,
+          "why": "A big port city in South Africa stayed stable. Only some cities turned out to be sinking fast."
+        },
+        {
+          "s": "Some cities turned out to be sinking faster than UN experts had estimated.",
+          "a": true,
+          "why": "A UN group of climate experts made its estimate in 2021. Its worldwide estimates do not always factor in local sinking."
+        },
+        {
+          "s": "The study says the sinking land has only natural causes.",
+          "a": false,
+          "why": "People cause much of the problem, such as taking too much groundwater and putting up buildings on loose ground."
+        },
+        {
+          "s": "Taking too much groundwater can make the ground in a city sink.",
+          "a": true,
+          "why": "When too much water is taken from the ground, the soil gets packed tight. Cities can cut back on groundwater to help."
+        },
+        {
+          "s": "The researchers say nothing can be done to head off the danger.",
+          "a": false,
+          "why": "The team leader said many causes are local, so local rules can help head off some of the danger."
+        }
+      ]
+    },
     {
       "id": "vietnam-english-first-grade-2026",
       "number": 327,
