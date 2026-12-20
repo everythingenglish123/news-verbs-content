@@ -2,6 +2,476 @@
   "updated": "2026-12-20",
   "stories": [
     {
+      "id": "nyc-fast-ebike-ban-2026",
+      "number": 329,
+      "headline": "New York City votes to ban its fastest e-bikes",
+      "badge": "Politics",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n329-nyc-fast-ebike-ban-2026-flat.webp",
+      "position": "center 55%",
+      "sources": [
+        {
+          "title": "Council Approves Major E-Bike Safety Legislation, Including Ban on Class III E-Bikes (New York City Council)",
+          "url": "https://council.nyc.gov/press/2026/12/03/3402/"
+        },
+        {
+          "title": "NYC Council passes Class 3 e-bike ban sales as part of safety package (FOX 5 New York)",
+          "url": "https://www.fox5ny.com/news/new-york-city-council-e-bike-ban-vote-dec-2026"
+        },
+        {
+          "title": "New York City E-Vehicle Regulations Include Ban on High-Speed E-Bikes (Insurance Journal)",
+          "url": "https://www.insurancejournal.com/news/east/2026/12/04/894633.htm"
+        },
+        {
+          "title": "City Council sets Thursday vote to ban fastest legal e-bikes, establish trade-in program for them (amNewYork)",
+          "url": "https://www.amny.com/nyc-transit/city-council-sets-ban-fastest-e-bikes/"
+        },
+        {
+          "title": "NYC just voted to ban its fastest street-legal e-bikes (Electrek)",
+          "url": "https://electrek.co/2026/12/04/nyc-just-voted-to-ban-its-fastest-street-legal-e-bikes/"
+        },
+        {
+          "title": "NYC Council votes to ban certain e-bikes (video, FOX 5 New York)",
+          "url": "https://www.youtube.com/watch?v=O9_BL4d3SH4"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "New York City plans to [[ban]] its fastest [[e-bikes]]. On December 3, 2026, the [[city council]] voted for six [[bills]] about e-bike safety. With the vote, the council {{moved ahead}} with a ban on Class 3 e-bikes, the fastest [[legal]] kind. Many [[delivery workers]] ride them to {{get around}} the city.",
+          "verbs": [
+            {
+              "display": "moved ahead",
+              "base": "move ahead",
+              "correct": "To continue with a plan",
+              "wrong": "To find problems in a plan",
+              "correctFirst": true,
+              "why": "Good teams move ahead with a project when everyone agrees. Most companies move ahead with a new product after many tests. With the vote, the city council moved ahead with a ban on Class 3 e-bikes."
+            },
+            {
+              "display": "get around",
+              "base": "get around",
+              "correct": "To travel from place to place",
+              "wrong": "To reach a place before others",
+              "correctFirst": false,
+              "why": "Many students get around the city by bus. Most tourists get around the island by bike. Many delivery workers ride Class 3 e-bikes to get around New York City."
+            }
+          ]
+        },
+        {
+          "text": "The motor of a Class 3 e-bike can push it to 25 miles per hour, even when the rider is not [[pedaling]]. City data shows [[injuries]] to e-bike riders {{went up}}. In the first half of 2026, 738 riders were hurt and 13 died. In the same months of 2025, 601 were hurt and 10 died. The council hopes the ban will {{cut down on}} [[crashes]].",
+          "verbs": [
+            {
+              "display": "went up",
+              "base": "go up",
+              "correct": "To rise to a higher number",
+              "wrong": "To become more serious",
+              "correctFirst": true,
+              "why": "Prices go up every winter. The price of gas goes up in the summer. Injuries to e-bike riders went up in the first six months of 2026."
+            },
+            {
+              "display": "cut down on",
+              "base": "cut down on",
+              "correct": "To make something happen less",
+              "wrong": "To draw attention to something",
+              "correctFirst": false,
+              "why": "Good street lights cut down on crime. A helmet law cuts down on head injuries. The council hopes the ban will cut down on crashes."
+            }
+          ]
+        },
+        {
+          "text": "The bills {{lay out}} two steps. One year after the bills become law, stores would have to stop selling and renting Class 3 e-bikes. People who ride them in [[public places]] would get [[fines]] from December 1, 2029. Before then, they would get only [[warnings]]. Another bill would let food delivery workers {{trade in}} these bikes. [[In return]], the city would {{hand out}} [[vouchers]] for slower e-bikes.",
+          "verbs": [
+            {
+              "display": "lay out",
+              "base": "lay out",
+              "correct": "To explain a plan clearly",
+              "wrong": "To combine parts of a plan",
+              "correctFirst": true,
+              "why": "The coach lays out the plan before each game. A good manager lays out the goals for the year. The bills lay out two steps for the ban on Class 3 e-bikes."
+            },
+            {
+              "display": "trade in",
+              "base": "trade in",
+              "correct": "To exchange an old thing for a newer one",
+              "wrong": "To use an old thing for a little longer",
+              "correctFirst": false,
+              "why": "Many drivers trade in their old cars at the dealer. Some phone stores let customers trade in old phones. A new bill would let food delivery workers trade in their Class 3 bikes."
+            },
+            {
+              "display": "hand out",
+              "base": "hand out",
+              "correct": "To give things to many people",
+              "wrong": "To limit the number of things",
+              "correctFirst": true,
+              "why": "Teachers hand out tests at the start of class. Volunteers hand out free water at the race. The city would hand out vouchers to food delivery workers."
+            }
+          ]
+        },
+        {
+          "text": "When it voted, the council had not found money for the trade-in program. The council's leader called paying for it a [[high priority]]. Some delivery workers {{pushed back}} against the ban at a [[protest]]. One workers' group wanted the city to {{put off}} the riding ban. It asked for five years to prepare and a [[fund]] of 100 million dollars. Another group said {{coming up with}} thousands of dollars for a new e-bike is hard for [[low-paid]] workers. The mayor then had to decide whether to sign the bills.",
+          "verbs": [
+            {
+              "display": "pushed back",
+              "base": "push back",
+              "correct": "To oppose a plan or idea",
+              "wrong": "To ask people to sign a paper",
+              "correctFirst": true,
+              "why": "Parents push back when the school wants a shorter year. Workers often push back against longer hours. Some delivery workers pushed back against the ban at a protest."
+            },
+            {
+              "display": "put off",
+              "base": "put off",
+              "correct": "To delay something until later",
+              "wrong": "To make something less strict",
+              "correctFirst": false,
+              "why": "The school puts off the big game when the weather is bad. Many people put off doctor visits because of the cost. One workers' group wanted the city to put off the riding ban."
+            },
+            {
+              "display": "coming up with",
+              "base": "come up with",
+              "correct": "To find the money for something",
+              "wrong": "To keep money in a safe place",
+              "correctFirst": true,
+              "why": "Many families come up with the money for a car by saving for years. Small towns come up with the money for new roads through taxes. A workers' group said coming up with thousands of dollars for a new e-bike is hard."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Move ahead",
+          "def": "To continue with a plan",
+          "ipa": "/muv əˈhɛd/",
+          "ex": [
+            "The company is moving ahead with its new store.",
+            "We decided to move ahead with the wedding plans.",
+            "The city moved ahead with the bridge project last spring."
+          ]
+        },
+        {
+          "verb": "Get around",
+          "def": "To travel from place to place",
+          "ipa": "/ɡɛt əˈraʊnd/",
+          "ex": [
+            "It's easy to get around Chicago by train.",
+            "She uses a scooter to get around campus.",
+            "Without a car, it was hard to get around town."
+          ]
+        },
+        {
+          "verb": "Go up",
+          "def": "To rise to a higher number",
+          "ipa": "/ɡoʊ ʌp/",
+          "ex": [
+            "The price of eggs went up again.",
+            "Our rent goes up next month.",
+            "Sales went up after the ad ran on TV."
+          ]
+        },
+        {
+          "verb": "Cut down on",
+          "def": "To make something happen less",
+          "ipa": "/kʌt daʊn ɑn/",
+          "ex": [
+            "Speed cameras cut down on accidents near the school.",
+            "The new signs cut down on parking problems.",
+            "We cut down on waste by using cloth bags."
+          ]
+        },
+        {
+          "verb": "Lay out",
+          "def": "To explain a plan clearly",
+          "ipa": "/leɪ aʊt/",
+          "ex": [
+            "The doctor laid out my choices for treatment.",
+            "Let me lay out the plan for the trip.",
+            "The report lays out three ways to save money."
+          ]
+        },
+        {
+          "verb": "Trade in",
+          "def": "To exchange an old thing for a newer one",
+          "ipa": "/treɪd ɪn/",
+          "ex": [
+            "I traded in my old laptop for a discount.",
+            "He wants to trade in his truck next year.",
+            "You can trade in old games at that store."
+          ]
+        },
+        {
+          "verb": "Hand out",
+          "def": "To give things to many people",
+          "ipa": "/hænd aʊt/",
+          "ex": [
+            "The nurses handed out face masks at work.",
+            "Can you hand out these papers to the class?",
+            "The store handed out free samples on Saturday."
+          ]
+        },
+        {
+          "verb": "Push back",
+          "def": "To oppose a plan or idea",
+          "ipa": "/pʊʃ bæk/",
+          "ex": [
+            "Neighbors pushed back against the new parking rules.",
+            "The workers pushed back when the company cut their pay.",
+            "Students pushed back against the ban on phones."
+          ]
+        },
+        {
+          "verb": "Put off",
+          "def": "To delay something until later",
+          "ipa": "/pʊt ɔf/",
+          "ex": [
+            "Don't put off your homework until Sunday.",
+            "They put off the wedding until spring.",
+            "The company put off the meeting for a week."
+          ]
+        },
+        {
+          "verb": "Come up with",
+          "def": "To find the money for something",
+          "ipa": "/kʌm ʌp wɪð/",
+          "ex": [
+            "We need to come up with 2,000 dollars for the repair.",
+            "How will they come up with the money for rent?",
+            "The club came up with the cash for new uniforms."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "ban",
+          "def": "To officially say that something is not allowed",
+          "ipa": "/bæn/",
+          "ex": [
+            "The school may ban phones during lessons.",
+            "Many cities ban smoking in restaurants.",
+            "Some parents want to ban energy drinks for children."
+          ]
+        },
+        {
+          "word": "e-bikes",
+          "def": "Bicycles with a small electric motor that helps the rider",
+          "ipa": "/ˈiː ˌbaɪks/",
+          "ex": [
+            "E-bikes make it easier to ride up steep hills.",
+            "The shop rents e-bikes to tourists by the hour.",
+            "Many people ride e-bikes to work in the summer."
+          ]
+        },
+        {
+          "word": "city council",
+          "def": "A group of elected people who make a city's laws",
+          "ipa": "/ˈsɪti ˈkaʊnsəl/",
+          "ex": [
+            "The city council meets every Tuesday night.",
+            "My aunt ran for city council last fall.",
+            "The city council voted for a new library."
+          ]
+        },
+        {
+          "word": "bills",
+          "def": "Written plans for new laws",
+          "ipa": "/bɪlz/",
+          "ex": [
+            "Lawmakers read the bills before the vote.",
+            "Two bills about schools passed this spring.",
+            "Many bills never become laws."
+          ]
+        },
+        {
+          "word": "legal",
+          "def": "Allowed by law",
+          "ipa": "/ˈliɡəl/",
+          "ex": [
+            "Is it legal to park here at night?",
+            "Fireworks are not legal in some states.",
+            "The store sells only legal products."
+          ]
+        },
+        {
+          "word": "delivery workers",
+          "def": "People who bring food or packages to customers",
+          "ipa": "/dɪˈlɪvəri ˈwɝkərz/",
+          "ex": [
+            "Delivery workers are busy on rainy nights.",
+            "The building has a special door for delivery workers.",
+            "Many delivery workers use bikes in big cities."
+          ]
+        },
+        {
+          "word": "pedaling",
+          "def": "Pushing the pedals of a bike with your feet",
+          "ipa": "/ˈpɛdəlɪŋ/",
+          "ex": [
+            "My legs hurt after an hour of pedaling.",
+            "He kept pedaling up the steep hill.",
+            "Pedaling slowly is good exercise."
+          ]
+        },
+        {
+          "word": "injuries",
+          "def": "Harm done to a person's body",
+          "ipa": "/ˈɪndʒəriz/",
+          "ex": [
+            "The player missed two games with injuries.",
+            "Seat belts prevent many injuries.",
+            "Her injuries were not serious."
+          ]
+        },
+        {
+          "word": "crashes",
+          "def": "Accidents in which a vehicle hits something",
+          "ipa": "/ˈkræʃəz/",
+          "ex": [
+            "Ice on the roads caused several crashes.",
+            "Most crashes happen close to home.",
+            "Police studied the crashes at the busy corner."
+          ]
+        },
+        {
+          "word": "public places",
+          "def": "Areas that anyone can use, like streets and parks",
+          "ipa": "/ˈpʌblɪk ˈpleɪsəz/",
+          "ex": [
+            "Smoking is not allowed in many public places.",
+            "Free Wi-Fi is common in public places.",
+            "Keep your bag close in crowded public places."
+          ]
+        },
+        {
+          "word": "fines",
+          "def": "Money you must pay for breaking a rule",
+          "ipa": "/faɪnz/",
+          "ex": [
+            "Library fines are small, but people still pay them.",
+            "The city raised fines for parking in bus lanes.",
+            "Drivers pay fines for speeding."
+          ]
+        },
+        {
+          "word": "warnings",
+          "def": "Messages that tell a person not to do something again",
+          "ipa": "/ˈwɔrnɪŋz/",
+          "ex": [
+            "The teacher gave him two warnings for talking.",
+            "After three warnings, you lose your parking spot.",
+            "The officer gave us warnings, not tickets."
+          ]
+        },
+        {
+          "word": "In return",
+          "def": "As a payment or reward for something",
+          "ipa": "/ɪn rɪˈtɝn/",
+          "ex": [
+            "I helped him move, and he bought me dinner in return.",
+            "She asked for nothing in return.",
+            "Workers get free lunch in return for staying late."
+          ]
+        },
+        {
+          "word": "vouchers",
+          "def": "Papers or codes that pay for part of something",
+          "ipa": "/ˈvaʊtʃərz/",
+          "ex": [
+            "The hotel gave us vouchers for free breakfast.",
+            "Some states give vouchers for child care.",
+            "The airline offered meal vouchers after the delay."
+          ]
+        },
+        {
+          "word": "high priority",
+          "def": "Something important that must be done first",
+          "ipa": "/haɪ praɪˈɔrəti/",
+          "ex": [
+            "Safety is a high priority at our factory.",
+            "Fixing the roof is a high priority this year.",
+            "Finding a new nurse is a high priority for the clinic."
+          ]
+        },
+        {
+          "word": "protest",
+          "def": "A public event where people show they disagree",
+          "ipa": "/ˈproʊtɛst/",
+          "ex": [
+            "Hundreds of students joined the protest.",
+            "The protest was calm and peaceful.",
+            "Farmers held a protest about low milk prices."
+          ]
+        },
+        {
+          "word": "fund",
+          "def": "Money saved or collected for a special purpose",
+          "ipa": "/fʌnd/",
+          "ex": [
+            "The school has a fund for new computers.",
+            "We started a fund to help the family.",
+            "The town's repair fund is almost empty."
+          ]
+        },
+        {
+          "word": "low-paid",
+          "def": "Earning only a small amount of money",
+          "ipa": "/ˌloʊˈpeɪd/",
+          "ex": [
+            "Many low-paid workers have two jobs.",
+            "The new law helps low-paid workers with rent.",
+            "Many cooks and cleaners are low-paid."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "New York City lawmakers voted to ban the fastest legal e-bikes after more riders were hurt. It would happen slowly, and delivery workers could swap their fast bikes for vouchers.",
+          "a": true,
+          "why": "The council approved the ban on Class 3 e-bikes on December 3, 2026. Sales would stop after one year, fines for riding would start in 2029, and a trade-in program would help workers."
+        },
+        {
+          "s": "The council voted to stop all riding of Class 3 e-bikes right away. To help delivery workers, the city already put 100 million dollars into a fund for buying slower models.",
+          "a": false,
+          "why": "Close, but fines for riding would not start until December 1, 2029. When it voted, the council had not found money for the trade-in program."
+        },
+        {
+          "s": "New York City opened new protected bike lanes on several busy avenues in Manhattan. Officials said the lanes should make trips safer for people who bike to their jobs every day.",
+          "a": false,
+          "why": "This story is not about bike lanes. It is about a vote to ban the fastest legal e-bikes and a program to help delivery workers trade them in."
+        }
+      ],
+      "tf": [
+        {
+          "s": "New York City moved ahead with a ban on its fastest legal e-bikes.",
+          "a": true,
+          "why": "On December 3, 2026, the city council voted for six bills, including a ban on Class 3 e-bikes."
+        },
+        {
+          "s": "The ban covers every kind of e-bike in New York City.",
+          "a": false,
+          "why": "The bills lay out rules only for Class 3 e-bikes, the fastest legal kind. Slower e-bikes would stay legal."
+        },
+        {
+          "s": "Injuries to e-bike riders went up before the council voted.",
+          "a": true,
+          "why": "City data shows more riders were hurt and killed in the first six months of 2026 than in the same months of 2025."
+        },
+        {
+          "s": "Riders had to stop using Class 3 bikes right after the vote.",
+          "a": false,
+          "why": "The bills lay out a slow plan. Fines for riding Class 3 bikes would start only on December 1, 2029, after a time of warnings."
+        },
+        {
+          "s": "One bill would let food delivery workers trade in their fast bikes.",
+          "a": true,
+          "why": "In return for their Class 3 bikes, the city would hand out vouchers for slower e-bikes."
+        },
+        {
+          "s": "Every delivery worker was happy with the plan.",
+          "a": false,
+          "why": "Some delivery workers pushed back at a protest. One group asked for five years and a fund of 100 million dollars."
+        }
+      ]
+    },
+    {
       "id": "africa-sinking-cities-2026",
       "number": 328,
       "headline": "Some big African cities are sinking faster than thought",
