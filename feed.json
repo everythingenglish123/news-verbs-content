@@ -2,6 +2,530 @@
   "updated": "2026-12-21",
   "stories": [
     {
+      "id": "japan-hokkaido-quake-advisory-2026",
+      "number": 332,
+      "headline": "Japan told people to be ready for a bigger quake",
+      "badge": "World",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n332-japan-hokkaido-quake-advisory-2026-flat.webp",
+      "position": "center 40%",
+      "sources": [
+        {
+          "title": "'Megaquake' advisory made in Japan after magnitude-7.2 tremor off Hokkaido (ABC News Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-19/megaquake-advisory-japan-after-earthquake-hits-off-hokkaido/107519620"
+        },
+        {
+          "title": "Huge Quake Advisory Issued after Hokkaido Temblor (Jiji Press)",
+          "url": "https://jen.jiji.com/japan/society/2026121900374/"
+        },
+        {
+          "title": "Japan issues seven-day advisory after 7.4 quake off Hokkaido (The Nation via Jiji Press)",
+          "url": "https://jen.jiji.com/partners/nation/20261219NATION-40074815/"
+        },
+        {
+          "title": "Japan agency warns of increased risk of major quake off Hokkaido (Kyodo via Nikkei Asia)",
+          "url": "https://asia.nikkei.com/economy/natural-disasters/japan-agency-warns-of-increased-risk-of-major-quake-off-hokkaido"
+        },
+        {
+          "title": "Possible major earthquake after temblor off Hokkaido (AP via The Star)",
+          "url": "https://thestar.com.my/aseanplus/aseanplus-news/2026/12/20/possible-major-earthquake-after-temblor-off-hokkaido"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "On the night of December 18, 2026, a strong earthquake shook northern Japan. Part of a [[ceiling]] {{caved in}} at a [[town hall]]. There was no [[tsunami]], and no [[injuries]] were reported by the next morning. Japan's weather agency first gave the quake's [[magnitude]] as 7.2, then {{bumped it up}} to 7.4. Just after midnight, the agency did something [[unusual]]. It {{put out}} an earthquake advisory for 182 towns and cities along the northeast coast.",
+          "verbs": [
+            {
+              "display": "caved in",
+              "base": "cave in",
+              "correct": "To break and fall suddenly",
+              "wrong": "To get wet from a broken pipe",
+              "correctFirst": true,
+              "why": "Old roofs sometimes cave in under heavy snow. The walls of a sand tunnel cave in easily. Part of a ceiling caved in at a town hall."
+            },
+            {
+              "display": "bumped it up",
+              "base": "bump up",
+              "correct": "To raise a number or level",
+              "wrong": "To switch a number to a new scale",
+              "correctFirst": false,
+              "why": "My boss bumps up our pay every January. Hotels often bump up their prices in the summer. The agency first gave the magnitude as 7.2, then bumped it up to 7.4."
+            },
+            {
+              "display": "put out",
+              "base": "put out",
+              "correct": "To make information public",
+              "wrong": "To test something before using it",
+              "correctFirst": true,
+              "why": "The city puts out a list of free events every month. The school puts out a report every spring. Just after midnight, the agency put out an earthquake advisory."
+            }
+          ]
+        },
+        {
+          "text": "The advisory said a much bigger earthquake was more [[likely]] than usual for one week. The chance of a quake of magnitude 8 or higher {{went up}} from about 1 in 1,000 to about 1 in 100. The [[risk]] was still low. An advisory is not a [[prediction]] or an [[evacuation order]], officials said. They asked people to [[stay calm]], {{go on with}} their [[daily routine]] and [[take precautions]].",
+          "verbs": [
+            {
+              "display": "went up",
+              "base": "go up",
+              "correct": "To become higher",
+              "wrong": "To be corrected later",
+              "correctFirst": false,
+              "why": "The price of gas goes up every summer. My electric bill goes up when it is cold. The chance of a much bigger quake went up to about 1 in 100."
+            },
+            {
+              "display": "go on with",
+              "base": "go on with",
+              "correct": "To continue doing something",
+              "wrong": "To plan something more carefully",
+              "correctFirst": true,
+              "why": "The teacher goes on with the lesson when a student arrives late. After lunch, we go on with our work. Officials asked people to go on with their daily routine."
+            }
+          ]
+        },
+        {
+          "text": "The advice was [[practical]]. Officials asked people to check their water and [[emergency food]] and make sure that heavy [[furniture]] would not {{tip over}}. People were also encouraged to {{lay out}} shoes and warm clothes beside the bed. People near the ocean were advised to {{map out}} the quickest [[route]] to [[higher ground]]. Where the shaking was strong, the agency told people to {{watch out for}} more strong quakes, especially in the first two or three days.",
+          "verbs": [
+            {
+              "display": "tip over",
+              "base": "tip over",
+              "correct": "To lose balance and fall",
+              "wrong": "To block the way outside",
+              "correctFirst": false,
+              "why": "Tall lamps tip over easily. A small boat sometimes tips over in big waves. People were told to make sure that heavy furniture would not tip over."
+            },
+            {
+              "display": "lay out",
+              "base": "lay out",
+              "correct": "To place things ready for use",
+              "wrong": "To store things in a closed bag",
+              "correctFirst": true,
+              "why": "I lay out my work clothes every night. The nurse lays out clean towels for each patient. People were encouraged to lay out shoes and warm clothes beside the bed."
+            },
+            {
+              "display": "map out",
+              "base": "map out",
+              "correct": "To plan something in detail",
+              "wrong": "To practice something often",
+              "correctFirst": false,
+              "why": "We map out our trip before we leave home. Good students map out their study time each week. People near the ocean were advised to map out the quickest route to higher ground."
+            },
+            {
+              "display": "watch out for",
+              "base": "watch out for",
+              "correct": "To be careful about a danger",
+              "wrong": "To report something to officials",
+              "correctFirst": true,
+              "why": "Drivers watch out for ice on winter mornings. Hikers here watch out for snakes. The agency told people to watch out for more strong quakes."
+            }
+          ]
+        },
+        {
+          "text": "Japan {{set up}} the advisory system in December 2022, based on [[lessons]] from March 2011. That month, a magnitude 9.0 quake and a [[devastating]] tsunami [[struck]] northeastern Japan, two days after a magnitude 7.3 quake. The December 2026 advisory was only the third. The second came in April 2026, after a magnitude 7.7 quake. It ended a week later, and no bigger quake [[occurred]]. The December advisory was set to {{run out}} on the evening of December 25.",
+          "verbs": [
+            {
+              "display": "set up",
+              "base": "set up",
+              "correct": "To create and start something",
+              "wrong": "To copy something from others",
+              "correctFirst": false,
+              "why": "Some parents set up a reading club at school. Many towns set up a food bank for families in need. Japan set up the advisory system in December 2022."
+            },
+            {
+              "display": "run out",
+              "base": "run out",
+              "correct": "To end after a set time",
+              "wrong": "To be reviewed by experts",
+              "correctFirst": true,
+              "why": "My gym membership runs out every December. The warranty on a new phone often runs out after a year. The December advisory was set to run out on the evening of December 25."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Cave in",
+          "def": "To break and fall suddenly",
+          "ipa": "/keɪv ɪn/",
+          "ex": [
+            "The old barn roof caved in during the storm.",
+            "The tunnel caved in, but the workers were already outside.",
+            "We were afraid that the wet ceiling would cave in."
+          ]
+        },
+        {
+          "verb": "Bump up",
+          "def": "To raise a number or level",
+          "ipa": "/bʌmp ʌp/",
+          "ex": [
+            "The teacher bumped up my grade from a B to an A.",
+            "They bumped up the rent by $50.",
+            "Can you bump up the heat a little?"
+          ]
+        },
+        {
+          "verb": "Put out",
+          "def": "To make information public",
+          "ipa": "/pʊt aʊt/",
+          "ex": [
+            "The police put out a description of the missing car.",
+            "The company put out a statement on Monday.",
+            "The health department puts out a flu report every week."
+          ]
+        },
+        {
+          "verb": "Go up",
+          "def": "To become higher",
+          "ipa": "/ɡoʊ ʌp/",
+          "ex": [
+            "The temperature went up to 90 degrees.",
+            "Sales went up after the new store opened.",
+            "The number of students goes up every fall."
+          ]
+        },
+        {
+          "verb": "Go on with",
+          "def": "To continue doing something",
+          "ipa": "/ɡoʊ ɑn wɪð/",
+          "ex": [
+            "The phone rang, but she went on with her story.",
+            "He went on with his training after the race was canceled.",
+            "Please go on with your dinner. I can wait."
+          ]
+        },
+        {
+          "verb": "Tip over",
+          "def": "To lose balance and fall",
+          "ipa": "/tɪp ˈoʊvər/",
+          "ex": [
+            "The vase tipped over and broke.",
+            "Don't lean on that shelf, because it might tip over.",
+            "The trash can tipped over in the wind."
+          ]
+        },
+        {
+          "verb": "Lay out",
+          "def": "To place things ready for use",
+          "ipa": "/leɪ aʊt/",
+          "ex": [
+            "She laid out the plates and glasses before the party.",
+            "He laid out his tools on the table before he started the job.",
+            "Dad laid out our raincoats by the door."
+          ]
+        },
+        {
+          "verb": "Map out",
+          "def": "To plan something in detail",
+          "ipa": "/mæp aʊt/",
+          "ex": [
+            "The team mapped out a plan for the new park.",
+            "Let's map out the week before it starts.",
+            "She mapped out every step of the project."
+          ]
+        },
+        {
+          "verb": "Watch out for",
+          "def": "To be careful about a danger",
+          "ipa": "/wɑtʃ aʊt fɔr/",
+          "ex": [
+            "Watch out for cars when you cross the street.",
+            "Watch out for that wet floor.",
+            "The guide told us to watch out for falling rocks."
+          ]
+        },
+        {
+          "verb": "Set up",
+          "def": "To create and start something",
+          "ipa": "/sɛt ʌp/",
+          "ex": [
+            "My sister set up her own cleaning company.",
+            "The city set up a phone line for people who need help.",
+            "They set up a fund to help new students."
+          ]
+        },
+        {
+          "verb": "Run out",
+          "def": "To end after a set time",
+          "ipa": "/rʌn aʊt/",
+          "ex": [
+            "My parking permit runs out on Friday.",
+            "Our lease ran out in May, so we moved.",
+            "The free trial ran out after 30 days."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "ceiling",
+          "def": "The top inside surface of a room",
+          "ipa": "/ˈsilɪŋ/",
+          "ex": [
+            "We painted the ceiling white.",
+            "There is a spider on the ceiling.",
+            "My new apartment has a high ceiling."
+          ]
+        },
+        {
+          "word": "town hall",
+          "def": "A building where a town's government has its offices",
+          "ipa": "/taʊn hɔl/",
+          "ex": [
+            "You can pay the bill at the town hall.",
+            "They got married at the town hall.",
+            "The town hall closes at five o'clock."
+          ]
+        },
+        {
+          "word": "tsunami",
+          "def": "A very large ocean wave, often caused by an earthquake",
+          "ipa": "/tsuˈnɑmi/",
+          "ex": [
+            "The hotel has a plan for a tsunami.",
+            "A tsunami can move very fast across the ocean.",
+            "We learned about the tsunami in science class."
+          ]
+        },
+        {
+          "word": "injuries",
+          "def": "Harm to people's bodies",
+          "ipa": "/ˈɪndʒəriz/",
+          "ex": [
+            "The driver had only small injuries.",
+            "Knee injuries are common in soccer.",
+            "The nurse took care of his injuries."
+          ]
+        },
+        {
+          "word": "magnitude",
+          "def": "A number that shows how strong an earthquake is",
+          "ipa": "/ˈmæɡnəˌtud/",
+          "ex": [
+            "Scientists measured the magnitude of the earthquake.",
+            "An earthquake with a magnitude of 2 is hard to feel.",
+            "The news reported the magnitude a few minutes later."
+          ]
+        },
+        {
+          "word": "unusual",
+          "def": "Not common or normal",
+          "ipa": "/ʌnˈjuʒuəl/",
+          "ex": [
+            "It is unusual to see snow here in April.",
+            "She has an unusual name.",
+            "He heard an unusual sound from the engine."
+          ]
+        },
+        {
+          "word": "likely",
+          "def": "Expected to happen or be true",
+          "ipa": "/ˈlaɪkli/",
+          "ex": [
+            "Rain is likely this afternoon.",
+            "Children are more likely to read if they see their parents read.",
+            "A delay is likely because of the snow."
+          ]
+        },
+        {
+          "word": "risk",
+          "def": "The chance that something bad will happen",
+          "ipa": "/rɪsk/",
+          "ex": [
+            "Smoking raises the risk of heart disease.",
+            "There is a risk of fire when the forest is dry.",
+            "Wearing a seat belt lowers your risk in a crash."
+          ]
+        },
+        {
+          "word": "prediction",
+          "def": "A statement about what will happen in the future",
+          "ipa": "/prɪˈdɪkʃən/",
+          "ex": [
+            "His prediction about the game was wrong.",
+            "Her prediction is that prices will fall.",
+            "Nobody can make a perfect prediction about the weather."
+          ]
+        },
+        {
+          "word": "evacuation order",
+          "def": "An official message telling people to leave a dangerous place",
+          "ipa": "/ɪˌvækjuˈeɪʃən ˈɔrdər/",
+          "ex": [
+            "The city gave an evacuation order because of the wildfire.",
+            "Families packed their cars after the evacuation order.",
+            "The evacuation order ended when the storm passed."
+          ]
+        },
+        {
+          "word": "stay calm",
+          "def": "Not become afraid, angry or upset",
+          "ipa": "/steɪ kɑm/",
+          "ex": [
+            "Try to stay calm during the test.",
+            "The pilot asked everyone to stay calm.",
+            "It is hard to stay calm when a baby is sick."
+          ]
+        },
+        {
+          "word": "daily routine",
+          "def": "The things that you usually do every day",
+          "ipa": "/ˈdeɪli ruˈtin/",
+          "ex": [
+            "A short walk is part of my daily routine.",
+            "The new baby changed our daily routine.",
+            "Her daily routine starts with a cup of tea."
+          ]
+        },
+        {
+          "word": "take precautions",
+          "def": "Do things to stay safe before a problem happens",
+          "ipa": "/teɪk prɪˈkɔʃənz/",
+          "ex": [
+            "Hikers should take precautions in hot weather.",
+            "We take precautions when we work with electricity.",
+            "Travelers can take precautions to protect their money."
+          ]
+        },
+        {
+          "word": "practical",
+          "def": "Useful in real life",
+          "ipa": "/ˈpræktɪkəl/",
+          "ex": [
+            "She gave me practical tips for my job interview.",
+            "A backpack is a practical gift for a student.",
+            "The class teaches practical skills, such as cooking."
+          ]
+        },
+        {
+          "word": "emergency food",
+          "def": "Food that you keep for a time when you cannot buy any",
+          "ipa": "/ɪˈmɜrdʒənsi fud/",
+          "ex": [
+            "We keep emergency food in the basement.",
+            "Canned beans are a good emergency food.",
+            "The family ate their emergency food when the roads were closed."
+          ]
+        },
+        {
+          "word": "furniture",
+          "def": "Things such as beds, tables and chairs",
+          "ipa": "/ˈfɜrnɪtʃər/",
+          "ex": [
+            "We bought new furniture for the living room.",
+            "The movers carried the furniture to the truck.",
+            "This old furniture belonged to my aunt."
+          ]
+        },
+        {
+          "word": "route",
+          "def": "The way from one place to another",
+          "ipa": "/rut/",
+          "ex": [
+            "This is the shortest route to the airport.",
+            "The bus takes a different route on Sundays.",
+            "He knows a safe route through the mountains."
+          ]
+        },
+        {
+          "word": "higher ground",
+          "def": "Land that is above the area around it",
+          "ipa": "/ˈhaɪər ɡraʊnd/",
+          "ex": [
+            "The farmer moved his cows to higher ground before the flood.",
+            "They built the house on higher ground, away from the river.",
+            "When the water rose, we drove to higher ground."
+          ]
+        },
+        {
+          "word": "lessons",
+          "def": "Useful things that you learn from experience",
+          "ipa": "/ˈlɛsənz/",
+          "ex": [
+            "I learned important lessons from my first job.",
+            "The team learned some hard lessons last season.",
+            "My mistakes taught me many lessons about money."
+          ]
+        },
+        {
+          "word": "devastating",
+          "def": "Causing a lot of damage",
+          "ipa": "/ˈdɛvəˌsteɪtɪŋ/",
+          "ex": [
+            "The devastating fire destroyed 40 homes.",
+            "The town is rebuilding after a devastating flood.",
+            "The long dry summer was devastating for farmers."
+          ]
+        },
+        {
+          "word": "struck",
+          "def": "Hit a place suddenly and caused damage",
+          "ipa": "/strʌk/",
+          "ex": [
+            "A storm struck the island at night.",
+            "Lightning struck the old tree.",
+            "The flood struck the town in early spring."
+          ]
+        },
+        {
+          "word": "occurred",
+          "def": "Happened",
+          "ipa": "/əˈkɜrd/",
+          "ex": [
+            "The accident occurred near the school.",
+            "The power failure occurred at dinner time.",
+            "The problem occurred twice in one day."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "After a strong earthquake, Japan told people that a much bigger one was more likely than usual for a week. Officials asked them to prepare but also to live normally.",
+          "a": true,
+          "why": "The chance went up to about 1 in 100. Officials asked people to go on with their daily routine and take precautions."
+        },
+        {
+          "s": "Officials in Japan said a second, stronger earthquake would hit the northeast within days. They ordered families near the ocean to leave home and go to shelters.",
+          "a": false,
+          "why": "Close, but the advisory was not a prediction or an evacuation order. Officials asked people to go on with their daily routine."
+        },
+        {
+          "s": "Engineers in Japan have tested a new kind of tall building that moves safely during a quake. The first ones are planned for several large cities near the coast.",
+          "a": false,
+          "why": "This story is about an earthquake advisory for people in northeastern Japan. It does not describe new buildings."
+        }
+      ],
+      "tf": [
+        {
+          "s": "After the quake, people were asked to go on with their daily routine.",
+          "a": true,
+          "why": "Officials wanted people to stay calm and live normally while they took precautions."
+        },
+        {
+          "s": "Officials said that a much bigger earthquake was certain to come.",
+          "a": false,
+          "why": "The chance went up, but only to about 1 in 100. The advisory was not a prediction."
+        },
+        {
+          "s": "The strong earthquake in December 2026 caused a large tsunami.",
+          "a": false,
+          "why": "There was no tsunami. The shaking made part of a ceiling cave in at a town hall."
+        },
+        {
+          "s": "Japan set up the advisory system because of what it learned in 2011.",
+          "a": true,
+          "why": "In March 2011, a much stronger quake struck two days after the first one."
+        },
+        {
+          "s": "The agency put out an order for everyone on the coast to leave home.",
+          "a": false,
+          "why": "It put out an advisory, not an evacuation order. Nobody was told to leave."
+        },
+        {
+          "s": "People were told to make sure that heavy furniture would not tip over.",
+          "a": true,
+          "why": "Heavy furniture can fall when the ground shakes. People were also asked to check their water and food."
+        }
+      ]
+    },
+    {
       "id": "openai-sues-apple-back-2026",
       "number": 331,
       "headline": "OpenAI sues Apple back over trade secrets",
