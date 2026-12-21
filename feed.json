@@ -1,6 +1,496 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "stories": [
+    {
+      "id": "openai-sues-apple-back-2026",
+      "number": 331,
+      "headline": "OpenAI sues Apple back over trade secrets",
+      "badge": "Money",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n331-openai-sues-apple-back-2026-flat.webp",
+      "position": "center 55%",
+      "sources": [
+        {
+          "title": "OpenAI counter-sues Apple over alleged theft of trade secrets (BBC News)",
+          "url": "https://nz.finance.yahoo.com/news/openai-counter-sues-apple-over-113539709.html"
+        },
+        {
+          "title": "OpenAI countersues Apple in ongoing trade secrets fight (CNN)",
+          "url": "https://www.wisn.com/article/openai-countersues-apple-trade-secrets-fight/74554049"
+        },
+        {
+          "title": "OpenAI countersues Apple over allegations of stealing trade secrets (CBS News)",
+          "url": "https://www.cbsnews.com/news/openai-countersues-apple-trade-secrets-lawsuit/"
+        },
+        {
+          "title": "Apple will bring AI to devices and Siri in much anticipated OpenAI partnership (NPR)",
+          "url": "https://www.npr.org/2024/06/10/nx-s1-4999051/apple-artificial-intelligence-partnership-openai-chatgpt-siri-iphone"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "In 2024, Apple and OpenAI, the company behind ChatGPT, {{teamed up}} to bring ChatGPT to the iPhone. In July 2026, Apple started a [[lawsuit]] against OpenAI. Apple says OpenAI stole its [[trade secrets]]. On November 27, 2026, OpenAI {{fired back}} with a [[countersuit]]. It says Apple stole OpenAI's secrets too.",
+          "verbs": [
+            {
+              "display": "teamed up",
+              "base": "team up",
+              "correct": "To work together for a shared goal",
+              "wrong": "To pay a third company for some help",
+              "correctFirst": true,
+              "why": "Two neighbors team up to clean the park. Students often team up for big school projects. In 2024, Apple and OpenAI teamed up to bring ChatGPT to the iPhone."
+            },
+            {
+              "display": "fired back",
+              "base": "fire back",
+              "correct": "To answer an attack with a strong reply",
+              "wrong": "To delay a case by asking for more facts",
+              "correctFirst": false,
+              "why": "When a reporter criticizes her, the mayor fires back on TV. He always fires back when people make fun of his team. On November 27, 2026, OpenAI fired back at Apple with a countersuit."
+            }
+          ]
+        },
+        {
+          "text": "The fight is about the next big [[gadget]]. OpenAI is building AI devices that it says could {{take on}} Apple's products. In 2025, it made a 6.5 billion dollar deal to buy the design company of the former Apple designer behind the iPhone. Apple's lawsuit says two [[longtime]] workers who left for OpenAI emailed themselves [[internal]] Apple information. OpenAI has {{shot down}} that [[claim]].",
+          "verbs": [
+            {
+              "display": "take on",
+              "base": "take on",
+              "correct": "To compete against someone",
+              "wrong": "To connect to another product",
+              "correctFirst": true,
+              "why": "A small coffee shop takes on the big chains in town. Our team takes on the best team in the league tonight. OpenAI says its new AI devices could take on Apple's products."
+            },
+            {
+              "display": "shot down",
+              "base": "shoot down",
+              "correct": "To say that a claim is wrong",
+              "wrong": "To ask for proof of a claim",
+              "correctFirst": false,
+              "why": "The mayor shoots down every rumor about her health. The company shoots down reports that it plans to close stores. OpenAI has shot down Apple's claim about the two workers."
+            }
+          ]
+        },
+        {
+          "text": "In its countersuit, OpenAI says Apple [[rehired]] an engineer who had left Apple and worked at OpenAI for six months. The [[filing]] says he sent dozens of OpenAI documents to his personal phone numbers. OpenAI says he then {{laid out}} its [[product plans]] for [[senior staff]] at Apple. OpenAI also says Apple [[pressured]] [[suppliers]] and tried to {{scare them away}} from OpenAI.",
+          "verbs": [
+            {
+              "display": "laid out",
+              "base": "lay out",
+              "correct": "To explain something clearly and fully",
+              "wrong": "To promise something to an employer",
+              "correctFirst": false,
+              "why": "The coach lays out the plan before every game. The teacher lays out the class rules on the first day. OpenAI says the engineer laid out its product plans for senior staff at Apple."
+            },
+            {
+              "display": "scare them away",
+              "base": "scare away",
+              "correct": "To make someone afraid to take part",
+              "wrong": "To keep someone's name a secret",
+              "correctFirst": true,
+              "why": "High prices scare away many young buyers. Bad reviews scare customers away from a new restaurant. OpenAI says Apple tried to scare suppliers away from OpenAI."
+            }
+          ]
+        },
+        {
+          "text": "OpenAI also says Apple sets a [[trap]] for workers by encouraging them to keep work files in their personal iCloud accounts, Apple's [[online storage]]. When they quit, it says, Apple can {{go after}} them for {{hanging on to}} those files. Apple says it does not [[sue]] workers who keep files by accident. OpenAI says Apple is {{falling behind}} in AI and [[struggling]] to compete. Apple {{brushed off}} the claims as an attempt to [[distract]] from its case. Earlier, Apple said a search {{turned up}} no [[evidence]] for OpenAI's claims.",
+          "verbs": [
+            {
+              "display": "go after",
+              "base": "go after",
+              "correct": "To take legal action against someone",
+              "wrong": "To refuse to pay someone's last salary",
+              "correctFirst": true,
+              "why": "The city goes after drivers who never pay their parking tickets. The bank goes after customers who stop making payments. OpenAI says Apple can go after former workers for keeping work files."
+            },
+            {
+              "display": "hanging on to",
+              "base": "hang on to",
+              "correct": "To keep something you have",
+              "wrong": "To share something in secret",
+              "correctFirst": false,
+              "why": "I hang on to old receipts in case I need them. She hangs on to her old phones instead of selling them. OpenAI says Apple can go after people for hanging on to work files."
+            },
+            {
+              "display": "falling behind",
+              "base": "fall behind",
+              "correct": "To make less progress than others",
+              "wrong": "To lose money on a new product",
+              "correctFirst": true,
+              "why": "Small shops fall behind when they ignore online sales. A student falls behind when he misses many classes. OpenAI says Apple is falling behind in AI."
+            },
+            {
+              "display": "brushed off",
+              "base": "brush off",
+              "correct": "To treat something as not important",
+              "wrong": "To report something to a judge",
+              "correctFirst": false,
+              "why": "He brushes off questions about his health. The coach brushes off talk of a bad season. Apple brushed off OpenAI's claims as an attempt to distract from its own case."
+            },
+            {
+              "display": "turned up",
+              "base": "turn up",
+              "correct": "To find something by searching",
+              "wrong": "To destroy something by mistake",
+              "correctFirst": true,
+              "why": "A quick search often turns up old photos. Sometimes a long police search turns up no new clues. Earlier, Apple said a search turned up no evidence for OpenAI's claims."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Team up",
+          "def": "To work together for a shared goal",
+          "ipa": "/tim ʌp/",
+          "ex": [
+            "My sister and I team up to cook dinner on Sundays.",
+            "Two local bakeries teamed up for a holiday sale.",
+            "Let's team up and finish this report faster."
+          ]
+        },
+        {
+          "verb": "Fire back",
+          "def": "To answer an attack with a strong reply",
+          "ipa": "/ˈfaɪər bæk/",
+          "ex": [
+            "The coach fired back at critics after the win.",
+            "She fired back with a sharp answer when he blamed her.",
+            "The senator fired back at his rival in a long post."
+          ]
+        },
+        {
+          "verb": "Take on",
+          "def": "To compete against someone",
+          "ipa": "/teɪk ɑn/",
+          "ex": [
+            "A new phone company wants to take on the big brands.",
+            "Our small school takes on a much bigger school in the final.",
+            "She is ready to take on the champion next month."
+          ]
+        },
+        {
+          "verb": "Shoot down",
+          "def": "To say that a claim is wrong",
+          "ipa": "/ʃut daʊn/",
+          "ex": [
+            "The actor shot down the story that he plans to retire.",
+            "She shoots down every rumor about her family.",
+            "Experts quickly shot down the rumor about the bridge."
+          ]
+        },
+        {
+          "verb": "Lay out",
+          "def": "To explain something clearly and fully",
+          "ipa": "/leɪ aʊt/",
+          "ex": [
+            "The manager laid out the new schedule at the meeting.",
+            "Can you lay out the steps for me one more time?",
+            "The doctor laid out all the choices for treatment."
+          ]
+        },
+        {
+          "verb": "Scare away",
+          "def": "To make someone afraid to take part",
+          "ipa": "/skɛr əˈweɪ/",
+          "ex": [
+            "The high rent scares away many small businesses.",
+            "Long lines scare shoppers away from the store.",
+            "Bad weather scared away most of the visitors."
+          ]
+        },
+        {
+          "verb": "Go after",
+          "def": "To take legal action against someone",
+          "ipa": "/ɡoʊ ˈæftər/",
+          "ex": [
+            "The state went after the company for unpaid taxes.",
+            "The music label goes after websites that share songs for free.",
+            "The state goes after stores that sell fake goods."
+          ]
+        },
+        {
+          "verb": "Hang on to",
+          "def": "To keep something you have",
+          "ipa": "/hæŋ ɑn tu/",
+          "ex": [
+            "Hang on to your ticket until the end of the trip.",
+            "He hangs on to every letter his grandmother sent.",
+            "You should hang on to the box in case you return the shoes."
+          ]
+        },
+        {
+          "verb": "Fall behind",
+          "def": "To make less progress than others",
+          "ipa": "/fɔl bɪˈhaɪnd/",
+          "ex": [
+            "Our town fell behind its neighbors in building new homes.",
+            "If you miss a week of class, you can fall behind.",
+            "The old car company fell behind its new rivals."
+          ]
+        },
+        {
+          "verb": "Brush off",
+          "def": "To treat something as not important",
+          "ipa": "/brʌʃ ɔf/",
+          "ex": [
+            "She brushed off the rumors about her job.",
+            "The mayor brushed off questions about the budget.",
+            "Don't brush off a pain that lasts for days."
+          ]
+        },
+        {
+          "verb": "Turn up",
+          "def": "To find something by searching",
+          "ipa": "/tɜrn ʌp/",
+          "ex": [
+            "The search turned up three old letters in the attic.",
+            "Did the investigation turn up anything new?",
+            "A check of the records turned up a few mistakes."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "lawsuit",
+          "def": "A case that a person or company brings to a court against another",
+          "ipa": "/ˈlɔˌsut/",
+          "ex": [
+            "The family filed a lawsuit against the hospital.",
+            "The lawsuit asks the company to pay for the damage.",
+            "The two firms ended the lawsuit with a deal."
+          ]
+        },
+        {
+          "word": "trade secrets",
+          "def": "Private business information that a company keeps from its rivals",
+          "ipa": "/treɪd ˈsikrəts/",
+          "ex": [
+            "The recipe for the soda is one of the company's trade secrets.",
+            "Workers sign a promise not to share trade secrets.",
+            "The factory keeps its trade secrets locked in a safe."
+          ]
+        },
+        {
+          "word": "countersuit",
+          "def": "A lawsuit filed against the person or company that sued you first",
+          "ipa": "/ˈkaʊntərˌsut/",
+          "ex": [
+            "After the landlord sued him, the tenant filed a countersuit.",
+            "Her lawyer said a countersuit was the best answer.",
+            "The countersuit asks for more money than the first case."
+          ]
+        },
+        {
+          "word": "gadget",
+          "def": "A small, clever machine or electronic tool",
+          "ipa": "/ˈɡædʒɪt/",
+          "ex": [
+            "My uncle loves every new kitchen gadget.",
+            "This little gadget tracks how many steps I take.",
+            "She bought a gadget that opens jars."
+          ]
+        },
+        {
+          "word": "longtime",
+          "def": "Having been in a job or group for many years",
+          "ipa": "/ˈlɔŋˌtaɪm/",
+          "ex": [
+            "Our longtime mail carrier is retiring this spring.",
+            "She is a longtime member of the city choir.",
+            "The shop owner thanked his longtime customers."
+          ]
+        },
+        {
+          "word": "internal",
+          "def": "Used only inside a company or group",
+          "ipa": "/ɪnˈtɜrnəl/",
+          "ex": [
+            "The memo was for internal use only.",
+            "The school did an internal review of its rules.",
+            "Please don't share these internal reports with customers."
+          ]
+        },
+        {
+          "word": "claim",
+          "def": "A statement that something is true, often without proof",
+          "ipa": "/kleɪm/",
+          "ex": [
+            "The store's claim about free delivery was not true.",
+            "Nobody believed his claim that he had met the president.",
+            "The doctor questioned the claim that the tea cures colds."
+          ]
+        },
+        {
+          "word": "rehired",
+          "def": "Hired again by a former employer",
+          "ipa": "/riˈhaɪərd/",
+          "ex": [
+            "The restaurant rehired many cooks after it opened again.",
+            "She was rehired two years after she left.",
+            "The company rehired its old manager to fix the problems."
+          ]
+        },
+        {
+          "word": "filing",
+          "def": "An official document given to a court",
+          "ipa": "/ˈfaɪlɪŋ/",
+          "ex": [
+            "The lawyer's filing was fifty pages long.",
+            "A new filing asks the judge to delay the trial.",
+            "The filing lists every payment the company missed."
+          ]
+        },
+        {
+          "word": "product plans",
+          "def": "A company's ideas and designs for things it will sell",
+          "ipa": "/ˈprɑdəkt plænz/",
+          "ex": [
+            "The company keeps its product plans very private.",
+            "The new boss changed all the product plans.",
+            "Our product plans include a cheaper model."
+          ]
+        },
+        {
+          "word": "senior staff",
+          "def": "The most important and experienced workers in a company",
+          "ipa": "/ˈsinjər stæf/",
+          "ex": [
+            "Only senior staff can see the budget.",
+            "The senior staff met to discuss the new office.",
+            "He joined the senior staff after ten years at the bank."
+          ]
+        },
+        {
+          "word": "pressured",
+          "def": "Tried hard to make someone do something",
+          "ipa": "/ˈprɛʃərd/",
+          "ex": [
+            "His friends pressured him to skip class.",
+            "The workers pressured their boss for higher pay.",
+            "The salesman pressured us to buy the bigger car."
+          ]
+        },
+        {
+          "word": "suppliers",
+          "def": "Companies that make or sell parts or goods to other companies",
+          "ipa": "/səˈplaɪərz/",
+          "ex": [
+            "The bakery buys flour from two suppliers.",
+            "Car makers need many suppliers for their parts.",
+            "Our suppliers raised their prices this year."
+          ]
+        },
+        {
+          "word": "trap",
+          "def": "A plan to catch someone or make them look guilty",
+          "ipa": "/træp/",
+          "ex": [
+            "The police set a trap to catch the thief.",
+            "The easy question was a trap.",
+            "He felt the meeting was a trap."
+          ]
+        },
+        {
+          "word": "online storage",
+          "def": "A service that keeps your files on the internet",
+          "ipa": "/ˈɑnˌlaɪn ˈstɔrɪdʒ/",
+          "ex": [
+            "I keep my family photos in online storage.",
+            "Online storage lets you open files on any computer.",
+            "The school gives every student free online storage."
+          ]
+        },
+        {
+          "word": "sue",
+          "def": "To start a court case against a person or company",
+          "ipa": "/su/",
+          "ex": [
+            "The family may sue the hospital for a serious mistake.",
+            "She decided to sue her landlord over the broken heater.",
+            "Customers can sue a company that sells unsafe products."
+          ]
+        },
+        {
+          "word": "struggling",
+          "def": "Having a lot of trouble doing something",
+          "ipa": "/ˈstrʌɡəlɪŋ/",
+          "ex": [
+            "The small farm is struggling to make money.",
+            "He is struggling to learn the new software.",
+            "Many families are struggling to pay rent."
+          ]
+        },
+        {
+          "word": "distract",
+          "def": "To take someone's attention from what is important",
+          "ipa": "/dɪˈstrækt/",
+          "ex": [
+            "Phones distract students in class.",
+            "Loud music can distract drivers.",
+            "Don't let small problems distract you from your goal."
+          ]
+        },
+        {
+          "word": "evidence",
+          "def": "Facts or things that show something is true",
+          "ipa": "/ˈɛvədəns/",
+          "ex": [
+            "The police found evidence in the car.",
+            "There is good evidence that exercise helps people sleep.",
+            "The teacher had no evidence that the student cheated."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "OpenAI has filed its own lawsuit against Apple, saying the iPhone maker took its secrets and pressured parts makers. Apple calls the claims a distraction from its earlier case.",
+          "a": true,
+          "why": "OpenAI fired back with a countersuit after Apple sued first. Apple brushed off the new claims as an attempt to distract from its own case."
+        },
+        {
+          "s": "A court has decided that Apple stole secret device plans from OpenAI through a rehired engineer. Apple must now pay a large sum and stop pressuring the suppliers both firms use.",
+          "a": false,
+          "why": "Close, but nothing has been decided. These are only OpenAI's claims, and Apple says a search turned up no evidence for them."
+        },
+        {
+          "s": "Apple and OpenAI have agreed to build a new phone together for next year. The device will run ChatGPT for voice commands, and both companies will share the money from sales.",
+          "a": false,
+          "why": "This story is about a legal fight. OpenAI says Apple tried to scare suppliers away and took its secrets through a former worker."
+        }
+      ],
+      "tf": [
+        {
+          "s": "OpenAI fired back at Apple with a countersuit over trade secrets.",
+          "a": true,
+          "why": "Apple sued OpenAI first, in July 2026. OpenAI then filed its own lawsuit, saying Apple stole OpenAI's secrets too."
+        },
+        {
+          "s": "Apple says a search turned up evidence for OpenAI's claims.",
+          "a": false,
+          "why": "Apple says the opposite. Its search turned up no evidence for OpenAI's claims."
+        },
+        {
+          "s": "OpenAI says Apple has moved far ahead of other companies in AI.",
+          "a": false,
+          "why": "OpenAI says Apple is falling behind in AI and struggling to compete."
+        },
+        {
+          "s": "OpenAI says Apple tried to scare suppliers away from working with it.",
+          "a": true,
+          "why": "The countersuit says Apple pressured suppliers so they would not work with OpenAI."
+        },
+        {
+          "s": "OpenAI says a rehired engineer laid out its plans for Apple staff.",
+          "a": true,
+          "why": "OpenAI says the engineer sent its documents to his personal phone numbers and laid out its product plans for senior staff at Apple."
+        },
+        {
+          "s": "Apple agreed that OpenAI's claims against it were fair.",
+          "a": false,
+          "why": "Apple brushed off the claims and called them an attempt to distract from its own case."
+        }
+      ]
+    },
     {
       "id": "nepal-missing-declared-dead-2026",
       "number": 330,
