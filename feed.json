@@ -2,6 +2,498 @@
   "updated": "2026-12-21",
   "stories": [
     {
+      "id": "philippines-vp-removed-2026",
+      "number": 333,
+      "headline": "Philippine Senate removes vice president from office",
+      "badge": "Politics",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n333-philippines-vp-removed-2026-flat.webp",
+      "position": "center 40%",
+      "sources": [
+        {
+          "title": "Philippine Senate votes to impeach Vice President Sara Duterte (Al Jazeera)",
+          "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte"
+        },
+        {
+          "title": "Philippine Senate convicts Vice-President Sara Duterte, removing her from office (3News)",
+          "url": "https://3news.com/news/world/sara-duterte-convicted-senate-impeachment"
+        },
+        {
+          "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction (Yahoo News)",
+          "url": "https://www.yahoo.com/news/world/articles/sara-duterte-says-she-accepts-070541441.html"
+        },
+        {
+          "title": "Duterte defiant after conviction (The Manila Times)",
+          "url": "https://www.manilatimes.net/2026/12/19/news/duterte-defiant-after-conviction/2494396"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "For the first time, a vice president of the Philippines was [[removed from office]]. On December 17, 2026, the Senate found her [[guilty]] of having [[unexplained wealth]]. At least 14 of the 20 senators present had to agree, and 15 {{voted her out}}. Four voted not guilty, and one [[abstained]]. She was [[banned]] from [[public office]] for life. She had planned to run for president in 2028, but the ban {{shut her out}} of the race.",
+          "verbs": [
+            {
+              "display": "voted her out",
+              "base": "vote out",
+              "correct": "To remove someone from a job by voting",
+              "wrong": "To order someone to return money",
+              "correctFirst": true,
+              "why": "Voters often vote out a mayor who raises taxes. Club members vote out leaders who do a bad job. Fourteen senators had to agree, and 15 voted her out."
+            },
+            {
+              "display": "shut her out",
+              "base": "shut out",
+              "correct": "To stop someone from taking part",
+              "wrong": "To put someone in last place",
+              "correctFirst": false,
+              "why": "High prices shut out many young home buyers. Strict rules shut out some players from the contest. The ban shut her out of the 2028 race for president."
+            }
+          ]
+        },
+        {
+          "text": "[[Prosecutors]] said the vice president {{left out}} about $13 million in money and property when she reported her wealth. They said the numbers in her [[financial records]] did not {{add up}}. The House, the other group of lawmakers, had first brought four [[charges]] against her. In October, prosecutors {{narrowed them down}} to one to shorten the [[impeachment trial]]. She [[denied]] having hidden wealth and called the trial [[political]].",
+          "verbs": [
+            {
+              "display": "left out",
+              "base": "leave out",
+              "correct": "To not include something",
+              "wrong": "To guess the value of something",
+              "correctFirst": true,
+              "why": "He often leaves out the best part of the story. Some people leave out their age on a job form. Prosecutors said she left out about $13 million."
+            },
+            {
+              "display": "add up",
+              "base": "add up",
+              "correct": "To seem correct and make sense",
+              "wrong": "To stay the same every year",
+              "correctFirst": false,
+              "why": "His excuse does not add up, so I ask more questions. Her story adds up, and the teacher believes her. Prosecutors said the numbers in her financial records did not add up."
+            },
+            {
+              "display": "narrowed them down",
+              "base": "narrow down",
+              "correct": "To reduce the number of something",
+              "wrong": "To join several things together",
+              "correctFirst": true,
+              "why": "I always narrow down my choices before I buy a phone. She narrows down her long list of colleges to three. The House brought four charges against her, and prosecutors narrowed them down to one."
+            }
+          ]
+        },
+        {
+          "text": "The vice president and the president each come from a powerful political family. They won the 2022 elections as [[allies]], but their [[alliance]] {{fell apart}} just over a year later. On December 18, the former vice president said she had accepted the result and had not asked people to protest. In her view, the trial was about a [[power struggle]], not [[evidence]]. She said she did not {{give in}} to politicians or make deals to win votes.",
+          "verbs": [
+            {
+              "display": "fell apart",
+              "base": "fall apart",
+              "correct": "To fail completely and end",
+              "wrong": "To lose support from voters",
+              "correctFirst": false,
+              "why": "Some marriages fall apart because of money problems. A plan often falls apart when nobody leads it. Their alliance fell apart just over a year after the 2022 elections."
+            },
+            {
+              "display": "give in",
+              "base": "give in",
+              "correct": "To accept what others demand",
+              "wrong": "To say sorry for a mistake",
+              "correctFirst": true,
+              "why": "The boy cries for candy, but his mother does not give in. My boss never gives in when workers ask for more money. She said she did not give in to politicians."
+            }
+          ]
+        },
+        {
+          "text": "She said she was {{looking forward to}} Christmas with her family and had not {{talked the result over}} with her [[defense lawyers]]. As of December 18, they had not decided whether to ask the Supreme Court to [[review]] the case. Under the [[constitution]], the president chooses a House or Senate member as the new vice president. Both groups must then {{sign off on}} the choice by [[majority vote]]. The president cannot run again when his [[term]] ends in 2028.",
+          "verbs": [
+            {
+              "display": "looking forward to",
+              "base": "look forward to",
+              "correct": "To feel happy about a future event",
+              "wrong": "To make careful plans for something",
+              "correctFirst": false,
+              "why": "I look forward to the weekend every Friday. Children look forward to their birthdays. She said she was looking forward to Christmas with her family."
+            },
+            {
+              "display": "talked the result over",
+              "base": "talk over",
+              "correct": "To discuss something with someone",
+              "wrong": "To write a report about something",
+              "correctFirst": true,
+              "why": "We always talk over big decisions at dinner. She talks over her problems with her sister. She said she had not talked the result over with her lawyers."
+            },
+            {
+              "display": "sign off on",
+              "base": "sign off on",
+              "correct": "To officially approve something",
+              "wrong": "To ask the public about something",
+              "correctFirst": false,
+              "why": "My manager signs off on all of my travel plans. Two doctors sign off on every new treatment. Both groups of lawmakers must sign off on the president's choice."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Vote out",
+          "def": "To remove someone from a job by voting",
+          "ipa": "/voʊt aʊt/",
+          "ex": [
+            "The town voted out its mayor after ten years.",
+            "If the board is unhappy, it can vote him out.",
+            "Angry voters voted out half of the city council."
+          ]
+        },
+        {
+          "verb": "Shut out",
+          "def": "To stop someone from taking part",
+          "ipa": "/ʃʌt aʊt/",
+          "ex": [
+            "A new rule shut her out of the final game.",
+            "Small companies feel shut out of the market.",
+            "The new age limit shut him out of the competition."
+          ]
+        },
+        {
+          "verb": "Leave out",
+          "def": "To not include something",
+          "ipa": "/liv aʊt/",
+          "ex": [
+            "You left out one name on the guest list.",
+            "Don't leave out any details when you talk to the doctor.",
+            "She left out the salt, so the soup had no taste."
+          ]
+        },
+        {
+          "verb": "Add up",
+          "def": "To seem correct and make sense",
+          "ipa": "/æd ʌp/",
+          "ex": [
+            "He said he was at home, but that doesn't add up.",
+            "The police asked more questions because her story didn't add up.",
+            "I read his explanation twice, and it just didn't add up."
+          ]
+        },
+        {
+          "verb": "Narrow down",
+          "def": "To reduce the number of something",
+          "ipa": "/ˈnæroʊ daʊn/",
+          "ex": [
+            "We narrowed down our vacation choices to two beaches.",
+            "The company narrowed down 50 people to a group of five.",
+            "Can you help me narrow down these paint colors?"
+          ]
+        },
+        {
+          "verb": "Fall apart",
+          "def": "To fail completely and end",
+          "ipa": "/fɔl əˈpɑrt/",
+          "ex": [
+            "The deal fell apart because of the high price.",
+            "Their friendship fell apart after a big argument.",
+            "The band fell apart when the singer left."
+          ]
+        },
+        {
+          "verb": "Give in",
+          "def": "To accept what others demand",
+          "ipa": "/ɡɪv ɪn/",
+          "ex": [
+            "My kids begged for a dog, and I finally gave in.",
+            "The company gave in and raised the workers' pay.",
+            "Don't give in just because he is shouting."
+          ]
+        },
+        {
+          "verb": "Look forward to",
+          "def": "To feel happy about a future event",
+          "ipa": "/lʊk ˈfɔrwərd tu/",
+          "ex": [
+            "I'm looking forward to your visit in June.",
+            "We looked forward to the concert for months.",
+            "She is looking forward to her first day at college."
+          ]
+        },
+        {
+          "verb": "Talk over",
+          "def": "To discuss something with someone",
+          "ipa": "/tɔk ˈoʊvər/",
+          "ex": [
+            "Let's talk it over before we sign anything.",
+            "They talked over the plan with their neighbors.",
+            "I need to talk this job offer over with my wife."
+          ]
+        },
+        {
+          "verb": "Sign off on",
+          "def": "To officially approve something",
+          "ipa": "/saɪn ɔf ɑn/",
+          "ex": [
+            "The principal signed off on the school trip.",
+            "We can't start until the bank signs off on the loan.",
+            "Did your boss sign off on your vacation days?"
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "removed from office",
+          "def": "Made to leave an important government job",
+          "ipa": "/rɪˈmuvd frəm ˈɔfɪs/",
+          "ex": [
+            "The mayor was removed from office after the court case.",
+            "A judge can be removed from office for breaking the law.",
+            "Two city leaders were removed from office in May."
+          ]
+        },
+        {
+          "word": "guilty",
+          "def": "Found to have broken a law or rule",
+          "ipa": "/ˈɡɪlti/",
+          "ex": [
+            "The court found the driver guilty.",
+            "He was guilty of stealing a car.",
+            "The jury said that she was not guilty."
+          ]
+        },
+        {
+          "word": "unexplained wealth",
+          "def": "Money and property that a person cannot show a legal reason for having",
+          "ipa": "/ˌʌnɪkˈspleɪnd wɛlθ/",
+          "ex": [
+            "The police officer lost his job because of unexplained wealth.",
+            "Some countries have laws against unexplained wealth.",
+            "A newspaper wrote about the judge's unexplained wealth."
+          ]
+        },
+        {
+          "word": "abstained",
+          "def": "Chose not to vote for either side",
+          "ipa": "/əbˈsteɪnd/",
+          "ex": [
+            "Two members abstained because they needed more information.",
+            "She abstained, so the vote was four to three.",
+            "He abstained because his brother owned the company."
+          ]
+        },
+        {
+          "word": "banned",
+          "def": "Officially did not allow someone to do something",
+          "ipa": "/bænd/",
+          "ex": [
+            "The league banned the player for one year.",
+            "The school banned students from using phones in class.",
+            "The store banned him after he broke a window."
+          ]
+        },
+        {
+          "word": "public office",
+          "def": "An important job in government",
+          "ipa": "/ˈpʌblɪk ˈɔfɪs/",
+          "ex": [
+            "She left her law firm to run for public office.",
+            "People in public office must follow strict rules.",
+            "He held public office for 20 years."
+          ]
+        },
+        {
+          "word": "Prosecutors",
+          "def": "Lawyers who try to show that a person is guilty",
+          "ipa": "/ˈprɑsəˌkjutərz/",
+          "ex": [
+            "Prosecutors showed the jury a video of the robbery.",
+            "Prosecutors asked the judge for a long sentence.",
+            "Prosecutors must prove that he broke the law."
+          ]
+        },
+        {
+          "word": "financial records",
+          "def": "Papers or files that show a person's or company's money",
+          "ipa": "/faɪˈnænʃəl ˈrɛkərdz/",
+          "ex": [
+            "Keep your financial records for at least three years.",
+            "The bank asked to see our financial records.",
+            "She keeps all of her financial records in one folder."
+          ]
+        },
+        {
+          "word": "charges",
+          "def": "Official statements that a person did something wrong",
+          "ipa": "/ˈtʃɑrdʒɪz/",
+          "ex": [
+            "The driver faces two charges after the crash.",
+            "The court dropped the charges against him.",
+            "She said the charges were not true."
+          ]
+        },
+        {
+          "word": "impeachment trial",
+          "def": "A trial that decides if a high official must lose the job",
+          "ipa": "/ɪmˈpitʃmənt ˈtraɪəl/",
+          "ex": [
+            "Millions of people watched the president's impeachment trial on TV.",
+            "The judge's impeachment trial took three weeks.",
+            "Lawmakers heard from ten people during the impeachment trial."
+          ]
+        },
+        {
+          "word": "denied",
+          "def": "Said that something was not true",
+          "ipa": "/dɪˈnaɪd/",
+          "ex": [
+            "He denied breaking the window.",
+            "The company denied the report about its products.",
+            "She denied that she was late."
+          ]
+        },
+        {
+          "word": "political",
+          "def": "Connected with power and government, not with facts or law",
+          "ipa": "/pəˈlɪtɪkəl/",
+          "ex": [
+            "The mayor said the decision was political and not fair.",
+            "He thinks the judge had a political reason for the ruling.",
+            "Some people called the report political and did not trust it."
+          ]
+        },
+        {
+          "word": "allies",
+          "def": "People, groups or countries that help each other",
+          "ipa": "/ˈælaɪz/",
+          "ex": [
+            "The two countries were allies during the war.",
+            "The mayor and the governor are close allies.",
+            "She has many allies at work who support her ideas."
+          ]
+        },
+        {
+          "word": "alliance",
+          "def": "An agreement to work together",
+          "ipa": "/əˈlaɪəns/",
+          "ex": [
+            "The three airlines formed an alliance.",
+            "The alliance between the two parties lasted for years.",
+            "Small shops made an alliance to compete with the big store."
+          ]
+        },
+        {
+          "word": "power struggle",
+          "def": "A fight between people who want control",
+          "ipa": "/ˈpaʊər ˈstrʌɡəl/",
+          "ex": [
+            "There was a power struggle between the two owners.",
+            "A power struggle in the family hurt the business.",
+            "The club closed after a long power struggle."
+          ]
+        },
+        {
+          "word": "evidence",
+          "def": "Facts or things that show something is true",
+          "ipa": "/ˈɛvədəns/",
+          "ex": [
+            "The police found evidence in the car.",
+            "There is strong evidence that exercise helps sleep.",
+            "Without evidence, the judge ended the case."
+          ]
+        },
+        {
+          "word": "defense lawyers",
+          "def": "Lawyers who help the person on trial",
+          "ipa": "/dɪˈfɛns ˈlɔjərz/",
+          "ex": [
+            "His defense lawyers asked for more time.",
+            "The defense lawyers said their client was at home that night.",
+            "She hired two defense lawyers before the trial."
+          ]
+        },
+        {
+          "word": "review",
+          "def": "To look carefully at something again",
+          "ipa": "/rɪˈvju/",
+          "ex": [
+            "The teacher agreed to review my test score.",
+            "A manager will review your complaint.",
+            "The city will review the plan for the new road."
+          ]
+        },
+        {
+          "word": "constitution",
+          "def": "The most important laws of a country",
+          "ipa": "/ˌkɑnstəˈtuʃən/",
+          "ex": [
+            "The constitution protects the right to speak freely.",
+            "The country wrote a new constitution after the war.",
+            "Students read part of the constitution in history class."
+          ]
+        },
+        {
+          "word": "majority vote",
+          "def": "A decision made by more than half of the voters",
+          "ipa": "/məˈdʒɔrəti voʊt/",
+          "ex": [
+            "The club chose its president by majority vote.",
+            "The new rule needs a majority vote to pass.",
+            "We picked the movie by majority vote."
+          ]
+        },
+        {
+          "word": "term",
+          "def": "The time that an elected person has a job",
+          "ipa": "/tɜrm/",
+          "ex": [
+            "The mayor's term is four years.",
+            "She built two new schools in her first term.",
+            "His term as club president ends in May."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "The Senate in the Philippines removed the vice president after a trial about her wealth. She denied hiding money, and the ban ended her plan to run for president in 2028.",
+          "a": true,
+          "why": "Fifteen senators voted her out. The ban on public office also shut her out of the next race for president."
+        },
+        {
+          "s": "Senators found that the Philippine vice president had made an honest mistake in her reports. She lost her job but was told that she could become a candidate in the future.",
+          "a": false,
+          "why": "Close, but the Senate found her guilty of having unexplained wealth. It also banned her from public office for life."
+        },
+        {
+          "s": "Voters in the Philippines chose a new president after a long and close election. The winner promised to lower food prices and build more hospitals outside the big cities.",
+          "a": false,
+          "why": "This story is about a vice president who lost her job after a trial. It does not describe an election."
+        }
+      ],
+      "tf": [
+        {
+          "s": "Senators voted out the vice president of the Philippines.",
+          "a": true,
+          "why": "Fifteen of the 20 senators present voted guilty, which was enough to remove her."
+        },
+        {
+          "s": "The Senate's decision shut the vice president out of the 2028 race for president.",
+          "a": true,
+          "why": "The Senate banned her from public office for life. She had planned to run for president."
+        },
+        {
+          "s": "The vice president agreed that she had hidden her wealth.",
+          "a": false,
+          "why": "Prosecutors said she left out a large amount of money and property, but she denied having hidden wealth."
+        },
+        {
+          "s": "The alliance between the vice president and the president did not last.",
+          "a": true,
+          "why": "They won the 2022 elections together, but their alliance fell apart just over a year later."
+        },
+        {
+          "s": "The vice president said she gave in to politicians to win their votes.",
+          "a": false,
+          "why": "She said she did not give in to politicians. She also said she made no deals for votes."
+        },
+        {
+          "s": "The president can choose a new vice president without approval from lawmakers.",
+          "a": false,
+          "why": "Both the House and the Senate must sign off on the president's choice."
+        }
+      ]
+    },
+    {
       "id": "japan-hokkaido-quake-advisory-2026",
       "number": 332,
       "headline": "Japan told people to be ready for a bigger quake",
