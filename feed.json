@@ -2,6 +2,528 @@
   "updated": "2026-12-22",
   "stories": [
     {
+      "id": "un-caretaker-leader-2026",
+      "number": 335,
+      "headline": "UN council recommends a temporary leader",
+      "badge": "Geopolitics",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n335-un-caretaker-leader-2026-flat.webp",
+      "position": "center 45%",
+      "sources": [
+        {
+          "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General (UN News)",
+          "url": "https://news.un.org/en/story/2026/12/1169042"
+        },
+        {
+          "title": "UN Security Council backs caretaker secretary general after deadlock to pick new leader (BBC, on Yahoo News)",
+          "url": "https://www.yahoo.com/news/world/articles/un-security-council-backs-caretaker-020603419.html"
+        },
+        {
+          "title": "Security Council names Catherine Pollard as UN's interim Secretary General (Business Standard)",
+          "url": "https://www.business-standard.com/amp/world-news/security-council-names-catherine-pollard-as-un-s-interim-secretary-general-126122200063_1.html"
+        },
+        {
+          "title": "The UN Can't Agree on a New Secretary-General. What Happens Now? (The Wire)",
+          "url": "https://m.thewire.in/article/world/the-un-cant-agree-on-a-new-secretary-general-what-happens-now"
+        },
+        {
+          "title": "Security Council fails to break deadlock over next UN secretary-general (Al Jazeera)",
+          "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "The United Nations leader's [[term]] was set to end on December 31, 2026, but powerful countries could not agree on a new leader. A council of 15 UN countries recommends new leaders. After 11 rounds of [[informal]] voting, it could not {{come up with}} a name that all [[key members]] would accept. The process {{dragged on}} from July to December. On December 21, the council [[recommended]] a [[longtime]] UN official as [[caretaker]]. She would {{fill in}} during January and February 2027.",
+          "verbs": [
+            {
+              "display": "come up with",
+              "base": "come up with",
+              "correct": "To think of or find something",
+              "wrong": "To keep something a secret",
+              "correctFirst": true,
+              "why": "My sister always comes up with good names for pets. Our teacher comes up with a new game every Friday. The council could not come up with a name that all key members would accept."
+            },
+            {
+              "display": "dragged on",
+              "base": "drag on",
+              "correct": "To continue for too long",
+              "wrong": "To move at a steady speed",
+              "correctFirst": false,
+              "why": "Our Monday meetings drag on until lunch. Winter drags on for months in my town. The process of choosing a UN leader dragged on from July to December."
+            },
+            {
+              "display": "fill in",
+              "base": "fill in",
+              "correct": "To do someone's job for a short time",
+              "wrong": "To learn the rules of a new job",
+              "correctFirst": true,
+              "why": "I fill in at the front desk when my coworker is sick. A substitute teacher fills in when our teacher is away. A longtime UN official would fill in during January and February 2027."
+            }
+          ]
+        },
+        {
+          "text": "To win, a candidate needs nine votes and no [[veto]] from five key members: the U.S., Russia, China, Britain and France. A candidate from Central America {{pulled ahead}}. She had 10 votes in the December 16 round, [[diplomats]] said. The U.S. and Russia did not {{go along with}} her [[nomination]], news reports said. No one could win, and the [[deadlock]] {{held up}} the decision.",
+          "verbs": [
+            {
+              "display": "pulled ahead",
+              "base": "pull ahead",
+              "correct": "To take first place",
+              "wrong": "To enter a race late",
+              "correctFirst": false,
+              "why": "Our team often pulls ahead in the last ten minutes. The faster runner pulls ahead near the end of the race. A candidate from Central America pulled ahead in the voting."
+            },
+            {
+              "display": "go along with",
+              "base": "go along with",
+              "correct": "To agree to or accept something",
+              "wrong": "To know the reason for something",
+              "correctFirst": true,
+              "why": "My husband usually goes along with my vacation plans. The kids go along with the new rules at home. Two key members of the council did not go along with her nomination."
+            },
+            {
+              "display": "held up",
+              "base": "hold up",
+              "correct": "To make something happen later",
+              "wrong": "To make something less important",
+              "correctFirst": false,
+              "why": "Bad weather often holds up flights in the winter. Missing papers hold up the sale of a house. The deadlock held up the final decision about the next UN leader."
+            }
+          ]
+        },
+        {
+          "text": "The official, from South America, joined the UN in 1989. She {{moved up}} to a [[senior]] management job. As caretaker, she would {{take on}} the [[full powers]] and [[duties]] of the UN leader. But she was expected to {{hold off on}} major new projects during the search for a [[permanent]] leader. The council said she could not be [[considered]] for that job.",
+          "verbs": [
+            {
+              "display": "moved up",
+              "base": "move up",
+              "correct": "To get a better position at work",
+              "wrong": "To return after a long break",
+              "correctFirst": true,
+              "why": "Good workers move up quickly at this company. Few people move up without good training. The official joined the UN in 1989 and moved up over the years."
+            },
+            {
+              "display": "take on",
+              "base": "take on",
+              "correct": "To accept work or responsibility",
+              "wrong": "To share work with other people",
+              "correctFirst": false,
+              "why": "He takes on extra work in December. New parents take on a lot of responsibility. The caretaker would take on the full powers and duties of the UN leader."
+            },
+            {
+              "display": "hold off on",
+              "base": "hold off on",
+              "correct": "To wait before starting something",
+              "wrong": "To get advice about something",
+              "correctFirst": true,
+              "why": "We hold off on big purchases until payday. My parents hold off on dinner until everyone gets home. The caretaker was expected to hold off on major new projects."
+            }
+          ]
+        },
+        {
+          "text": "An [[assembly]] of all 193 UN countries has the [[final say]]. By December 2026, it had never {{turned down}} a person the council recommended. Before 2026, the UN last needed a [[temporary]] leader in 1961, after its leader died in a [[plane crash]]. A diplomat from Myanmar finished that leader's term and {{stayed on}} as the permanent leader. In 2025, the assembly [[encouraged]] countries to nominate women, because no woman had ever held the job. Some Central and South American countries {{spoke up}} and said it was their region's turn to lead.",
+          "verbs": [
+            {
+              "display": "turned down",
+              "base": "turn down",
+              "correct": "To say no to someone or something",
+              "wrong": "To ask someone difficult questions",
+              "correctFirst": false,
+              "why": "She turns down every job that is far from home. Banks turn down people who have too much debt. The assembly had never turned down a person the council recommended."
+            },
+            {
+              "display": "stayed on",
+              "base": "stay on",
+              "correct": "To continue in a job",
+              "wrong": "To work without pay",
+              "correctFirst": true,
+              "why": "Some summer workers stay on until December. The coach stays on when the team has a good year. The diplomat from Myanmar stayed on as the permanent leader of the UN."
+            },
+            {
+              "display": "spoke up",
+              "base": "speak up",
+              "correct": "To say your opinion openly",
+              "wrong": "To write an official letter",
+              "correctFirst": false,
+              "why": "My brother speaks up when something is unfair. Good students speak up when they disagree with the teacher. Some Central and South American countries spoke up and said it was their region's turn to lead."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Come up with",
+          "def": "To think of or find something",
+          "ipa": "/kʌm ʌp wɪð/",
+          "ex": [
+            "We need to come up with a plan for Saturday.",
+            "He came up with a great title for his book.",
+            "I couldn't come up with a good answer."
+          ]
+        },
+        {
+          "verb": "Drag on",
+          "def": "To continue for too long",
+          "ipa": "/dræɡ ɑn/",
+          "ex": [
+            "The movie dragged on for three hours.",
+            "His speech dragged on, and people started to leave.",
+            "I hope this court case doesn't drag on."
+          ]
+        },
+        {
+          "verb": "Fill in",
+          "def": "To do someone's job for a short time",
+          "ipa": "/fɪl ɪn/",
+          "ex": [
+            "Can you fill in for me on Friday?",
+            "She filled in as manager while her boss was on vacation.",
+            "Our usual driver is sick, so his brother is filling in."
+          ]
+        },
+        {
+          "verb": "Pull ahead",
+          "def": "To take first place",
+          "ipa": "/pʊl əˈhɛd/",
+          "ex": [
+            "The red car pulled ahead on the last turn.",
+            "She pulled ahead in the race for mayor.",
+            "Our team pulled ahead with two quick goals."
+          ]
+        },
+        {
+          "verb": "Go along with",
+          "def": "To agree to or accept something",
+          "ipa": "/ɡoʊ əˈlɔŋ wɪð/",
+          "ex": [
+            "I didn't love the idea, but I went along with it.",
+            "Her boss went along with the new schedule.",
+            "Dad will never go along with that plan."
+          ]
+        },
+        {
+          "verb": "Hold up",
+          "def": "To make something happen later",
+          "ipa": "/hoʊld ʌp/",
+          "ex": [
+            "An accident held up our trip for an hour.",
+            "The rain held up work on the new roof.",
+            "I don't want to hold up the meeting, so please start without me."
+          ]
+        },
+        {
+          "verb": "Move up",
+          "def": "To get a better position at work",
+          "ipa": "/muv ʌp/",
+          "ex": [
+            "He started as a cook and moved up to head chef.",
+            "It is hard to move up in a small company.",
+            "She moved up from assistant to director in five years."
+          ]
+        },
+        {
+          "verb": "Take on",
+          "def": "To accept work or responsibility",
+          "ipa": "/teɪk ɑn/",
+          "ex": [
+            "I can't take on another project this month.",
+            "She took on more duties when her coworker quit.",
+            "He took on the job of planning the wedding."
+          ]
+        },
+        {
+          "verb": "Hold off on",
+          "def": "To wait before starting something",
+          "ipa": "/hoʊld ɔf ɑn/",
+          "ex": [
+            "Let's hold off on buying a car until spring.",
+            "They held off on the announcement until Monday.",
+            "The doctor told me to hold off on exercise for a week."
+          ]
+        },
+        {
+          "verb": "Turn down",
+          "def": "To say no to someone or something",
+          "ipa": "/tɝn daʊn/",
+          "ex": [
+            "He turned down the job because the pay was low.",
+            "I invited her to dinner, but she turned me down.",
+            "The school turned down his application."
+          ]
+        },
+        {
+          "verb": "Stay on",
+          "def": "To continue in a job",
+          "ipa": "/steɪ ɑn/",
+          "ex": [
+            "Her boss asked her to stay on for another year.",
+            "He stayed on as coach after the season ended.",
+            "Most of the workers stayed on when the company was sold."
+          ]
+        },
+        {
+          "verb": "Speak up",
+          "def": "To say your opinion openly",
+          "ipa": "/spik ʌp/",
+          "ex": [
+            "If you don't like the plan, please speak up.",
+            "She spoke up at the meeting about the low pay.",
+            "Nobody spoke up, so the boss thought everyone agreed."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "term",
+          "def": "The fixed period of time that someone holds a job",
+          "ipa": "/tɝm/",
+          "ex": [
+            "The mayor's term is four years.",
+            "She is in her second term as governor.",
+            "His term as club president ends in June."
+          ]
+        },
+        {
+          "word": "informal",
+          "def": "Not official",
+          "ipa": "/ɪnˈfɔrməl/",
+          "ex": [
+            "We had an informal meeting over coffee.",
+            "They made an informal agreement and signed nothing.",
+            "The teacher did an informal survey of the class."
+          ]
+        },
+        {
+          "word": "key members",
+          "def": "The most important people or countries in a group",
+          "ipa": "/ki ˈmɛmbərz/",
+          "ex": [
+            "Two key members of the band live in Chicago.",
+            "The key members of the team met on Monday.",
+            "The club lost three key members last year."
+          ]
+        },
+        {
+          "word": "recommended",
+          "def": "Said that someone or something was a good choice",
+          "ipa": "/ˌrɛkəˈmɛndɪd/",
+          "ex": [
+            "My old boss recommended me for the job.",
+            "The waiter recommended the fish.",
+            "A friend recommended this dentist."
+          ]
+        },
+        {
+          "word": "caretaker",
+          "def": "A person who does a job until a permanent person is chosen",
+          "ipa": "/ˈkɛrˌteɪkər/",
+          "ex": [
+            "The company had a caretaker president for six months.",
+            "He was only a caretaker, so he made no big changes.",
+            "She was the caretaker of the club until the next election."
+          ]
+        },
+        {
+          "word": "longtime",
+          "def": "Having had a job, a role or a relationship for many years",
+          "ipa": "/ˈlɔŋˌtaɪm/",
+          "ex": [
+            "She is a longtime customer of this bakery.",
+            "He married his longtime girlfriend.",
+            "My neighbor is a longtime teacher at the high school."
+          ]
+        },
+        {
+          "word": "veto",
+          "def": "An official \"no\" that stops a decision",
+          "ipa": "/ˈvitoʊ/",
+          "ex": [
+            "The governor used a veto to stop the new law.",
+            "The president's veto surprised many people.",
+            "One veto was enough to end the plan."
+          ]
+        },
+        {
+          "word": "diplomats",
+          "def": "Officials who represent their country in other places",
+          "ipa": "/ˈdɪpləˌmæts/",
+          "ex": [
+            "Diplomats from ten countries came to the dinner.",
+            "Her parents were diplomats, so she grew up in many countries.",
+            "The diplomats talked about trade all day."
+          ]
+        },
+        {
+          "word": "nomination",
+          "def": "The official act of naming someone for a job or prize",
+          "ipa": "/ˌnɑməˈneɪʃən/",
+          "ex": [
+            "She was happy about her nomination for best actress.",
+            "His nomination for judge surprised everyone.",
+            "The club accepted her nomination for president."
+          ]
+        },
+        {
+          "word": "deadlock",
+          "def": "A situation in which people can't agree and nothing moves forward",
+          "ipa": "/ˈdɛdˌlɑk/",
+          "ex": [
+            "The workers and the company reached a deadlock over pay.",
+            "A long talk finally ended the deadlock.",
+            "The jury was in a deadlock after three days."
+          ]
+        },
+        {
+          "word": "senior",
+          "def": "High in rank or position",
+          "ipa": "/ˈsinjər/",
+          "ex": [
+            "She is a senior manager at the bank.",
+            "Only senior officers can enter this room.",
+            "He spoke with a senior member of the staff."
+          ]
+        },
+        {
+          "word": "full powers",
+          "def": "All the official rights that come with a job",
+          "ipa": "/fʊl ˈpaʊərz/",
+          "ex": [
+            "The new director has full powers to hire and fire people.",
+            "The judge used her full powers in the case.",
+            "The vice president had full powers while the president was in the hospital."
+          ]
+        },
+        {
+          "word": "duties",
+          "def": "Things that a person must do as part of a job",
+          "ipa": "/ˈdutiz/",
+          "ex": [
+            "Her duties include answering the phone.",
+            "He finished his duties and went home.",
+            "A nurse has many duties during the night."
+          ]
+        },
+        {
+          "word": "permanent",
+          "def": "Meant to last for a long time or forever",
+          "ipa": "/ˈpɝmənənt/",
+          "ex": [
+            "After a year of short jobs, she found a permanent one.",
+            "This is my permanent address.",
+            "The injury caused permanent damage to his knee."
+          ]
+        },
+        {
+          "word": "considered",
+          "def": "Treated as a possible choice",
+          "ipa": "/kənˈsɪdərd/",
+          "ex": [
+            "He was considered for the lead role in the play.",
+            "We considered three houses before we bought one.",
+            "She was not considered for the job because she applied late."
+          ]
+        },
+        {
+          "word": "assembly",
+          "def": "A large group of people who meet to make decisions",
+          "ipa": "/əˈsɛmbli/",
+          "ex": [
+            "The student assembly voted for a longer lunch break.",
+            "The state assembly passed a new law.",
+            "Each town sends one person to the assembly."
+          ]
+        },
+        {
+          "word": "final say",
+          "def": "The right to make the last decision",
+          "ipa": "/ˈfaɪnəl seɪ/",
+          "ex": [
+            "My mother has the final say on vacation plans.",
+            "The coach has the final say about who plays.",
+            "We can suggest colors, but the owner has the final say."
+          ]
+        },
+        {
+          "word": "temporary",
+          "def": "Lasting for only a limited time",
+          "ipa": "/ˈtɛmpəˌrɛri/",
+          "ex": [
+            "He found a temporary job for the summer.",
+            "This apartment is temporary while we look for a house.",
+            "The school used a temporary classroom during the repairs."
+          ]
+        },
+        {
+          "word": "plane crash",
+          "def": "An accident in which a plane hits the ground or water",
+          "ipa": "/pleɪn kræʃ/",
+          "ex": [
+            "Everyone on board survived the plane crash.",
+            "The museum has a room about a famous plane crash.",
+            "Experts studied the cause of the plane crash."
+          ]
+        },
+        {
+          "word": "encouraged",
+          "def": "Told someone that doing something was a good idea",
+          "ipa": "/ɪnˈkɝɪdʒd/",
+          "ex": [
+            "My teacher encouraged me to study music.",
+            "Her friends encouraged her to apply for the job.",
+            "The doctor encouraged him to walk every day."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "Powerful countries could not agree on the next head of the United Nations. So a council recommended an experienced official to do the job for two months while the search continued.",
+          "a": true,
+          "why": "The process dragged on for months without a winner. The council wanted a longtime official to fill in until the end of February 2027."
+        },
+        {
+          "s": "The council wanted a short-term leader because the head of the UN had suddenly quit. The new person was expected to begin large projects and then compete for the permanent position.",
+          "a": false,
+          "why": "Close, but the old leader's term was ending as planned. The caretaker was expected to hold off on major projects and could not be considered for the permanent job."
+        },
+        {
+          "s": "Leaders from many nations met at the UN to talk about the rising price of food. They promised to send more money to poor farmers and to meet again about world hunger in the spring.",
+          "a": false,
+          "why": "This story is about choosing a leader for the UN. It does not describe a meeting about food prices."
+        }
+      ],
+      "tf": [
+        {
+          "s": "Powerful countries could not agree on a new UN leader after months of voting.",
+          "a": true,
+          "why": "The council could not come up with a name that all its key members would accept."
+        },
+        {
+          "s": "The caretaker was also a candidate for the permanent job.",
+          "a": false,
+          "why": "The council decided that she could not be considered for the permanent job. She would only fill in for two months."
+        },
+        {
+          "s": "The caretaker was expected to hold off on major new projects.",
+          "a": true,
+          "why": "She would have the full powers of the UN leader, but countries were looking for a permanent leader at the same time."
+        },
+        {
+          "s": "All five key members of the council went along with the same candidate.",
+          "a": false,
+          "why": "The U.S. and Russia did not go along with the candidate who had the most votes."
+        },
+        {
+          "s": "The full assembly had often turned down the council's choices.",
+          "a": false,
+          "why": "The assembly has the final say, but by December 2026 it had never turned down a person the council recommended."
+        },
+        {
+          "s": "The caretaker had many years of experience at the UN.",
+          "a": true,
+          "why": "She joined the UN in 1989 and moved up to a senior position."
+        }
+      ]
+    },
+    {
       "id": "eu-tiktok-fine-2026",
       "number": 334,
       "headline": "Europe fines TikTok $2 billion over addictive design",
