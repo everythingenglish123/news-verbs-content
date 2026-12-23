@@ -2,6 +2,522 @@
   "updated": "2026-12-23",
   "stories": [
     {
+      "id": "vietnam-rice-salt-water-2026",
+      "number": 339,
+      "headline": "Salt water threatens Vietnam's rice harvest",
+      "badge": "Money",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n339-vietnam-rice-salt-water-2026-flat.webp",
+      "position": "center 25%",
+      "sources": [
+        {
+          "title": "Vietnam's Mekong Delta rice crop threatened by El Nino and energy crisis (Nikkei Asia)",
+          "url": "https://asia.nikkei.com/spotlight/big-in-asia/vietnam-s-mekong-delta-rice-crop-threatened-by-el-nino-and-energy-crisis"
+        },
+        {
+          "title": "85,800 hectares of Mekong Delta rice at risk as El Nino may surpass historic record (Tuoi Tre News)",
+          "url": "https://news.tuoitre.vn/85800-hectares-of-mekong-delta-rice-at-risk-as-el-nino-may-surpass-historic-record-103261009213549613.htm"
+        },
+        {
+          "title": "Very strong El Nino to bring early saltwater intrusion to southern Vietnam from December (Tuoi Tre News)",
+          "url": "https://news.tuoitre.vn/very-strong-el-nino-to-bring-early-saltwater-intrusion-to-southern-vietnam-from-december-103261017210945064.htm"
+        },
+        {
+          "title": "Mekong Delta faces rising drought, saltwater intrusion risks (SGGP English Edition)",
+          "url": "https://en.sggp.org.vn/mekong-delta-faces-rising-drought-saltwater-intrusion-risks-post131397.html"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "In December 2026, a 54-year-old rice farmer in southern Vietnam was worried about his [[harvest]]. The heavy rain had {{let up}} weeks early. That left less [[fresh water]] in the [[river delta]] where he lives, so [[salt water]] from the sea could move into the fields. Salt water makes rice plants {{dry out}} like [[straw]]. In January 2016, during a [[drought]], he {{ended up with}} only a couple of bags of rice.",
+          "verbs": [
+            {
+              "display": "let up",
+              "base": "let up",
+              "correct": "To become weaker or stop",
+              "wrong": "To change direction",
+              "correctFirst": true,
+              "why": "The snow usually lets up before noon. When the wind lets up, the children play outside. In southern Vietnam, the heavy rain had let up weeks early."
+            },
+            {
+              "display": "dry out",
+              "base": "dry out",
+              "correct": "To lose the water inside",
+              "wrong": "To bend and break easily",
+              "correctFirst": false,
+              "why": "Bread dries out when you leave it on the table. My skin dries out in cold weather. Salt water makes rice plants dry out like straw."
+            },
+            {
+              "display": "ended up with",
+              "base": "end up with",
+              "correct": "To have something as the final result",
+              "wrong": "To sell something for a low price",
+              "correctFirst": true,
+              "why": "I often end up with too much food after a party. He never plans his spending, so he ends up with no money. In January 2016, the farmer ended up with only a couple of bags of rice."
+            }
+          ]
+        },
+        {
+          "text": "In October 2026, the government warned that salt water could move 6 to 12 miles farther [[inland]] than normal. It said about 212,000 [[acres]] of rice were [[at risk]]. U.S. researchers said dams up the river in China had used much of their water to make electricity. While the dams were {{filling up}} again, less water reached Vietnam. Farmers there {{went through}} a similar [[crisis]] in 2015 and 2016, which ruined about 395,000 acres of [[crops]]. Later, many farmers in one area {{walked away from}} farming, a farm supply store owner said.",
+          "verbs": [
+            {
+              "display": "filling up",
+              "base": "fill up",
+              "correct": "To become full of water",
+              "wrong": "To close for repairs",
+              "correctFirst": false,
+              "why": "The bathtub fills up in ten minutes. The lake fills up with rain every spring. While dams in China were filling up again, less water reached Vietnam."
+            },
+            {
+              "display": "went through",
+              "base": "go through",
+              "correct": "To experience something difficult",
+              "wrong": "To predict a serious problem",
+              "correctFirst": true,
+              "why": "Many families go through hard times after a job loss. New parents go through months of bad sleep. Farmers in Vietnam went through a similar crisis in 2015 and 2016."
+            },
+            {
+              "display": "walked away from",
+              "base": "walk away from",
+              "correct": "To leave something and not return",
+              "wrong": "To need help with something",
+              "correctFirst": false,
+              "why": "Some teachers walk away from their jobs after one hard year. She walks away from any business that loses money. After the crisis, many farmers in one area walked away from farming."
+            }
+          ]
+        },
+        {
+          "text": "Vietnam has built many gates since 2016 to {{keep salt water out}} of its [[canals]]. But farmers pump canal water onto their fields. With the gates closed and little rain, the farmer worried that pumping would {{use up}} the fresh water. The government told local officials to {{set aside}} fresh water in ponds. It [[urged]] farmers without enough fresh water to {{sit out}} the dry-season planting.",
+          "verbs": [
+            {
+              "display": "keep salt water out",
+              "base": "keep out",
+              "correct": "To stop something from entering",
+              "wrong": "To pump something to a new place",
+              "correctFirst": true,
+              "why": "Thick curtains keep the cold air out. A good fence keeps deer out of the garden. Vietnam has built many gates to keep salt water out of its canals."
+            },
+            {
+              "display": "use up",
+              "base": "use up",
+              "correct": "To finish all of something",
+              "wrong": "To add salt to something",
+              "correctFirst": false,
+              "why": "My kids use up all the hot water every morning. Long video calls use up my phone battery. The farmer worried that pumping would use up the fresh water in the canals."
+            },
+            {
+              "display": "set aside",
+              "base": "set aside",
+              "correct": "To save something for later use",
+              "wrong": "To clean something before using it",
+              "correctFirst": true,
+              "why": "I set aside some money every month for a new car. She sets aside a piece of cake for her son. The government told local officials to set aside fresh water in ponds."
+            },
+            {
+              "display": "sit out",
+              "base": "sit out",
+              "correct": "To skip an activity or a season",
+              "wrong": "To borrow money for something",
+              "correctFirst": false,
+              "why": "Hurt players sit out the next game. He sits out the last dance because his feet hurt. The government urged farmers without enough fresh water to sit out the dry-season planting."
+            }
+          ]
+        },
+        {
+          "text": "Vietnam is the world's second-largest rice [[exporter]]. Its rice sales abroad {{brought in}} about $3.7 billion in the first 11 months of 2026. The United Nations food agency said Vietnam's [[food supply]] was not at risk. World rice prices were high. Economists said farmers often {{miss out on}} higher prices because [[traders]] [[set the price]]. Many {{get by}} on small [[profits]]. The farmer had not decided whether to plant again.",
+          "verbs": [
+            {
+              "display": "brought in",
+              "base": "bring in",
+              "correct": "To earn an amount of money",
+              "wrong": "To save an amount of money",
+              "correctFirst": true,
+              "why": "Her small bakery brings in $900 a day. The school fair brings in a lot of money every spring. Vietnam's rice sales abroad brought in about $3.7 billion in 11 months."
+            },
+            {
+              "display": "miss out on",
+              "base": "miss out on",
+              "correct": "To not get something good",
+              "wrong": "To learn late about something",
+              "correctFirst": false,
+              "why": "People who arrive late miss out on the best seats. Shoppers without the app miss out on the lowest prices. Farmers in Vietnam often miss out on higher rice prices."
+            },
+            {
+              "display": "get by",
+              "base": "get by",
+              "correct": "To have just enough money to live",
+              "wrong": "To pay a high tax every year",
+              "correctFirst": true,
+              "why": "My cousin gets by on a small income. Many students get by with part-time jobs. Many rice farmers in Vietnam get by on small profits."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Let up",
+          "def": "To become weaker or stop",
+          "ipa": "/lɛt ʌp/",
+          "ex": [
+            "We waited in the car until the rain let up.",
+            "The storm didn't let up all night.",
+            "If the snow lets up, we can walk home."
+          ]
+        },
+        {
+          "verb": "Dry out",
+          "def": "To lose the water inside",
+          "ipa": "/draɪ aʊt/",
+          "ex": [
+            "Cover the cake so it doesn't dry out.",
+            "The soil dried out after two hot weeks.",
+            "Your hair can dry out if you wash it too often."
+          ]
+        },
+        {
+          "verb": "End up with",
+          "def": "To have something as the final result",
+          "ipa": "/ɛnd ʌp wɪð/",
+          "ex": [
+            "We bought two tables and ended up with too much furniture.",
+            "She fell on the ice and ended up with a broken arm.",
+            "If you add more water, you will end up with thin soup."
+          ]
+        },
+        {
+          "verb": "Fill up",
+          "def": "To become full of water",
+          "ipa": "/fɪl ʌp/",
+          "ex": [
+            "The sink filled up with water.",
+            "The swimming pool took two days to fill up.",
+            "The bucket fills up when the roof leaks."
+          ]
+        },
+        {
+          "verb": "Go through",
+          "def": "To experience something difficult",
+          "ipa": "/ɡoʊ θru/",
+          "ex": [
+            "She went through a hard divorce last year.",
+            "Nobody should go through an illness alone.",
+            "Our company went through a bad year, but we kept our jobs."
+          ]
+        },
+        {
+          "verb": "Walk away from",
+          "def": "To leave something and not return",
+          "ipa": "/wɔk əˈweɪ frʌm/",
+          "ex": [
+            "He walked away from his career in law and became a cook.",
+            "She walked away from a bad relationship.",
+            "After ten years, they walked away from the family business."
+          ]
+        },
+        {
+          "verb": "Keep out",
+          "def": "To stop something from entering",
+          "ipa": "/kip aʊt/",
+          "ex": [
+            "These boots keep water out.",
+            "We closed the windows to keep the smoke out.",
+            "The screen on the door keeps out insects."
+          ]
+        },
+        {
+          "verb": "Use up",
+          "def": "To finish all of something",
+          "ipa": "/juz ʌp/",
+          "ex": [
+            "Who used up all the milk?",
+            "We used up the paint before the wall was finished.",
+            "Use up the old bread before you open a new bag."
+          ]
+        },
+        {
+          "verb": "Set aside",
+          "def": "To save something for later use",
+          "ipa": "/sɛt əˈsaɪd/",
+          "ex": [
+            "We set aside $50 a week for our vacation.",
+            "Set aside half of the cheese for the top of the pizza.",
+            "He set aside some wood for the winter."
+          ]
+        },
+        {
+          "verb": "Sit out",
+          "def": "To skip an activity or a season",
+          "ipa": "/sɪt aʊt/",
+          "ex": [
+            "She had a cold, so she sat out the race.",
+            "I don't know this card game, so I'll sit out this round.",
+            "Our best player sat out the whole season."
+          ]
+        },
+        {
+          "verb": "Bring in",
+          "def": "To earn an amount of money",
+          "ipa": "/brɪŋ ɪn/",
+          "ex": [
+            "The concert brought in $10,000 for the hospital.",
+            "His second job brings in $400 a month.",
+            "The new product brought in more money than we expected."
+          ]
+        },
+        {
+          "verb": "Miss out on",
+          "def": "To not get something good",
+          "ipa": "/mɪs aʊt ɑn/",
+          "ex": [
+            "I got sick and missed out on the trip.",
+            "Don't miss out on this great sale.",
+            "He applied late and missed out on the job."
+          ]
+        },
+        {
+          "verb": "Get by",
+          "def": "To have just enough money to live",
+          "ipa": "/ɡɛt baɪ/",
+          "ex": [
+            "It is hard to get by on one salary in this city.",
+            "When I was a student, I got by on $200 a week.",
+            "They get by, but they can't save any money."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "harvest",
+          "def": "The crops that are collected from a field, or the time of collecting them",
+          "ipa": "/ˈhɑrvəst/",
+          "ex": [
+            "The apple harvest was very good last fall.",
+            "The whole family helps with the corn harvest.",
+            "Too much rain can hurt the potato harvest."
+          ]
+        },
+        {
+          "word": "fresh water",
+          "def": "Water without salt, such as water in rivers and most lakes",
+          "ipa": "/frɛʃ ˈwɔtər/",
+          "ex": [
+            "These fish live only in fresh water.",
+            "The island has very little fresh water.",
+            "The river gives the town fresh water."
+          ]
+        },
+        {
+          "word": "river delta",
+          "def": "Low, flat land where a river divides before it meets the sea",
+          "ipa": "/ˈrɪvər ˈdɛltə/",
+          "ex": [
+            "Many birds live in the river delta.",
+            "The soil in a river delta is good for farming.",
+            "We took a boat trip through the river delta."
+          ]
+        },
+        {
+          "word": "salt water",
+          "def": "Water with salt in it, such as water from the sea",
+          "ipa": "/sɔlt ˈwɔtər/",
+          "ex": [
+            "Salt water can damage a car.",
+            "You can't drink salt water.",
+            "Sharks usually live in salt water."
+          ]
+        },
+        {
+          "word": "straw",
+          "def": "Dry stems of plants such as wheat or rice",
+          "ipa": "/strɔ/",
+          "ex": [
+            "The horses sleep on straw.",
+            "The farmer put clean straw in the barn.",
+            "My grandmother wore a hat made of straw."
+          ]
+        },
+        {
+          "word": "drought",
+          "def": "A long time with little or no rain",
+          "ipa": "/draʊt/",
+          "ex": [
+            "The lake became very small during the drought.",
+            "People could not water their lawns because of the drought.",
+            "The drought lasted for two years."
+          ]
+        },
+        {
+          "word": "inland",
+          "def": "Away from the sea",
+          "ipa": "/ˈɪnlənd/",
+          "ex": [
+            "We drove inland to see the mountains.",
+            "The storm moved inland and became weaker.",
+            "Homes cost less when you go farther inland."
+          ]
+        },
+        {
+          "word": "acres",
+          "def": "Units for measuring land (one is about 4,000 square meters)",
+          "ipa": "/ˈeɪkərz/",
+          "ex": [
+            "Their farm has 50 acres of land.",
+            "The park covers 800 acres.",
+            "The fire burned hundreds of acres of forest."
+          ]
+        },
+        {
+          "word": "at risk",
+          "def": "In danger of harm or loss",
+          "ipa": "/æt rɪsk/",
+          "ex": [
+            "Old bridges are at risk during a flood.",
+            "The company lost money, and many jobs were at risk.",
+            "Smoking puts your health at risk."
+          ]
+        },
+        {
+          "word": "crisis",
+          "def": "A time of great difficulty or danger",
+          "ipa": "/ˈkraɪsɪs/",
+          "ex": [
+            "The hospital had a plan for a crisis.",
+            "Many people lost their homes in the housing crisis.",
+            "Good leaders stay calm in a crisis."
+          ]
+        },
+        {
+          "word": "crops",
+          "def": "Plants that farmers grow in large amounts, usually for food",
+          "ipa": "/krɑps/",
+          "ex": [
+            "Corn and wheat are important crops in Kansas.",
+            "The farmer waters his crops early in the morning.",
+            "Insects ate most of the crops."
+          ]
+        },
+        {
+          "word": "canals",
+          "def": "Long, narrow waterways that people dig for boats or for farming",
+          "ipa": "/kəˈnælz/",
+          "ex": [
+            "Small boats carry fruit along the canals.",
+            "The city is famous for its canals.",
+            "The canals bring water to the fields."
+          ]
+        },
+        {
+          "word": "urged",
+          "def": "Strongly asked someone to do something",
+          "ipa": "/ɜrdʒd/",
+          "ex": [
+            "The mayor urged people to stay home during the storm.",
+            "My parents urged me to finish college.",
+            "Doctors urged him to stop smoking."
+          ]
+        },
+        {
+          "word": "exporter",
+          "def": "A country or company that sells goods to other countries",
+          "ipa": "/ɪkˈspɔrtər/",
+          "ex": [
+            "Brazil is a big exporter of coffee.",
+            "The company is an exporter of car parts.",
+            "Norway is a major exporter of fish."
+          ]
+        },
+        {
+          "word": "food supply",
+          "def": "The food that is available for people to eat",
+          "ipa": "/fud səˈplaɪ/",
+          "ex": [
+            "The snow cut the town's food supply for a week.",
+            "Bees are important for our food supply.",
+            "The camp had a food supply for ten days."
+          ]
+        },
+        {
+          "word": "traders",
+          "def": "People who buy and sell goods to make money",
+          "ipa": "/ˈtreɪdərz/",
+          "ex": [
+            "Coffee traders visit the farms every fall.",
+            "The traders sell fish at the morning market.",
+            "Gold traders watch prices all day."
+          ]
+        },
+        {
+          "word": "set the price",
+          "def": "Decide how much something will cost",
+          "ipa": "/sɛt ðə praɪs/",
+          "ex": [
+            "The owner of the shop can set the price of each shirt.",
+            "We talked to an expert before we set the price of our house.",
+            "Artists often set the price for their own work."
+          ]
+        },
+        {
+          "word": "profits",
+          "def": "Money that a business keeps after paying its costs",
+          "ipa": "/ˈprɑfɪts/",
+          "ex": [
+            "The company's profits were higher in the spring.",
+            "They used their profits to open a second store.",
+            "Rising rents made the restaurant's profits smaller."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "Salt water threatened a large area of rice in southern Vietnam after the rain ended early. Farmers there could lose crops and income in a country that sells a lot of rice abroad.",
+          "a": true,
+          "why": "The rain let up early, and less river water reached the delta. Many farmers get by on small profits, so a bad harvest would hurt them."
+        },
+        {
+          "s": "Rice farmers in southern Vietnam were getting richer because world prices were high. Officials wanted them to plant extra fields so that the country would have enough to eat.",
+          "a": false,
+          "why": "Close, but farmers often miss out on higher prices. Officials urged farmers without enough fresh water to sit out the dry season, not to plant more."
+        },
+        {
+          "s": "Heavy floods destroyed thousands of homes near the coast of Vietnam in the fall. Families moved to schools and waited for boats to bring them clean clothes and warm blankets.",
+          "a": false,
+          "why": "This story is about too little river water and too much salt water. It does not describe a flood that destroyed homes."
+        }
+      ],
+      "tf": [
+        {
+          "s": "Salt water from the sea can ruin rice plants in the fields.",
+          "a": true,
+          "why": "Salt water makes the plants dry out like straw. The farmer had almost no rice to collect in January 2016."
+        },
+        {
+          "s": "Heavy rain in southern Vietnam lasted longer than normal in 2026.",
+          "a": false,
+          "why": "The heavy rain let up weeks earlier than normal. That left less fresh water in the delta."
+        },
+        {
+          "s": "The government urged some farmers to sit out the dry season.",
+          "a": true,
+          "why": "Farmers without enough fresh water could lose their rice, so officials did not want them to plant during that season."
+        },
+        {
+          "s": "Vietnam's farmers had never faced a salt water crisis before 2026.",
+          "a": false,
+          "why": "They went through a similar crisis in 2015 and 2016. It ruined a large area of crops."
+        },
+        {
+          "s": "Rice farmers in Vietnam usually choose the price of their own rice.",
+          "a": false,
+          "why": "Traders set the price. That is why farmers often miss out on higher prices."
+        },
+        {
+          "s": "Vietnam built gates to protect its canals from salt water.",
+          "a": true,
+          "why": "The gates keep salt water out. But when the gates are closed, pumping can use up the fresh water in the canals."
+        }
+      ]
+    },
+    {
       "id": "clint-eastwood-dies-2026",
       "number": 338,
       "headline": "Clint Eastwood, actor and director, dies at 96",
