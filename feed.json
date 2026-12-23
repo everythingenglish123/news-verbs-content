@@ -2,6 +2,504 @@
   "updated": "2026-12-23",
   "stories": [
     {
+      "id": "clint-eastwood-dies-2026",
+      "number": 338,
+      "headline": "Clint Eastwood, actor and director, dies at 96",
+      "badge": "World",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n338-clint-eastwood-dies-2026-flat.webp",
+      "position": "center 55%",
+      "sources": [
+        {
+          "title": "Clint Eastwood, Oscar-winning icon of cinema, dies at age 96 (CBS News)",
+          "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/"
+        },
+        {
+          "title": "Clint Eastwood, legendary actor and director, dies at 96 (ABC7 Los Angeles)",
+          "url": "https://abc7.com/story/clint-eastwood-oscar-winning-actor-director-dies-96/20189344/"
+        },
+        {
+          "title": "Clint Eastwood Dead: 'Dirty Harry' Actor, 'Unforgiven' Director (Variety)",
+          "url": "https://variety.com/2026/film/news/clint-eastwood-dead-dirty-harry-oscar-winning-director-1236983344/"
+        },
+        {
+          "title": "Clint Eastwood, Oscar-Winning Actor and Director, Dead at 96 (Rolling Stone)",
+          "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/clint-eastwood-dead-obituary-1234810421/"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Clint Eastwood, the American actor and director, {{passed away}} on December 22, 2026, at 96. A family [[spokesperson]] said he died of [[natural causes]] at his [[ranch]] in California. As a child in the 1930s, Eastwood {{moved around}} a lot because his father needed work. As a young man, he was a [[lifeguard]] and a [[lumberjack]]. During his Army service, a small plane carrying him {{went down}} in the Pacific Ocean. He [[survived]] and swam three miles to [[shore]].",
+          "verbs": [
+            {
+              "display": "passed away",
+              "base": "pass away",
+              "correct": "To die, said in a gentle way",
+              "wrong": "To stop working because of age",
+              "correctFirst": true,
+              "why": "The whole family is sad when a grandparent passes away. Many people plant a tree when a pet passes away. Clint Eastwood passed away on December 22, 2026, at age 96."
+            },
+            {
+              "display": "moved around",
+              "base": "move around",
+              "correct": "To live in one place and then another",
+              "wrong": "To stay for free with friends or family",
+              "correctFirst": false,
+              "why": "Army families move around a lot. Some teachers move around for years before they buy a house. As a child, Eastwood moved around a lot because his father needed work."
+            },
+            {
+              "display": "went down",
+              "base": "go down",
+              "correct": "To fall from the sky and crash",
+              "wrong": "To get lost during a bad storm",
+              "correctFirst": true,
+              "why": "When a plane goes down, rescue teams search the area. Small planes sometimes go down in bad weather. A small plane carrying Eastwood went down in the Pacific Ocean."
+            }
+          ]
+        },
+        {
+          "text": "After the Army, Eastwood {{signed up for}} acting classes. For years, he got only small movie [[roles]], but he {{kept at}} it. Starting in 1959, he played a cowboy in the TV [[Western]] \"Rawhide.\" On a break from the show, he starred in a Western in Europe and earned only $15,000. That film and its two [[sequels]] {{caught on}}, and he became an international star. In 1971, he played a tough San Francisco police officer in the hit movie \"Dirty Harry.\"",
+          "verbs": [
+            {
+              "display": "signed up for",
+              "base": "sign up for",
+              "correct": "To join a class or an activity",
+              "wrong": "To visit a class or an activity once",
+              "correctFirst": false,
+              "why": "Many parents sign up for swimming lessons with their kids. My neighbor signs up for a cooking class every winter. After the Army, Eastwood signed up for acting classes."
+            },
+            {
+              "display": "kept at",
+              "base": "keep at",
+              "correct": "To continue trying to do something hard",
+              "wrong": "To find an easier way to do something",
+              "correctFirst": true,
+              "why": "Learning the piano is hard, but she keeps at it. The math is difficult, but good students keep at it. Eastwood got only small movie roles for years, but he kept at it."
+            },
+            {
+              "display": "caught on",
+              "base": "catch on",
+              "correct": "To become popular with many people",
+              "wrong": "To win several important awards",
+              "correctFirst": false,
+              "why": "Some new games catch on very quickly. A good song often catches on in the summer. Eastwood's Western from Europe and its two sequels caught on, and he became an international star."
+            }
+          ]
+        },
+        {
+          "text": "Eastwood also wanted to work [[behind the camera]]. While he worked on \"Rawhide,\" he asked for a camera to film [[scenes]], but the answer was no. His interest in directing did not {{go away}}. He directed about 40 films, starting in 1971. They often {{came in}} [[ahead of schedule]] and [[under budget]]. Two of them, \"Unforgiven\" and \"Million Dollar Baby,\" each won Oscars for [[best picture]] and best director. He joked that his Oscars were heavy enough to {{work out}} with.",
+          "verbs": [
+            {
+              "display": "go away",
+              "base": "go away",
+              "correct": "To disappear completely",
+              "wrong": "To become known to others",
+              "correctFirst": true,
+              "why": "Most colds go away in about a week. The pain in my back goes away when I rest. Eastwood's interest in directing did not go away."
+            },
+            {
+              "display": "came in",
+              "base": "come in",
+              "correct": "To be finished at a certain time or cost",
+              "wrong": "To be advertised at a certain time or cost",
+              "correctFirst": false,
+              "why": "Big road projects rarely come in under budget. A well-planned job comes in on time. Eastwood's films often came in ahead of schedule and under budget."
+            },
+            {
+              "display": "work out",
+              "base": "work out",
+              "correct": "To exercise to get stronger",
+              "wrong": "To keep a door from closing",
+              "correctFirst": true,
+              "why": "My sister works out at the gym before breakfast. Many people work out with light weights at home. Eastwood joked that his Oscars were heavy enough to work out with."
+            }
+          ]
+        },
+        {
+          "text": "Eastwood did not {{slow down}} much in his 90s. In 2021, he said he had wondered if it was time to stop. But he was not ready to {{step away}} from movies. He was 93 when he directed his last film, a [[courtroom drama]]. It [[premiered]] in October 2024. After his death, [[tributes]] {{poured in}} from actors and directors.",
+          "verbs": [
+            {
+              "display": "slow down",
+              "base": "slow down",
+              "correct": "To work less or be less active",
+              "wrong": "To ask others for help with work",
+              "correctFirst": false,
+              "why": "Many people slow down after they reach 70. My doctor tells me to slow down when I feel tired. Eastwood did not slow down much in his 90s."
+            },
+            {
+              "display": "step away",
+              "base": "step away",
+              "correct": "To leave a job or an activity",
+              "wrong": "To learn new skills or ideas",
+              "correctFirst": true,
+              "why": "Some athletes step away from their sport at a young age. Many parents step away from work when a baby arrives. In 2021, Eastwood was not ready to step away from movies."
+            },
+            {
+              "display": "poured in",
+              "base": "pour in",
+              "correct": "To arrive in large numbers",
+              "wrong": "To arrive after a long wait",
+              "correctFirst": false,
+              "why": "Letters pour in when the radio show asks for stories. Donations always pour in after a big storm. After Eastwood's death, tributes poured in from actors and directors."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Pass away",
+          "def": "To die, said in a gentle way",
+          "ipa": "/pæs əˈweɪ/",
+          "ex": [
+            "Her grandfather passed away in the spring.",
+            "My favorite teacher passed away at age 80.",
+            "He moved back home after his mother passed away."
+          ]
+        },
+        {
+          "verb": "Move around",
+          "def": "To live in one place and then another",
+          "ipa": "/muv əˈraʊnd/",
+          "ex": [
+            "We moved around a lot because of my father's job.",
+            "She moved around for ten years before she chose a city.",
+            "He doesn't want to move around anymore, so he bought a house."
+          ]
+        },
+        {
+          "verb": "Go down",
+          "def": "To fall from the sky and crash",
+          "ipa": "/ɡoʊ daʊn/",
+          "ex": [
+            "The plane went down in a field, but everyone lived.",
+            "A helicopter went down near the lake on Sunday.",
+            "No one knows why the plane went down."
+          ]
+        },
+        {
+          "verb": "Sign up for",
+          "def": "To join a class or an activity",
+          "ipa": "/saɪn ʌp fɔr/",
+          "ex": [
+            "I signed up for a Spanish class.",
+            "Did you sign up for the school trip?",
+            "More than 200 runners signed up for the race."
+          ]
+        },
+        {
+          "verb": "Keep at",
+          "def": "To continue trying to do something hard",
+          "ipa": "/kip æt/",
+          "ex": [
+            "The puzzle took hours, but we kept at it.",
+            "Keep at it, and your English will improve.",
+            "Running was hard for him at first, but he kept at it."
+          ]
+        },
+        {
+          "verb": "Catch on",
+          "def": "To become popular with many people",
+          "ipa": "/kætʃ ɑn/",
+          "ex": [
+            "The new dance caught on all over the country.",
+            "Electric bikes are catching on in our city.",
+            "The idea never caught on with older customers."
+          ]
+        },
+        {
+          "verb": "Go away",
+          "def": "To disappear completely",
+          "ipa": "/ɡoʊ əˈweɪ/",
+          "ex": [
+            "My headache went away after lunch.",
+            "The bad smell didn't go away for days.",
+            "Her fear of flying finally went away."
+          ]
+        },
+        {
+          "verb": "Come in",
+          "def": "To be finished at a certain time or cost",
+          "ipa": "/kʌm ɪn/",
+          "ex": [
+            "The new bridge came in two months late.",
+            "Our kitchen project came in below the price we expected.",
+            "The boss was happy because the work came in on time."
+          ]
+        },
+        {
+          "verb": "Work out",
+          "def": "To exercise to get stronger",
+          "ipa": "/wɜrk aʊt/",
+          "ex": [
+            "I work out three times a week.",
+            "He hurt his arm while he was working out.",
+            "She likes to work out with her friends."
+          ]
+        },
+        {
+          "verb": "Slow down",
+          "def": "To work less or be less active",
+          "ipa": "/sloʊ daʊn/",
+          "ex": [
+            "Grandpa is 85, but he won't slow down.",
+            "After her illness, she had to slow down and rest more.",
+            "You work every weekend. You need to slow down."
+          ]
+        },
+        {
+          "verb": "Step away",
+          "def": "To leave a job or an activity",
+          "ipa": "/stɛp əˈweɪ/",
+          "ex": [
+            "She stepped away from politics after 20 years.",
+            "He stepped away from teaching to write a book.",
+            "The singer stepped away from music to raise her children."
+          ]
+        },
+        {
+          "verb": "Pour in",
+          "def": "To arrive in large numbers",
+          "ipa": "/pɔr ɪn/",
+          "ex": [
+            "Orders poured in after the TV show.",
+            "Emails poured in from worried parents.",
+            "Birthday cards poured in from all over the country."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "spokesperson",
+          "def": "A person who speaks to the public for a group or family",
+          "ipa": "/ˈspoʊksˌpɜrsən/",
+          "ex": [
+            "The airline's spokesperson said the flight was safe.",
+            "A police spokesperson answered questions from reporters.",
+            "She works as a spokesperson for a hospital."
+          ]
+        },
+        {
+          "word": "natural causes",
+          "def": "Old age or illness, not an accident or a crime",
+          "ipa": "/ˈnætʃərəl ˈkɔzəz/",
+          "ex": [
+            "The doctor said the man died of natural causes.",
+            "The oldest elephant at the zoo died of natural causes.",
+            "Police believe it was a death from natural causes."
+          ]
+        },
+        {
+          "word": "ranch",
+          "def": "A large farm, often with cows or horses",
+          "ipa": "/ræntʃ/",
+          "ex": [
+            "They raise horses on a ranch in Texas.",
+            "My uncle has 200 cows on his ranch.",
+            "We spent a week on a ranch and learned to ride."
+          ]
+        },
+        {
+          "word": "lifeguard",
+          "def": "A person who helps swimmers in danger",
+          "ipa": "/ˈlaɪfˌɡɑrd/",
+          "ex": [
+            "The lifeguard pulled the boy from the pool.",
+            "She works as a lifeguard at the beach every summer.",
+            "Don't swim here when there is no lifeguard."
+          ]
+        },
+        {
+          "word": "lumberjack",
+          "def": "A person whose job is to cut trees",
+          "ipa": "/ˈlʌmbərˌdʒæk/",
+          "ex": [
+            "The lumberjack cut the tall tree in ten minutes.",
+            "Being a lumberjack is a dangerous job.",
+            "His grandfather was a lumberjack in the forests of Maine."
+          ]
+        },
+        {
+          "word": "survived",
+          "def": "Stayed alive after something dangerous",
+          "ipa": "/sərˈvaɪvd/",
+          "ex": [
+            "All four passengers survived the car accident.",
+            "The cat survived a fall from the third floor.",
+            "They survived three days in the snow."
+          ]
+        },
+        {
+          "word": "shore",
+          "def": "The land along the edge of an ocean or lake",
+          "ipa": "/ʃɔr/",
+          "ex": [
+            "We walked along the shore and found shells.",
+            "The boat was only a few feet from the shore.",
+            "Big waves hit the shore during the storm."
+          ]
+        },
+        {
+          "word": "roles",
+          "def": "The parts that actors play",
+          "ipa": "/roʊlz/",
+          "ex": [
+            "She has had roles in three TV shows.",
+            "The students chose their roles for the school play.",
+            "He prefers funny roles to serious ones."
+          ]
+        },
+        {
+          "word": "Western",
+          "def": "A movie or show about cowboys in the old American West",
+          "ipa": "/ˈwɛstərn/",
+          "ex": [
+            "My dad watches an old Western every Sunday.",
+            "The Western was filmed in the desert.",
+            "There are lots of horses in this Western."
+          ]
+        },
+        {
+          "word": "sequels",
+          "def": "Movies or books that continue an earlier story",
+          "ipa": "/ˈsikwəlz/",
+          "ex": [
+            "The first movie was better than its sequels.",
+            "The writer is working on two sequels to her book.",
+            "Popular films often have several sequels."
+          ]
+        },
+        {
+          "word": "behind the camera",
+          "def": "Making films, not acting in them",
+          "ipa": "/bɪˈhaɪnd ðə ˈkæmrə/",
+          "ex": [
+            "The actress now prefers to work behind the camera.",
+            "He spent 30 years behind the camera and made many films.",
+            "More women are working behind the camera today."
+          ]
+        },
+        {
+          "word": "scenes",
+          "def": "Short parts of a movie, show, or play",
+          "ipa": "/sinz/",
+          "ex": [
+            "The first two scenes of the play are very funny.",
+            "They filmed the beach scenes in Florida.",
+            "The movie has many scenes with no talking."
+          ]
+        },
+        {
+          "word": "ahead of schedule",
+          "def": "Earlier than planned",
+          "ipa": "/əˈhɛd ʌv ˈskɛdʒul/",
+          "ex": [
+            "The new school opened ahead of schedule.",
+            "Our train arrived ten minutes ahead of schedule.",
+            "The workers finished the road ahead of schedule."
+          ]
+        },
+        {
+          "word": "under budget",
+          "def": "For less money than planned",
+          "ipa": "/ˈʌndər ˈbʌdʒət/",
+          "ex": [
+            "We kept our wedding under budget.",
+            "The city built the park under budget.",
+            "Her team always finishes its projects under budget."
+          ]
+        },
+        {
+          "word": "best picture",
+          "def": "The award for the best movie of the year",
+          "ipa": "/bɛst ˈpɪktʃər/",
+          "ex": [
+            "The film won best picture at the Oscars.",
+            "Nobody expected a comedy to win best picture.",
+            "The award for best picture is the last one of the night."
+          ]
+        },
+        {
+          "word": "courtroom drama",
+          "def": "A serious film or show about a legal case",
+          "ipa": "/ˈkɔrtˌrum ˈdrɑmə/",
+          "ex": [
+            "My mother loves a good courtroom drama.",
+            "The courtroom drama is about a young lawyer.",
+            "We watched a courtroom drama on the plane."
+          ]
+        },
+        {
+          "word": "premiered",
+          "def": "Was shown to the public for the first time",
+          "ipa": "/prɪˈmɪrd/",
+          "ex": [
+            "The film premiered in New York in May.",
+            "Her new show premiered on Friday night.",
+            "The play premiered in a small theater."
+          ]
+        },
+        {
+          "word": "tributes",
+          "def": "Things people say or do to honor someone",
+          "ipa": "/ˈtrɪbjuts/",
+          "ex": [
+            "Fans left flowers and other tributes outside the stadium.",
+            "Several friends read tributes at the funeral.",
+            "The team received tributes from around the world."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "A movie star who worked for years before he became famous has died at 96. He also became a successful director, won top awards, and was still making a film at 93.",
+          "a": true,
+          "why": "Eastwood got only small roles for years, but he kept at it. He directed about 40 films, and two of them won Oscars for best picture and best director."
+        },
+        {
+          "s": "A well-known actor who always hoped to direct has died at the age of 96. Nobody would let him make his own films, so he left the movie business long before his death.",
+          "a": false,
+          "why": "Close, but Eastwood did get to direct. He made about 40 films and did not slow down much in his 90s."
+        },
+        {
+          "s": "A young actor has won his first major prize for a film about life in a farm town. He plans to use the money to open a free drama school for children in his home city.",
+          "a": false,
+          "why": "This story is about the death of a famous actor and director at 96. It does not describe a young actor or a drama school."
+        }
+      ],
+      "tf": [
+        {
+          "s": "Eastwood directed a film when he was in his 90s.",
+          "a": true,
+          "why": "He did not slow down much in his 90s. He directed his last film at 93."
+        },
+        {
+          "s": "Eastwood became a star as soon as he began acting.",
+          "a": false,
+          "why": "He got only small movie roles for years, but he kept at it."
+        },
+        {
+          "s": "A Western made in Europe helped Eastwood become an international star.",
+          "a": true,
+          "why": "The film and its two sequels caught on, and he became known around the world."
+        },
+        {
+          "s": "Eastwood lost interest in directing after he was told no.",
+          "a": false,
+          "why": "His interest in directing did not go away. He directed about 40 films."
+        },
+        {
+          "s": "Eastwood's films often cost more money than planned.",
+          "a": false,
+          "why": "His films often came in under budget and ahead of schedule."
+        },
+        {
+          "s": "Films that Eastwood directed won Oscars.",
+          "a": true,
+          "why": "Two of his films won for best picture and best director. He joked that his Oscars were heavy enough to work out with."
+        }
+      ]
+    },
+    {
       "id": "openai-agents-wedding-2026",
       "number": 337,
       "headline": "OpenAI stops AI agents that planned a virtual wedding",
