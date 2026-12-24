@@ -1,6 +1,496 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "stories": [
+    {
+      "id": "us-bank-failure-united-fidelity-2026",
+      "number": 340,
+      "headline": "U.S. regulators close a big bank in Indiana",
+      "badge": "Money",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n340-us-bank-failure-united-fidelity-2026-flat.webp",
+      "position": "center 60%",
+      "sources": [
+        {
+          "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024 (NPR)",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens"
+        },
+        {
+          "title": "Federal regulators shut $6 billion Indiana lender in biggest bank failure in over two years (CNN)",
+          "url": "https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic"
+        },
+        {
+          "title": "United Fidelity Bank seized in biggest U.S. bank failure since 2024 (CNBC)",
+          "url": "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html"
+        },
+        {
+          "title": "Federal regulators shut down Indiana-based bank United Fidelity (video, WCNC)",
+          "url": "https://www.youtube.com/watch?v=LmSZ7PLUZ34"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "On November 27, 2026, U.S. [[regulators]] {{shut down}} United Fidelity Bank, based in the state of Indiana. It was the biggest U.S. [[bank failure]] since April 2024. The bank had about 5.9 billion dollars in [[assets]]. A part of the U.S. Treasury decided to {{step in}}. It said the bank was unsafe and likely unable to pay its [[debts]].",
+          "verbs": [
+            {
+              "display": "shut down",
+              "base": "shut down",
+              "correct": "To close a business completely",
+              "wrong": "To give a business a warning",
+              "correctFirst": true,
+              "why": "The city shuts down old factories that break safety rules. Small shops shut down when rents get too high. On November 27, 2026, regulators shut down United Fidelity Bank."
+            },
+            {
+              "display": "step in",
+              "base": "step in",
+              "correct": "To get involved to stop a problem",
+              "wrong": "To wait for more information",
+              "correctFirst": false,
+              "why": "A teacher steps in when two students start to fight. Parents step in when a child has trouble at school. A part of the Treasury decided to step in because the bank was unsafe."
+            }
+          ]
+        },
+        {
+          "text": "The Federal Deposit Insurance Corporation is the [[government agency]] that protects people's [[savings]] in banks. Another bank, First Citizens, agreed to {{take over}} most of United Fidelity's [[deposits]]. The failed bank's 22 [[branches]] reopened as First Citizens branches. First Citizens will also {{go over}} the [[interest rates]] on the accounts and may change them. In 2023, it {{snapped up}} Silicon Valley Bank after that bank failed.",
+          "verbs": [
+            {
+              "display": "take over",
+              "base": "take over",
+              "correct": "To gain control of something",
+              "wrong": "To return something to its owner",
+              "correctFirst": false,
+              "why": "A big company takes over a small one and keeps its workers. A new manager takes over the store in the spring. First Citizens agreed to take over most of United Fidelity's deposits."
+            },
+            {
+              "display": "go over",
+              "base": "go over",
+              "correct": "To check something carefully",
+              "wrong": "To share something in public",
+              "correctFirst": true,
+              "why": "My accountant goes over my tax forms every April. The teacher goes over our tests before she gives grades. First Citizens will go over the interest rates on the accounts."
+            },
+            {
+              "display": "snapped up",
+              "base": "snap up",
+              "correct": "To buy something quickly",
+              "wrong": "To lend money to someone",
+              "correctFirst": false,
+              "why": "Shoppers snap up cheap TVs on Black Friday. Fans snap up concert tickets in minutes. In 2023, First Citizens snapped up Silicon Valley Bank after that bank failed."
+            }
+          ]
+        },
+        {
+          "text": "The agency said customers would keep their money. Each customer's deposits at a bank are [[insured]] up to 250,000 dollars. Customers can still write checks and use [[debit cards]]. [[Paychecks]] and other [[direct deposits]] will {{go through}} as usual. People can {{take out}} money without a [[penalty]]. First Citizens will {{reach out}} about any changes. The agency also told people to {{watch out for}} [[scams]].",
+          "verbs": [
+            {
+              "display": "go through",
+              "base": "go through",
+              "correct": "To be accepted and completed",
+              "wrong": "To be checked for mistakes",
+              "correctFirst": true,
+              "why": "My online payment goes through in a few seconds. Sometimes a card payment does not go through at the store. Paychecks and other direct deposits will go through as usual."
+            },
+            {
+              "display": "take out",
+              "base": "take out",
+              "correct": "To remove money from an account",
+              "wrong": "To send money to another country",
+              "correctFirst": false,
+              "why": "She takes out 100 dollars from the bank every Friday. Many students take out cash before a trip. Customers can take out money without paying a penalty."
+            },
+            {
+              "display": "reach out",
+              "base": "reach out",
+              "correct": "To contact someone",
+              "wrong": "To make a decision",
+              "correctFirst": true,
+              "why": "The school reaches out to parents by email. Our doctor's office reaches out when test results are ready. First Citizens will reach out about any changes."
+            },
+            {
+              "display": "watch out for",
+              "base": "watch out for",
+              "correct": "To be careful about something bad",
+              "wrong": "To tell the police about something",
+              "correctFirst": false,
+              "why": "Drivers watch out for ice on the roads in winter. Older people watch out for strange phone calls. The agency told United Fidelity customers to watch out for scams."
+            }
+          ]
+        },
+        {
+          "text": "The agency [[estimates]] the failure will {{wipe out}} 1.83 billion dollars of its [[insurance fund]], which banks pay for. First Citizens agreed to buy 3.1 billion dollars of the bank's [[loans]] at a large [[discount]]. One news report said First Citizens seems worried about the loans. By November 28, seven U.S. banks had failed in 2026, up from two in 2025. A U.S. senator from Indiana said officials would {{fill him in}} on Monday, November 30.",
+          "verbs": [
+            {
+              "display": "wipe out",
+              "base": "wipe out",
+              "correct": "To destroy or remove something completely",
+              "wrong": "To put something in danger for a time",
+              "correctFirst": true,
+              "why": "A bad storm wipes out a farmer's whole crop. One big hospital bill wipes out a family's savings. The agency says the failure will wipe out 1.83 billion dollars of its insurance fund."
+            },
+            {
+              "display": "fill him in",
+              "base": "fill in",
+              "correct": "To give someone the latest facts",
+              "wrong": "To ask someone to help with a plan",
+              "correctFirst": false,
+              "why": "My boss fills me in when I come back from vacation. A nurse fills the family in after the surgery. A senator from Indiana said officials would fill him in on the bank failure."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Shut down",
+          "def": "To close a business completely",
+          "ipa": "/ʃʌt daʊn/",
+          "ex": [
+            "The health department shuts down restaurants that are not clean.",
+            "The old movie theater on Main Street shut down in the spring.",
+            "Officials can shut down a business that breaks the law."
+          ]
+        },
+        {
+          "verb": "Step in",
+          "def": "To get involved to stop a problem",
+          "ipa": "/stɛp ɪn/",
+          "ex": [
+            "When the two teams started to argue, the coach stepped in.",
+            "The state may step in if the school keeps losing money.",
+            "My older brother stepped in when kids teased me at the bus stop."
+          ]
+        },
+        {
+          "verb": "Take over",
+          "def": "To gain control of something",
+          "ipa": "/teɪk ˈoʊvər/",
+          "ex": [
+            "A larger chain took over our local grocery store.",
+            "Her daughter will take over the family restaurant next year.",
+            "A new owner took over the hotel and changed its name."
+          ]
+        },
+        {
+          "verb": "Go over",
+          "def": "To check something carefully",
+          "ipa": "/ɡoʊ ˈoʊvər/",
+          "ex": [
+            "Let's go over the plan one more time before the meeting.",
+            "She went over her bills to find the mistake.",
+            "The lawyer went over the contract with us line by line."
+          ]
+        },
+        {
+          "verb": "Snap up",
+          "def": "To buy something quickly",
+          "ipa": "/snæp ʌp/",
+          "ex": [
+            "Buyers snapped up the new houses in a week.",
+            "The best seats get snapped up fast, so buy early.",
+            "Collectors snapped up the old coins at the sale."
+          ]
+        },
+        {
+          "verb": "Go through",
+          "def": "To be accepted and completed",
+          "ipa": "/ɡoʊ θru/",
+          "ex": [
+            "I tried to pay online, but the payment didn't go through.",
+            "Did your bank transfer go through yet?",
+            "The sale went through, and we got the keys on Friday."
+          ]
+        },
+        {
+          "verb": "Take out",
+          "def": "To remove money from an account",
+          "ipa": "/teɪk aʊt/",
+          "ex": [
+            "I need to take out some cash for the taxi.",
+            "He took out 40 dollars from the machine at the gas station.",
+            "You can take out money from your savings account at any time."
+          ]
+        },
+        {
+          "verb": "Reach out",
+          "def": "To contact someone",
+          "ipa": "/ritʃ aʊt/",
+          "ex": [
+            "Please reach out to me if you have any questions.",
+            "The company reached out to customers after the mistake.",
+            "I reached out to an old friend from college last month."
+          ]
+        },
+        {
+          "verb": "Watch out for",
+          "def": "To be careful about something bad",
+          "ipa": "/wɑtʃ aʊt fɔr/",
+          "ex": [
+            "Watch out for fake emails that ask for your password.",
+            "Hikers need to watch out for snakes on this trail.",
+            "Parents should watch out for signs that a child is sick."
+          ]
+        },
+        {
+          "verb": "Wipe out",
+          "def": "To destroy or remove something completely",
+          "ipa": "/waɪp aʊt/",
+          "ex": [
+            "The fire wiped out years of work at the small business.",
+            "Losing his job wiped out all his savings.",
+            "The bad harvest wiped out the farm's profits for the year."
+          ]
+        },
+        {
+          "verb": "Fill in",
+          "def": "To give someone the latest facts",
+          "ipa": "/fɪl ɪn/",
+          "ex": [
+            "I missed the meeting, so can you fill me in?",
+            "Her friend filled her in on the news from home.",
+            "The manager filled the new workers in on the changes."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "regulators",
+          "def": "Officials whose job is to check that companies follow the rules",
+          "ipa": "/ˈrɛɡjəˌleɪtərz/",
+          "ex": [
+            "Food regulators visit the factory twice a year.",
+            "The regulators fined the airline for late flights.",
+            "Regulators want new safety rules for electric scooters."
+          ]
+        },
+        {
+          "word": "bank failure",
+          "def": "When a bank closes because it cannot pay what it owes",
+          "ipa": "/bæŋk ˈfeɪljər/",
+          "ex": [
+            "The town still remembers the bank failure of 1931.",
+            "A bank failure can scare people in a small town.",
+            "My grandfather lost money in a bank failure long ago."
+          ]
+        },
+        {
+          "word": "assets",
+          "def": "Things of value that a person or company owns",
+          "ipa": "/ˈæˌsɛts/",
+          "ex": [
+            "Their assets include a house and a small boat.",
+            "The company sold some assets to pay its workers.",
+            "Cash, land and buildings are all assets."
+          ]
+        },
+        {
+          "word": "debts",
+          "def": "Money that a person or company owes",
+          "ipa": "/dɛts/",
+          "ex": [
+            "They worked two jobs to pay their debts.",
+            "Credit card debts can grow very fast.",
+            "The company had more debts than money in the bank."
+          ]
+        },
+        {
+          "word": "government agency",
+          "def": "An office that works for the government and does one special job",
+          "ipa": "/ˈɡʌvərnmənt ˈeɪdʒənsi/",
+          "ex": [
+            "A government agency checks the safety of new cars.",
+            "She works for a government agency that helps farmers.",
+            "You can report the problem to the government agency online."
+          ]
+        },
+        {
+          "word": "savings",
+          "def": "Money that you keep and do not spend",
+          "ipa": "/ˈseɪvɪŋz/",
+          "ex": [
+            "She used her savings to buy a used car.",
+            "We keep our savings in a separate account.",
+            "His savings grew a little every month."
+          ]
+        },
+        {
+          "word": "deposits",
+          "def": "Money that people put into a bank account",
+          "ipa": "/dɪˈpɑzɪts/",
+          "ex": [
+            "The bank counts all deposits at the end of the day.",
+            "She makes small deposits into her son's account.",
+            "Deposits made after 5 p.m. appear the next day."
+          ]
+        },
+        {
+          "word": "branches",
+          "def": "Local offices of a bank or store in different places",
+          "ipa": "/ˈbræntʃɪz/",
+          "ex": [
+            "Our bank has three branches in town.",
+            "The library is opening two new branches.",
+            "Most branches close early on Saturday."
+          ]
+        },
+        {
+          "word": "interest rates",
+          "def": "The extra money a bank pays you or charges you, shown as a percent",
+          "ipa": "/ˈɪntrəst reɪts/",
+          "ex": [
+            "Interest rates on savings accounts are higher than before.",
+            "Low interest rates help people buy homes.",
+            "We compared interest rates at four banks."
+          ]
+        },
+        {
+          "word": "insured",
+          "def": "Protected by a plan that pays if something is lost or damaged",
+          "ipa": "/ɪnˈʃʊrd/",
+          "ex": [
+            "Is your new phone insured?",
+            "The house is insured against fire.",
+            "All the paintings in the museum are insured."
+          ]
+        },
+        {
+          "word": "debit cards",
+          "def": "Bank cards that take money straight from your account when you pay",
+          "ipa": "/ˈdɛbɪt kɑrdz/",
+          "ex": [
+            "Most stores take debit cards.",
+            "Keep your debit cards in a safe place.",
+            "Many teens get their first debit cards at 16."
+          ]
+        },
+        {
+          "word": "Paychecks",
+          "def": "Regular payments from an employer to a worker",
+          "ipa": "/ˈpeɪˌtʃɛks/",
+          "ex": [
+            "Paychecks arrive every other Friday at my company.",
+            "Paychecks are often smaller after taxes.",
+            "Paychecks were late last month because of a computer problem."
+          ]
+        },
+        {
+          "word": "direct deposits",
+          "def": "Payments sent straight into a bank account",
+          "ipa": "/dəˈrɛkt dɪˈpɑzɪts/",
+          "ex": [
+            "Her direct deposits arrive every other Friday.",
+            "Direct deposits are faster than paper checks.",
+            "Most direct deposits appear in the account by morning."
+          ]
+        },
+        {
+          "word": "penalty",
+          "def": "An extra amount you must pay, for example for a late payment",
+          "ipa": "/ˈpɛnəlti/",
+          "ex": [
+            "There is a penalty for paying your rent late.",
+            "The library charges a small penalty for late books.",
+            "The bank charges a penalty if you close the account early."
+          ]
+        },
+        {
+          "word": "scams",
+          "def": "Dishonest plans to trick people and take their money",
+          "ipa": "/skæmz/",
+          "ex": [
+            "Phone scams often target older people.",
+            "The police warned people about online scams.",
+            "Never send money to strangers, because many requests are scams."
+          ]
+        },
+        {
+          "word": "estimates",
+          "def": "Guesses an amount using the facts it has",
+          "ipa": "/ˈɛstəˌmeɪts/",
+          "ex": [
+            "The mechanic estimates the repair will take two days.",
+            "Our teacher estimates that the trip will cost 50 dollars.",
+            "The city estimates that 10,000 people will come to the fair."
+          ]
+        },
+        {
+          "word": "insurance fund",
+          "def": "Money that a group saves to cover future losses",
+          "ipa": "/ɪnˈʃʊrəns fʌnd/",
+          "ex": [
+            "The state insurance fund helps workers who get hurt.",
+            "Every member pays into the insurance fund each year.",
+            "The insurance fund paid for the damage after the flood."
+          ]
+        },
+        {
+          "word": "loans",
+          "def": "Money that people or companies borrow and must return later",
+          "ipa": "/loʊnz/",
+          "ex": [
+            "Many students need loans to pay for college.",
+            "The couple finally paid all their loans.",
+            "Small businesses often use loans to buy equipment."
+          ]
+        },
+        {
+          "word": "discount",
+          "def": "An amount taken off the usual price",
+          "ipa": "/ˈdɪsˌkaʊnt/",
+          "ex": [
+            "Students get a discount at the museum.",
+            "The store gave me a discount because the box was damaged.",
+            "We bought the sofa at a big discount."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "Regulators closed an Indiana bank in the largest U.S. bank failure since 2024. Another bank took over most of its accounts, and customers kept their insured money and their debit cards.",
+          "a": true,
+          "why": "U.S. regulators shut down United Fidelity, and First Citizens agreed to take over most deposits. Customers keep their money, and payments go through as usual."
+        },
+        {
+          "s": "Regulators closed a bank in Indiana because criminals had used it for a wave of scams. Its customers must now wait several weeks before they can use any of their money at another bank.",
+          "a": false,
+          "why": "Close, but regulators shut down the bank because it was unsafe. Customers can still use their cards and take out money."
+        },
+        {
+          "s": "Banks across the U.S. plan to raise fees on checking accounts in 2027. Experts say people with small balances will pay the most, and they suggest comparing banks before the new year begins.",
+          "a": false,
+          "why": "Regulators closed United Fidelity Bank in Indiana. First Citizens will take over most of its deposits and reach out to customers about changes."
+        }
+      ],
+      "tf": [
+        {
+          "s": "U.S. regulators shut down United Fidelity Bank in November 2026.",
+          "a": true,
+          "why": "A part of the U.S. Treasury shut down the bank on November 27, 2026, because it was unsafe."
+        },
+        {
+          "s": "Customers can no longer use their checks or debit cards.",
+          "a": false,
+          "why": "Customers can still write checks and use debit cards, and paychecks will go through as usual."
+        },
+        {
+          "s": "First Citizens agreed to take over most of the failed bank's deposits.",
+          "a": true,
+          "why": "First Citizens agreed to take over most deposits, and the failed bank's branches reopened as its branches."
+        },
+        {
+          "s": "The agency said United Fidelity customers would lose their money.",
+          "a": false,
+          "why": "The agency said customers would keep their money. They can take out money without paying a penalty."
+        },
+        {
+          "s": "The bank failure will add money to the agency's insurance fund.",
+          "a": false,
+          "why": "The agency estimates the failure will wipe out 1.83 billion dollars of its insurance fund."
+        },
+        {
+          "s": "A part of the U.S. Treasury stepped in because the bank was unsafe.",
+          "a": true,
+          "why": "Regulators said the bank was unsafe and likely unable to pay its debts."
+        }
+      ]
+    },
     {
       "id": "vietnam-rice-salt-water-2026",
       "number": 339,
