@@ -2,6 +2,504 @@
   "updated": "2026-12-25",
   "stories": [
     {
+      "id": "clothing-rental-everyday-2026",
+      "number": 345,
+      "headline": "Renting clothes is popular, but not always greener",
+      "badge": "Money",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n345-clothing-rental-everyday-2026-flat.webp",
+      "position": "center 45%",
+      "sources": [
+        {
+          "title": "Clothing rental services promise a sustainable alternative to fast fashion. Experts say it depends (AP News)",
+          "url": "https://apnews.com/article/clothing-rental-sustainable-fast-fashion-emissions-f519e67fafe329236e74d37bb20591d4"
+        },
+        {
+          "title": "Nuuly drives Urban Outfitters' record second-quarter revenue (Retail Dive)",
+          "url": "https://www.retaildive.com/news/nuuly-rental-urban-outfitters-second-quarter-earnings/829128/"
+        },
+        {
+          "title": "Nuuly's rapid growth signals momentum for fashion rental (EMARKETER)",
+          "url": "https://www.emarketer.com/content/nuuly-rapid-growth-signals-momentum-fashion-rental"
+        },
+        {
+          "title": "Clothing Rental Services Are Gaining Momentum, Here's Who's Using Them per Consumer Data (CivicScience)",
+          "url": "https://civicscience.com/clothing-rental-services-are-gaining-momentum-heres-whos-using-them-per-consumer-data/"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Renting clothes is no longer only for weddings and parties. In one survey, 87 percent of wedding guests had bought an [[outfit]] they {{ended up}} wearing only once. Now more shoppers are {{turning to}} [[clothing rental]] services, the Associated Press reported in May 2026. These monthly [[subscription]] services ship everything from [[everyday wear]] to dresses and handbags. Customers {{pick out}} pieces online, wear them and then {{send them back}} for someone else.",
+          "verbs": [
+            {
+              "display": "ended up",
+              "base": "end up",
+              "correct": "To finally do something",
+              "wrong": "To regret doing something",
+              "correctFirst": false,
+              "why": "When it rains, we end up eating at home. Many students end up staying in the city after college. In one survey, 87 percent of wedding guests had bought an outfit they ended up wearing only once."
+            },
+            {
+              "display": "turning to",
+              "base": "turn to",
+              "correct": "To start using something new",
+              "wrong": "To hear about something new",
+              "correctFirst": true,
+              "why": "When the buses stop, many people turn to bikes. More families turn to online stores to save time. Now more shoppers are turning to clothing rental services, the Associated Press reported in May 2026."
+            },
+            {
+              "display": "pick out",
+              "base": "pick out",
+              "correct": "To choose something from a group",
+              "wrong": "To compare the prices of things",
+              "correctFirst": false,
+              "why": "She picks out a gift for her mom every December. Shoppers pick out shirts from the rack. Customers pick out pieces online, wear them and then send them back for someone else."
+            },
+            {
+              "display": "send them back",
+              "base": "send back",
+              "correct": "To return something by mail",
+              "wrong": "To clean something by hand",
+              "correctFirst": true,
+              "why": "When shoes are too small, I send them back. Many buyers send phones back within 30 days. Customers pick out pieces online, wear them and then send them back for someone else."
+            }
+          ]
+        },
+        {
+          "text": "The idea has {{taken off}} in the United States. In a national [[poll]] from December 2025 to January 2026, 17 percent of American adults said they had used a clothing rental service, up from 6 percent in 2022. Another 10 percent said they planned to {{sign up for}} one. One renter has not bought anything for a big [[occasion]] since 2019. Renting helps her {{keep up with}} [[trends]] without paying a month's rent for a dress she would wear once.",
+          "verbs": [
+            {
+              "display": "taken off",
+              "base": "take off",
+              "correct": "To quickly become popular",
+              "wrong": "To cause a lot of debate",
+              "correctFirst": false,
+              "why": "Small bakeries often take off after a good news story. New games take off quickly with teenagers. The idea has taken off in the United States."
+            },
+            {
+              "display": "sign up for",
+              "base": "sign up for",
+              "correct": "To join a service or program",
+              "wrong": "To create a service of your own",
+              "correctFirst": true,
+              "why": "Many people sign up for cooking classes at the library. Shoppers sign up for free trials and forget to cancel. Another 10 percent said they planned to sign up for one."
+            },
+            {
+              "display": "keep up with",
+              "base": "keep up with",
+              "correct": "To follow the newest styles",
+              "wrong": "To show others what is new",
+              "correctFirst": false,
+              "why": "My aunt reads magazines and keeps up with fashion. Young shoppers keep up with every new look on social media. Renting helps her keep up with trends without paying a month's rent for a dress she would wear once."
+            }
+          ]
+        },
+        {
+          "text": "Nuuly, the biggest rental service, passed 500,000 [[active subscribers]] in early June 2026. In theory, renting is good for the planet. One [[garment]] can be worn by many people instead of one person {{holding on to}} it. But experts say the picture is more [[complicated]]. A fashion professor in England said repeated shipping, [[returns]] and cleaning can {{cancel out}} many of those benefits. She said older rental stores, where customers {{try on}} suits and gowns in person, work very differently.",
+          "verbs": [
+            {
+              "display": "holding on to",
+              "base": "hold on to",
+              "correct": "To keep something you own",
+              "wrong": "To pay a lot for something",
+              "correctFirst": true,
+              "why": "Many people hold on to old jackets for years. He holds on to his first car even though it is slow. One garment can be worn by many people instead of one person holding on to it."
+            },
+            {
+              "display": "cancel out",
+              "base": "cancel out",
+              "correct": "To remove the effect of something",
+              "wrong": "To make something happen later",
+              "correctFirst": false,
+              "why": "A big lunch cancels out a long morning walk. The tax cancels out most of my raise. A fashion professor in England said repeated shipping, returns and cleaning can cancel out many of those benefits."
+            },
+            {
+              "display": "try on",
+              "base": "try on",
+              "correct": "To wear something to check the size",
+              "wrong": "To ask a worker to change the size",
+              "correctFirst": true,
+              "why": "She tries on three pairs of jeans at every store. Smart shoppers try on boots before they buy them. She said older rental stores, where customers try on suits and gowns in person, work very differently."
+            }
+          ]
+        },
+        {
+          "text": "A [[sustainability]] writer said renters rarely think about [[packaging]] or the [[carbon footprint]] of [[dry cleaning]]. A [[supply chain]] professor at Pennsylvania State University said fast shipping makes deliveries less [[efficient]]. She said shoppers can {{cut down on}} the harm by avoiding [[rush shipping]]. Customers who {{drop off}} returns at a post office may also help.",
+          "verbs": [
+            {
+              "display": "cut down on",
+              "base": "cut down on",
+              "correct": "To use or do less of something",
+              "wrong": "To avoid being blamed for something",
+              "correctFirst": false,
+              "why": "Many people cut down on sugar for their health. Our office cuts down on paper every year. She said shoppers can cut down on the harm by avoiding rush shipping."
+            },
+            {
+              "display": "drop off",
+              "base": "drop off",
+              "correct": "To leave something at a place",
+              "wrong": "To wrap something in used paper",
+              "correctFirst": true,
+              "why": "I drop off library books on my way to work. Many people drop off letters at the post office. Customers who drop off returns at a post office may also help."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "End up",
+          "def": "To finally do something",
+          "ipa": "/ɛnd ʌp/",
+          "ex": [
+            "I ended up buying the cheaper phone.",
+            "They ended up moving to Chicago.",
+            "We ended up walking home after the game."
+          ]
+        },
+        {
+          "verb": "Turn to",
+          "def": "To start using something new",
+          "ipa": "/tɜrn tu/",
+          "ex": [
+            "When prices rose, many families turned to cheaper stores.",
+            "More students are turning to free online classes.",
+            "After the flood, the town turned to bottled water."
+          ]
+        },
+        {
+          "verb": "Pick out",
+          "def": "To choose something from a group",
+          "ipa": "/pɪk aʊt/",
+          "ex": [
+            "Let the kids pick out a movie for tonight.",
+            "She picked out a nice tie for her husband.",
+            "It took me an hour to pick out new glasses."
+          ]
+        },
+        {
+          "verb": "Send back",
+          "def": "To return something by mail",
+          "ipa": "/sɛnd bæk/",
+          "ex": [
+            "If the jacket doesn't fit, just send it back.",
+            "I sent back the broken lamp and got a new one.",
+            "Most online stores let you send things back for free."
+          ]
+        },
+        {
+          "verb": "Take off",
+          "def": "To quickly become popular",
+          "ipa": "/teɪk ɔf/",
+          "ex": [
+            "The singer's career took off after her first album.",
+            "Electric bikes have really taken off in big cities.",
+            "His small online business took off during the summer."
+          ]
+        },
+        {
+          "verb": "Sign up for",
+          "def": "To join a service or program",
+          "ipa": "/saɪn ʌp fɔr/",
+          "ex": [
+            "My son signed up for the school soccer team.",
+            "I want to sign up for a yoga class.",
+            "Thousands of people signed up for the new music app."
+          ]
+        },
+        {
+          "verb": "Keep up with",
+          "def": "To follow the newest styles",
+          "ipa": "/kip ʌp wɪð/",
+          "ex": [
+            "Teenagers often want to keep up with the latest fashions.",
+            "She follows a few blogs to keep up with new styles.",
+            "I can't afford to keep up with every trend."
+          ]
+        },
+        {
+          "verb": "Hold on to",
+          "def": "To keep something you own",
+          "ipa": "/hoʊld ɑn tu/",
+          "ex": [
+            "My grandmother held on to all her old letters.",
+            "You should hold on to your receipt.",
+            "We held on to the baby clothes for our next child."
+          ]
+        },
+        {
+          "verb": "Cancel out",
+          "def": "To remove the effect of something",
+          "ipa": "/ˈkænsəl aʊt/",
+          "ex": [
+            "The higher rent canceled out his new raise.",
+            "One late night can cancel out a week of good sleep.",
+            "The extra cost of gas canceled out the savings."
+          ]
+        },
+        {
+          "verb": "Try on",
+          "def": "To wear something to check the size",
+          "ipa": "/traɪ ɑn/",
+          "ex": [
+            "Can I try on this dress in a larger size?",
+            "He tried on his father's old suit to see if it fit.",
+            "Always try on shoes in the afternoon."
+          ]
+        },
+        {
+          "verb": "Cut down on",
+          "def": "To use or do less of something",
+          "ipa": "/kʌt daʊn ɑn/",
+          "ex": [
+            "My doctor told me to cut down on salt.",
+            "We are cutting down on trips to the mall.",
+            "The school wants to cut down on plastic bottles."
+          ]
+        },
+        {
+          "verb": "Drop off",
+          "def": "To leave something at a place",
+          "ipa": "/drɑp ɔf/",
+          "ex": [
+            "She drops off her old clothes at a charity store.",
+            "Please drop off the keys at the front desk.",
+            "I need to drop off a package before noon."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "outfit",
+          "def": "A set of clothes worn together",
+          "ipa": "/ˈaʊtˌfɪt/",
+          "ex": [
+            "She chose a blue outfit for her job interview.",
+            "My daughter wore a new outfit on the first day of school.",
+            "That outfit is too warm for the beach."
+          ]
+        },
+        {
+          "word": "clothing rental",
+          "def": "Paying to use clothes for a short time and then returning them",
+          "ipa": "/ˈkloʊðɪŋ ˈrɛntəl/",
+          "ex": [
+            "Clothing rental is popular with college students.",
+            "She tried clothing rental for a friend's wedding.",
+            "A clothing rental store opened near my office."
+          ]
+        },
+        {
+          "word": "subscription",
+          "def": "A plan where you pay regularly to get a product or service",
+          "ipa": "/səbˈskrɪpʃən/",
+          "ex": [
+            "My music subscription costs ten dollars a month.",
+            "He canceled his magazine subscription.",
+            "The gym offers a yearly subscription."
+          ]
+        },
+        {
+          "word": "everyday wear",
+          "def": "Clothes people wear on normal days, not special ones",
+          "ipa": "/ˈɛvriˌdeɪ wɛr/",
+          "ex": [
+            "Jeans and T-shirts are my everyday wear.",
+            "These shoes are comfortable enough for everyday wear.",
+            "The store sells mostly everyday wear for kids."
+          ]
+        },
+        {
+          "word": "poll",
+          "def": "A survey that asks many people their opinion",
+          "ipa": "/poʊl/",
+          "ex": [
+            "In the poll, most parents wanted a longer lunch break for students.",
+            "The newspaper did a poll before the election.",
+            "Our office did a poll about working from home."
+          ]
+        },
+        {
+          "word": "occasion",
+          "def": "A special event, such as a wedding or party",
+          "ipa": "/əˈkeɪʒən/",
+          "ex": [
+            "We only use the good plates for a special occasion.",
+            "What should I wear for the occasion?",
+            "Her graduation was a happy occasion for the family."
+          ]
+        },
+        {
+          "word": "trends",
+          "def": "New styles or habits that many people follow for a time",
+          "ipa": "/trɛndz/",
+          "ex": [
+            "Fashion trends change very quickly.",
+            "He doesn't care about trends and wears what he likes.",
+            "Some food trends start on social media."
+          ]
+        },
+        {
+          "word": "active subscribers",
+          "def": "People who are currently paying for a service",
+          "ipa": "/ˈæktɪv səbˈskraɪbərz/",
+          "ex": [
+            "The video app has two million active subscribers.",
+            "The newspaper lost active subscribers last year.",
+            "Active subscribers can watch every show."
+          ]
+        },
+        {
+          "word": "garment",
+          "def": "A single piece of clothing",
+          "ipa": "/ˈɡɑrmənt/",
+          "ex": [
+            "Check the label before you wash the garment.",
+            "Every garment in the store is made by hand.",
+            "This garment should be dry cleaned only."
+          ]
+        },
+        {
+          "word": "complicated",
+          "def": "Not simple, with many parts or problems",
+          "ipa": "/ˈkɑmpləˌkeɪtɪd/",
+          "ex": [
+            "The rules of the game are complicated.",
+            "Filling out tax forms can be complicated.",
+            "Their relationship is a little complicated."
+          ]
+        },
+        {
+          "word": "returns",
+          "def": "Items that a store receives again from its customers",
+          "ipa": "/rɪˈtɜrnz/",
+          "ex": [
+            "The shoe store accepts returns for 30 days.",
+            "Online stores get many returns after the holidays.",
+            "Please bring all returns to the desk near the door."
+          ]
+        },
+        {
+          "word": "sustainability",
+          "def": "Using things in a way that protects the planet for the future",
+          "ipa": "/səˌsteɪnəˈbɪləti/",
+          "ex": [
+            "The city has a new plan for sustainability.",
+            "Our school teaches students about sustainability.",
+            "Many companies talk about sustainability in their ads."
+          ]
+        },
+        {
+          "word": "packaging",
+          "def": "The boxes, bags and plastic that products come in",
+          "ipa": "/ˈpækɪdʒɪŋ/",
+          "ex": [
+            "This toy has too much packaging.",
+            "The store uses paper packaging instead of plastic.",
+            "Please recycle the packaging after you open it."
+          ]
+        },
+        {
+          "word": "carbon footprint",
+          "def": "The amount of harmful gas a person or activity adds to the air",
+          "ipa": "/ˈkɑrbən ˈfʊtˌprɪnt/",
+          "ex": [
+            "Flying often makes your carbon footprint much bigger.",
+            "Eating less meat can shrink your carbon footprint.",
+            "The company wants to reduce its carbon footprint."
+          ]
+        },
+        {
+          "word": "dry cleaning",
+          "def": "Cleaning clothes with chemicals instead of water",
+          "ipa": "/draɪ ˈklinɪŋ/",
+          "ex": [
+            "My suit needs dry cleaning before the interview.",
+            "Dry cleaning can be expensive.",
+            "Wool coats usually need dry cleaning."
+          ]
+        },
+        {
+          "word": "supply chain",
+          "def": "All the steps that move a product from the maker to the buyer",
+          "ipa": "/səˈplaɪ tʃeɪn/",
+          "ex": [
+            "Bad weather caused problems in the supply chain.",
+            "She studies supply chain management in college.",
+            "The company changed its supply chain to save money."
+          ]
+        },
+        {
+          "word": "efficient",
+          "def": "Working well without wasting time, money or energy",
+          "ipa": "/ɪˈfɪʃənt/",
+          "ex": [
+            "The new washing machine is more efficient.",
+            "She is a very efficient worker.",
+            "Trains can be an efficient way to travel."
+          ]
+        },
+        {
+          "word": "rush shipping",
+          "def": "A faster and more expensive way to get a package delivered",
+          "ipa": "/rʌʃ ˈʃɪpɪŋ/",
+          "ex": [
+            "I paid for rush shipping because I needed the shoes by Friday.",
+            "Rush shipping costs an extra fifteen dollars.",
+            "The store offers free rush shipping on big orders."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "More Americans now rent everyday clothes through monthly services instead of buying them. Experts say the benefits for the planet depend a lot on shipping, packaging and dry cleaning.",
+          "a": true,
+          "why": "Clothing rental has taken off, with 17 percent of adults trying it. Experts warn that shipping, returns and cleaning can cancel out many of its benefits."
+        },
+        {
+          "s": "More Americans rent clothes each month, and a poll found most adults have now tried a rental service. Experts say the main problem for the planet is the cotton used to make the clothes.",
+          "a": false,
+          "why": "Close, but only 17 percent of adults had used a rental service. Experts say shipping, returns and cleaning can cancel out many of the benefits."
+        },
+        {
+          "s": "A large clothing company has opened dozens of new stores across the country in October. Its leaders hope that shoppers will return to malls after years of buying mostly on the internet.",
+          "a": false,
+          "why": "This story is about people renting clothes online and sending them back. It asks whether renting is really better for the planet."
+        }
+      ],
+      "tf": [
+        {
+          "s": "More shoppers are turning to clothing rental services.",
+          "a": true,
+          "why": "A news agency reported in May 2026 that more shoppers are using rental services for clothes."
+        },
+        {
+          "s": "Far more American adults have tried clothing rental than in 2022.",
+          "a": true,
+          "why": "In a national poll, 17 percent had used a rental service, up from 6 percent in 2022, so the idea has taken off."
+        },
+        {
+          "s": "Experts say renting clothes is always good for the planet.",
+          "a": false,
+          "why": "In theory, one garment can be worn by many people instead of one person holding on to it. But experts say the picture is more complicated."
+        },
+        {
+          "s": "Experts say shipping and cleaning can cancel out many benefits of renting.",
+          "a": true,
+          "why": "A fashion professor in England said repeated shipping, returns and cleaning can do this."
+        },
+        {
+          "s": "A supply chain professor said rush shipping makes deliveries more efficient.",
+          "a": false,
+          "why": "She said fast shipping makes deliveries less efficient. Shoppers can cut down on the harm by avoiding it."
+        },
+        {
+          "s": "Clothing rental services ship only dresses for weddings and parties.",
+          "a": false,
+          "why": "Renting is no longer only for big events. Customers pick out everyday wear online too."
+        }
+      ]
+    },
+    {
       "id": "us-china-trade-truce-2026",
       "number": 344,
       "headline": "U.S. and China extend their trade truce to July 2027",
