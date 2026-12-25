@@ -2,6 +2,560 @@
   "updated": "2026-12-25",
   "stories": [
     {
+      "id": "us-china-trade-truce-2026",
+      "number": 344,
+      "headline": "U.S. and China extend their trade truce to July 2027",
+      "badge": "Geopolitics",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n344-us-china-trade-truce-2026-flat.webp",
+      "position": "center 30%",
+      "sources": [
+        {
+          "title": "US, China agree to extend trade truce for six months despite chip tensions (Reuters, Yahoo Finance)",
+          "url": "https://finance.yahoo.com/news/us-china-agree-6-month-211850248.html"
+        },
+        {
+          "title": "US and China Agree to Extend Their Trade Truce for 6 Months (AP, The Wire)",
+          "url": "https://m.thewire.in/article/trade/us-and-china-agree-to-extend-their-trade-truce-for-6-months"
+        },
+        {
+          "title": "US and China extend trade truce until July 2027 despite tensions over chip restrictions (Euronews)",
+          "url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
+        },
+        {
+          "title": "Trump's U.S.-China trade truce extended by six months, Bessent says (CNBC)",
+          "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "On December 23, 2026, the United States and China agreed to keep their trade [[truce]] for six more months. They have the world's two biggest [[economies]]. The truce was going to {{run out}} on January 10, 2027. The new end date is July 10, 2027. President Donald Trump said the [[extension]] would help both sides {{head off}} a bigger fight over [[tariffs]]. He said he and China's president {{got along}} well.",
+          "verbs": [
+            {
+              "display": "run out",
+              "base": "run out",
+              "correct": "To reach its end date",
+              "wrong": "To change in a big way",
+              "correctFirst": true,
+              "why": "My gym membership runs out every December. Many people renew their passports before they run out. The trade truce was going to run out on January 10, 2027."
+            },
+            {
+              "display": "head off",
+              "base": "head off",
+              "correct": "To stop something before it happens",
+              "wrong": "To prepare early for something bad",
+              "correctFirst": false,
+              "why": "A good manager heads off problems before customers complain. Some parents head off fights by giving each child the same toy. Trump said the extension would help both sides head off a bigger fight over tariffs."
+            },
+            {
+              "display": "got along",
+              "base": "get along",
+              "correct": "To have a friendly relationship",
+              "wrong": "To have similar plans for trade",
+              "correctFirst": true,
+              "why": "My two dogs get along well. She gets along with all her coworkers. Trump said that he and China's president got along well."
+            }
+          ]
+        },
+        {
+          "text": "In early 2025, a [[trade war]] {{broke out}} between the two countries. American tariffs on Chinese [[goods]] {{shot up}} and reached 145 percent. China {{hit back}} with its own tariffs. It also stopped [[shipments]] of rare earths, metals used in electric cars and fighter jets. In October 2025, at a meeting in South Korea, the two countries agreed to a truce. The U.S. [[eased]] some trade [[restrictions]]. China promised to {{scale back}} its limits on rare earths and buy more American [[farm products]]. After that, [[tensions]] {{cooled down}}.",
+          "verbs": [
+            {
+              "display": "broke out",
+              "base": "break out",
+              "correct": "To start suddenly",
+              "wrong": "To seem likely to happen",
+              "correctFirst": false,
+              "why": "Fires often break out in dry forests. Arguments break out at our house when everyone is tired. In early 2025, a trade war broke out between the two countries."
+            },
+            {
+              "display": "shot up",
+              "base": "shoot up",
+              "correct": "To increase very quickly",
+              "wrong": "To cover many more products",
+              "correctFirst": true,
+              "why": "Hotel prices shoot up during big sports events. The number of flu cases shoots up every winter. American tariffs on Chinese goods shot up and reached 145 percent."
+            },
+            {
+              "display": "hit back",
+              "base": "hit back",
+              "correct": "To attack someone who attacked you",
+              "wrong": "To try to protect local companies",
+              "correctFirst": false,
+              "why": "When one candidate attacks another, the other candidate usually hits back. Some companies hit back with a lawsuit when a rival copies their product. China hit back with its own tariffs."
+            },
+            {
+              "display": "scale back",
+              "base": "scale back",
+              "correct": "To make something smaller or weaker",
+              "wrong": "To explain something more clearly",
+              "correctFirst": true,
+              "why": "Many families scale back their vacation plans when money is tight. The store scales back its hours every winter. China promised to scale back its limits on rare earths."
+            },
+            {
+              "display": "cooled down",
+              "base": "cool down",
+              "correct": "To become calmer",
+              "wrong": "To become more complex",
+              "correctFirst": false,
+              "why": "Arguments cool down faster when people listen. My brother gets angry quickly, but he cools down after a short walk. After the 2025 truce, tensions between the two countries cooled down."
+            }
+          ]
+        },
+        {
+          "text": "But problems remained. U.S. officials said American companies had trouble getting enough rare earths. In December 2026, a [[bill]] to limit sales of [[advanced]] [[AI chips]] to China {{got through}} Congress. China [[warned]] that it could respond if the U.S. {{went through with}} the plan. The news agency Reuters said China's response could be new limits, or a [[ban]], on rare earth [[exports]]. When reporters asked Trump if he would sign the bill, he did not {{give away}} his plans. By December 24, he had not signed it.",
+          "verbs": [
+            {
+              "display": "got through",
+              "base": "get through",
+              "correct": "To win the approval of a group",
+              "wrong": "To divide the members of a group",
+              "correctFirst": true,
+              "why": "Only a few new laws get through parliament each month. A plan to raise taxes rarely gets through the city council. The bill on AI chips got through Congress in December 2026."
+            },
+            {
+              "display": "went through with",
+              "base": "go through with",
+              "correct": "To do something that was planned",
+              "wrong": "To add more rules to something",
+              "correctFirst": false,
+              "why": "He often talks about quitting his job, but he never goes through with it. Some people plan an operation and then don't go through with it. China warned that it could respond if the American government went through with the plan."
+            },
+            {
+              "display": "give away",
+              "base": "give away",
+              "correct": "To tell something secret",
+              "wrong": "To defend something in public",
+              "correctFirst": true,
+              "why": "My friend always gives away the end of the movie. Good card players never give away their plans. Reporters asked Trump about the bill, but he did not give away his plans."
+            }
+          ]
+        },
+        {
+          "text": "On December 24, China's government [[confirmed]] the extension. It said the two sides would {{keep up}} their trade talks. The extension did not {{bring down}} the tariffs already [[in place]]. An expert at a U.S. [[policy institute]] said the extension was good news. But she warned that tensions could {{flare up}} in 2027.",
+          "verbs": [
+            {
+              "display": "keep up",
+              "base": "keep up",
+              "correct": "To continue doing something",
+              "wrong": "To keep something private",
+              "correctFirst": false,
+              "why": "It is hard to keep up an exercise plan in winter. Teachers tell good students to keep up the hard work. China said the two sides would keep up their trade talks."
+            },
+            {
+              "display": "bring down",
+              "base": "bring down",
+              "correct": "To make something lower",
+              "wrong": "To make something last longer",
+              "correctFirst": true,
+              "why": "This medicine brings down a fever in an hour. Stores bring down their prices after New Year's Day. The extension did not bring down the tariffs already in place."
+            },
+            {
+              "display": "flare up",
+              "base": "flare up",
+              "correct": "To suddenly become worse",
+              "wrong": "To affect other countries",
+              "correctFirst": false,
+              "why": "My back pain flares up when I sit too long. Old arguments sometimes flare up at family dinners. The expert warned that tensions could flare up in 2027."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Run out",
+          "def": "To reach its end date",
+          "ipa": "/rʌn aʊt/",
+          "ex": [
+            "My driver's license runs out in May.",
+            "Our apartment lease ran out last month.",
+            "The free trial runs out after 30 days."
+          ]
+        },
+        {
+          "verb": "Head off",
+          "def": "To stop something before it happens",
+          "ipa": "/hɛd ɔf/",
+          "ex": [
+            "The company raised pay to head off a strike.",
+            "She called the customer first to head off a complaint.",
+            "Quick action by the staff headed off a serious accident."
+          ]
+        },
+        {
+          "verb": "Get along",
+          "def": "To have a friendly relationship",
+          "ipa": "/ɡɛt əˈlɔŋ/",
+          "ex": [
+            "I get along with my neighbors.",
+            "The two sisters didn't get along as children.",
+            "Do you get along with your new boss?"
+          ]
+        },
+        {
+          "verb": "Break out",
+          "def": "To start suddenly",
+          "ipa": "/breɪk aʊt/",
+          "ex": [
+            "A fire broke out in the kitchen.",
+            "A fight broke out after the soccer game.",
+            "War broke out in the spring."
+          ]
+        },
+        {
+          "verb": "Shoot up",
+          "def": "To increase very quickly",
+          "ipa": "/ʃut ʌp/",
+          "ex": [
+            "Gas prices shot up after the storm.",
+            "Her blood pressure shot up during the test.",
+            "Sales of fans shoot up on hot days."
+          ]
+        },
+        {
+          "verb": "Hit back",
+          "def": "To attack someone who attacked you",
+          "ipa": "/hɪt bæk/",
+          "ex": [
+            "The actor hit back at his critics in an interview.",
+            "The mayor hit back after the newspaper called her weak.",
+            "When they insulted our team, our coach hit back."
+          ]
+        },
+        {
+          "verb": "Scale back",
+          "def": "To make something smaller or weaker",
+          "ipa": "/skeɪl bæk/",
+          "ex": [
+            "We scaled back the wedding to save money.",
+            "The airline scaled back its flights to small cities.",
+            "The city had to scale back its plans for the new park."
+          ]
+        },
+        {
+          "verb": "Cool down",
+          "def": "To become calmer",
+          "ipa": "/kul daʊn/",
+          "ex": [
+            "Let's talk again when everyone has cooled down.",
+            "The argument cooled down after an hour.",
+            "He needed a few minutes to cool down after the fight."
+          ]
+        },
+        {
+          "verb": "Get through",
+          "def": "To win the approval of a group",
+          "ipa": "/ɡɛt θru/",
+          "ex": [
+            "The new traffic law got through the state senate.",
+            "The plan will never get through the school board.",
+            "The budget got through parliament by three votes."
+          ]
+        },
+        {
+          "verb": "Go through with",
+          "def": "To do something that was planned",
+          "ipa": "/ɡoʊ θru wɪð/",
+          "ex": [
+            "She was nervous, but she went through with the speech.",
+            "Are you going to go through with the move to Chicago?",
+            "The owner didn't go through with the sale."
+          ]
+        },
+        {
+          "verb": "Give away",
+          "def": "To tell something secret",
+          "ipa": "/ɡɪv əˈweɪ/",
+          "ex": [
+            "Don't give away the surprise!",
+            "He gave away the secret by accident.",
+            "The article gives away the end of the book."
+          ]
+        },
+        {
+          "verb": "Keep up",
+          "def": "To continue doing something",
+          "ipa": "/kip ʌp/",
+          "ex": [
+            "Your grades are great. Keep up the good work.",
+            "We kept up our weekly calls for ten years.",
+            "He couldn't keep up the payments on his car."
+          ]
+        },
+        {
+          "verb": "Bring down",
+          "def": "To make something lower",
+          "ipa": "/brɪŋ daʊn/",
+          "ex": [
+            "The new bridge brought down travel times.",
+            "The doctor wants to bring down my blood pressure.",
+            "More apartments could bring down rents in the city."
+          ]
+        },
+        {
+          "verb": "Flare up",
+          "def": "To suddenly become worse",
+          "ipa": "/flɛr ʌp/",
+          "ex": [
+            "Her allergies flare up every spring.",
+            "The old argument flared up at the meeting.",
+            "His knee problem flared up during the race."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "truce",
+          "def": "An agreement to stop fighting for a time",
+          "ipa": "/trus/",
+          "ex": [
+            "The two gangs agreed to a truce.",
+            "After a week of arguments, the brothers called a truce.",
+            "The truce between the armies lasted three days."
+          ]
+        },
+        {
+          "word": "economies",
+          "def": "The systems of money, work and trade in countries",
+          "ipa": "/ɪˈkɑnəmiz/",
+          "ex": [
+            "Tourism is important to the economies of many islands.",
+            "The economies of both countries grew last year.",
+            "High oil prices hurt many economies."
+          ]
+        },
+        {
+          "word": "extension",
+          "def": "Extra time added to an agreement or a deadline",
+          "ipa": "/ɪkˈstɛnʃən/",
+          "ex": [
+            "The teacher gave me an extension on my paper.",
+            "He asked the bank for a two-month extension.",
+            "The player signed a contract extension with his team."
+          ]
+        },
+        {
+          "word": "tariffs",
+          "def": "Taxes on goods from other countries",
+          "ipa": "/ˈtɛrɪfs/",
+          "ex": [
+            "Tariffs made the foreign shoes more expensive.",
+            "The government put tariffs on steel from other countries.",
+            "Higher tariffs can raise prices in stores."
+          ]
+        },
+        {
+          "word": "trade war",
+          "def": "A fight in which countries tax or limit each other's goods",
+          "ipa": "/treɪd wɔr/",
+          "ex": [
+            "Farmers lost customers during the trade war.",
+            "Both leaders said they did not want a trade war.",
+            "A trade war can make everyday products cost more."
+          ]
+        },
+        {
+          "word": "goods",
+          "def": "Things that are made to be sold",
+          "ipa": "/ɡʊdz/",
+          "ex": [
+            "The truck was full of goods for the new store.",
+            "The shop sells leather goods.",
+            "Many goods arrive in the country by ship."
+          ]
+        },
+        {
+          "word": "shipments",
+          "def": "Loads of products that are sent somewhere",
+          "ipa": "/ˈʃɪpmənts/",
+          "ex": [
+            "The store gets two shipments of fruit every week.",
+            "Snow delayed shipments of medicine to the hospital.",
+            "All shipments leave the warehouse before noon."
+          ]
+        },
+        {
+          "word": "eased",
+          "def": "Made rules less strict",
+          "ipa": "/izd/",
+          "ex": [
+            "The school eased its rules about phones.",
+            "The city eased its limits on parking downtown.",
+            "Officials eased the travel rules in June."
+          ]
+        },
+        {
+          "word": "restrictions",
+          "def": "Rules that limit what people can do",
+          "ipa": "/rɪˈstrɪkʃənz/",
+          "ex": [
+            "The park has restrictions on loud music.",
+            "There are age restrictions for this movie.",
+            "Water restrictions began during the dry summer."
+          ]
+        },
+        {
+          "word": "farm products",
+          "def": "Things that farms produce, such as corn and meat",
+          "ipa": "/fɑrm ˈprɑdəkts/",
+          "ex": [
+            "The market sells fresh farm products.",
+            "The state is famous for its farm products.",
+            "Trucks carry farm products to the city every morning."
+          ]
+        },
+        {
+          "word": "tensions",
+          "def": "Bad feelings that could become a fight",
+          "ipa": "/ˈtɛnʃənz/",
+          "ex": [
+            "There were tensions between the two families.",
+            "Tensions in the office grew after the pay cut.",
+            "The meeting helped lower tensions between the neighbors."
+          ]
+        },
+        {
+          "word": "bill",
+          "def": "A plan for a new law",
+          "ipa": "/bɪl/",
+          "ex": [
+            "The senator wrote a bill about clean water.",
+            "Lawmakers will vote on the bill on Tuesday.",
+            "The bill would give parents more time at home with a new baby."
+          ]
+        },
+        {
+          "word": "advanced",
+          "def": "Very modern and highly developed",
+          "ipa": "/ədˈvænst/",
+          "ex": [
+            "The hospital has advanced equipment.",
+            "This is the most advanced camera in the store.",
+            "The company builds advanced robots."
+          ]
+        },
+        {
+          "word": "AI chips",
+          "def": "Computer parts that run artificial intelligence",
+          "ipa": "/ˌeɪ ˈaɪ tʃɪps/",
+          "ex": [
+            "The company needs more AI chips for its computers.",
+            "AI chips use a lot of electricity.",
+            "The new factory will make AI chips for phones."
+          ]
+        },
+        {
+          "word": "warned",
+          "def": "Told people that something bad could happen",
+          "ipa": "/wɔrnd/",
+          "ex": [
+            "The doctor warned him about his high blood pressure.",
+            "Police warned drivers about ice on the roads.",
+            "My sister warned me that the test was hard."
+          ]
+        },
+        {
+          "word": "ban",
+          "def": "An official order that stops something",
+          "ipa": "/bæn/",
+          "ex": [
+            "The city has a ban on plastic bags.",
+            "The ban on smoking in restaurants started in 2003.",
+            "Some parents want a ban on phones in schools."
+          ]
+        },
+        {
+          "word": "exports",
+          "def": "Goods that are sold to other countries",
+          "ipa": "/ˈɛkspɔrts/",
+          "ex": [
+            "Coffee is one of Colombia's main exports.",
+            "The country's exports grew by 5 percent.",
+            "Car exports are important to Germany."
+          ]
+        },
+        {
+          "word": "confirmed",
+          "def": "Said officially that something was true",
+          "ipa": "/kənˈfɜrmd/",
+          "ex": [
+            "The hotel confirmed our reservation by email.",
+            "The singer confirmed that she was getting married.",
+            "The school confirmed the date of the test."
+          ]
+        },
+        {
+          "word": "in place",
+          "def": "Already being used or working",
+          "ipa": "/ɪn pleɪs/",
+          "ex": [
+            "The new safety rules are now in place.",
+            "We need a plan in place before the storm.",
+            "The speed limit has been in place since 1990."
+          ]
+        },
+        {
+          "word": "policy institute",
+          "def": "An organization that studies government plans and actions",
+          "ipa": "/ˈpɑləsi ˈɪnstəˌtut/",
+          "ex": [
+            "She studies health care at a policy institute.",
+            "A policy institute published a report on housing costs.",
+            "The policy institute gives advice to lawmakers."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "Two powerful countries agreed to keep their trade peace for six more months. However, a plan to limit the sale of some computer chips could cause new trouble between them.",
+          "a": true,
+          "why": "The U.S. and China extended their truce to July 2027. China warned that it could respond if the U.S. went through with new limits on AI chips."
+        },
+        {
+          "s": "The U.S. and China gave their trade agreement extra time after American lawmakers voted against new limits on AI chips. In return, China ended its tariffs on U.S. goods.",
+          "a": false,
+          "why": "Close, but the bill to limit sales of AI chips got through Congress. The extension also did not bring down any tariffs."
+        },
+        {
+          "s": "Chinese and American companies opened a large factory together to build electric cars for buyers in Asia. The project will create thousands of jobs, but it needs more workers.",
+          "a": false,
+          "why": "This story is about a longer trade truce between two governments. It does not describe a new factory or a car project."
+        }
+      ],
+      "tf": [
+        {
+          "s": "The U.S. and China decided to let their trade truce end in January 2027.",
+          "a": false,
+          "why": "The truce was going to run out in January, but the two countries agreed to keep it for six more months."
+        },
+        {
+          "s": "China hit back after the U.S. raised tariffs on Chinese goods.",
+          "a": true,
+          "why": "China answered with its own tariffs and stopped shipments of rare earths."
+        },
+        {
+          "s": "China promised to buy more American farm products as part of the truce.",
+          "a": true,
+          "why": "In 2025, China agreed to buy more of these products and to scale back its limits on rare earths."
+        },
+        {
+          "s": "The extension of the truce lowered the tariffs between the two countries.",
+          "a": false,
+          "why": "The extension did not bring down the tariffs already in place."
+        },
+        {
+          "s": "China warned that it could respond to new U.S. limits on AI chips.",
+          "a": true,
+          "why": "China said it could act if the U.S. went through with the plan to limit sales of advanced chips."
+        },
+        {
+          "s": "An expert said the extension would end all trade tensions in 2027.",
+          "a": false,
+          "why": "She said the extension was good news, but she warned that tensions could flare up in 2027."
+        }
+      ]
+    },
+    {
       "id": "brazil-economy-shrinks-2026",
       "number": 343,
       "headline": "Brazil's economy shrinks for the first time since 2021",
