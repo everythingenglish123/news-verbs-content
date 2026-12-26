@@ -2,6 +2,492 @@
   "updated": "2026-12-26",
   "stories": [
     {
+      "id": "brazil-security-ministry-2026",
+      "number": 348,
+      "headline": "Brazil creates a new ministry to fight crime",
+      "badge": "Politics",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n348-brazil-security-ministry-2026-flat.webp",
+      "position": "center 55%",
+      "sources": [
+        {
+          "title": "Lula assina medida provisória que cria Ministério da Segurança Pública (Agência Brasil)",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-assina-medida-provisoria-que-cria-ministerio-da-seguranca-publico"
+        },
+        {
+          "title": "Congresso promulga Emenda com novo pacto federativo para a segurança (Agência Brasil)",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-com-novo-pacto-federativo-para-seguranca"
+        },
+        {
+          "title": "Brazil's Senate approves Lula's main bet to tackle criminal gangs (AP)",
+          "url": "https://www.news4jax.com/news/world/2026/11/04/brazils-senate-approves-lulas-main-bet-to-tackle-criminal-gangs/"
+        },
+        {
+          "title": "Ministério da Segurança Pública fica com PF e PRF; Abin vai para o MJ (Agência Brasil)",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministerio-da-seguranca-publica-fica-com-pf-e-prf-abin-vai-para-o-mj"
+        },
+        {
+          "title": "Brazil Moves to Create a Security Ministry (The Rio Times)",
+          "url": "https://www.riotimesonline.com/brazil-creates-public-security-ministry-alckmin/"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Brazil is changing how it fights [[organized crime]]. [[Lawmakers]] in Brazil's congress voted to change the country's [[constitution]]. On December 3, 2026, they made the change official at a [[ceremony]]. At the same event, Brazil's president signed a [[temporary order]] that works like a law. The order will {{split off}} a new [[ministry]] from the justice ministry. Brazil's vice president will {{head up}} this crime-fighting ministry from 2027.",
+          "verbs": [
+            {
+              "display": "split off",
+              "base": "split off",
+              "correct": "To separate a part from a larger group",
+              "wrong": "To take control of a smaller group",
+              "correctFirst": true,
+              "why": "Big companies sometimes split off a small business. The coach splits off the new players from the rest of the team. The temporary order will split off a new ministry from the justice ministry."
+            },
+            {
+              "display": "head up",
+              "base": "head up",
+              "correct": "To lead a group or an office",
+              "wrong": "To choose the workers for an office",
+              "correctFirst": false,
+              "why": "My aunt heads up the sales team at her company. A teacher usually heads up each school club. Brazil's vice president will head up the new crime-fighting ministry."
+            }
+          ]
+        },
+        {
+          "text": "In Brazil, crime is one of people's [[biggest worries]]. It was a [[key issue]] in the October 2026 [[presidential election]]. [[Criminal gangs]] have spread across the country. They now control parts of its forests. For decades, each of Brazil's states has run its own police. Under the change, national, state and city forces must {{team up}} and share information. The [[federal police]] will also {{dig into}} crimes that cross [[state lines]].",
+          "verbs": [
+            {
+              "display": "team up",
+              "base": "team up",
+              "correct": "To work together with others",
+              "wrong": "To follow the same rules",
+              "correctFirst": true,
+              "why": "Two neighbors team up to clean the park. Students often team up for big projects. Under the change, national, state and city forces must team up and share information."
+            },
+            {
+              "display": "dig into",
+              "base": "dig into",
+              "correct": "To study a problem to learn the facts",
+              "wrong": "To warn the public about a problem",
+              "correctFirst": false,
+              "why": "Reporters dig into how the city spends money. The bank digs into any strange payment on your card. The federal police will dig into crimes that cross state lines."
+            }
+          ]
+        },
+        {
+          "text": "The change is also [[tougher]] on gang leaders. They will be {{locked up}} in [[maximum-security prisons]]. It will be harder for them to {{get out}} early. The government can take money and [[property]] gained through crime. States and cities will get half of two national [[funds]] for security and prisons. The [[senate]] {{threw out}} a plan to [[punish]] people as adults from age 16, not 18.",
+          "verbs": [
+            {
+              "display": "locked up",
+              "base": "lock up",
+              "correct": "To send someone to prison",
+              "wrong": "To question someone for hours",
+              "correctFirst": true,
+              "why": "Judges lock up people who sell drugs. The state locks up drivers who hurt others while drunk. Gang leaders will be locked up in maximum-security prisons."
+            },
+            {
+              "display": "get out",
+              "base": "get out",
+              "correct": "To leave prison",
+              "wrong": "To have a trial",
+              "correctFirst": false,
+              "why": "Many prisoners get out early for good behavior. Some people get out of prison with no job and no home. It will be harder for gang leaders to get out early."
+            },
+            {
+              "display": "threw out",
+              "base": "throw out",
+              "correct": "To reject an idea or plan",
+              "wrong": "To change part of a plan",
+              "correctFirst": true,
+              "why": "The boss throws out bad ideas quickly. The city council often throws out plans that cost too much. The senate threw out a plan to punish people as adults from age 16."
+            }
+          ]
+        },
+        {
+          "text": "The new ministry will {{take over}} the federal police and the federal highway police. At the ceremony, Brazil's president let the vice president speak [[in his place]]. The vice president said the best way to fight crime is to {{cut off}} the [[flow of money]] to gangs. The head of Brazil's congress said states will keep control of their police. Brazil's congress must {{sign off on}} the order to make it law.",
+          "verbs": [
+            {
+              "display": "take over",
+              "base": "take over",
+              "correct": "To begin to control something",
+              "wrong": "To pay for part of something",
+              "correctFirst": false,
+              "why": "The new coach takes over the team next season. Big companies often take over smaller ones. The new ministry will take over the federal police."
+            },
+            {
+              "display": "cut off",
+              "base": "cut off",
+              "correct": "To stop the supply of something",
+              "wrong": "To follow the path of something",
+              "correctFirst": false,
+              "why": "The city cuts off water to homes that do not pay. Banks cut off loans to companies that break the law. The vice president wants to cut off the flow of money to gangs."
+            },
+            {
+              "display": "sign off on",
+              "base": "sign off on",
+              "correct": "To give official approval to",
+              "wrong": "To explain something to voters",
+              "correctFirst": true,
+              "why": "The boss signs off on every new hire. Parents sign off on school trips. Brazil's congress must sign off on the temporary order to make it law."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Split off",
+          "def": "To separate a part from a larger group",
+          "ipa": "/splɪt ɔf/",
+          "ex": [
+            "The company split off its phone business last spring.",
+            "Our town split off from the larger county in 1950.",
+            "The city split off a new school district from the old one."
+          ]
+        },
+        {
+          "verb": "Head up",
+          "def": "To lead a group or an office",
+          "ipa": "/hɛd ʌp/",
+          "ex": [
+            "She heads up the art department at our school.",
+            "He was asked to head up the new project.",
+            "A former nurse heads up the city's health office."
+          ]
+        },
+        {
+          "verb": "Team up",
+          "def": "To work together with others",
+          "ipa": "/tim ʌp/",
+          "ex": [
+            "The two bakeries teamed up to sell gift boxes.",
+            "Let's team up and finish this report faster.",
+            "Local farmers team up to buy seeds at a lower price."
+          ]
+        },
+        {
+          "verb": "Dig into",
+          "def": "To study a problem to learn the facts",
+          "ipa": "/dɪɡ ˈɪntu/",
+          "ex": [
+            "The detective dug into the old case again.",
+            "Our accountant dug into the company's records.",
+            "The newspaper is digging into the missing money."
+          ]
+        },
+        {
+          "verb": "Lock up",
+          "def": "To send someone to prison",
+          "ipa": "/lɑk ʌp/",
+          "ex": [
+            "The court locked him up for five years.",
+            "Some people want to lock up every thief.",
+            "They locked up the man who robbed the bank."
+          ]
+        },
+        {
+          "verb": "Get out",
+          "def": "To leave prison",
+          "ipa": "/ɡɛt aʊt/",
+          "ex": [
+            "Her brother got out of prison in March.",
+            "He will get out after serving half of his time.",
+            "When she got out, she found a job at a garage."
+          ]
+        },
+        {
+          "verb": "Throw out",
+          "def": "To reject an idea or plan",
+          "ipa": "/θroʊ aʊt/",
+          "ex": [
+            "The council threw out the plan for a new mall.",
+            "The team threw out my plan for a new logo.",
+            "Voters threw out the idea of a new tax."
+          ]
+        },
+        {
+          "verb": "Take over",
+          "def": "To begin to control something",
+          "ipa": "/teɪk ˈoʊvər/",
+          "ex": [
+            "Her son took over the family store last year.",
+            "A bigger airline took over the small company.",
+            "The state took over the failing school."
+          ]
+        },
+        {
+          "verb": "Cut off",
+          "def": "To stop the supply of something",
+          "ipa": "/kʌt ɔf/",
+          "ex": [
+            "The storm cut off power to the whole town.",
+            "The gas company cut off our heat by mistake.",
+            "The bank cut off his credit after he missed payments."
+          ]
+        },
+        {
+          "verb": "Sign off on",
+          "def": "To give official approval to",
+          "ipa": "/saɪn ɔf ɑn/",
+          "ex": [
+            "The mayor signed off on the new park.",
+            "My manager has to sign off on my vacation days.",
+            "The doctor signed off on her return to work."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "organized crime",
+          "def": "Crime done by large groups that plan it like a business",
+          "ipa": "/ˈɔrɡəˌnaɪzd kraɪm/",
+          "ex": [
+            "Organized crime often makes money from drugs.",
+            "The movie is about a family in organized crime.",
+            "Police in many countries work together against organized crime."
+          ]
+        },
+        {
+          "word": "lawmakers",
+          "def": "People who are chosen to make a country's laws",
+          "ipa": "/ˈlɔˌmeɪkərz/",
+          "ex": [
+            "Lawmakers voted on the new school law.",
+            "Many lawmakers want lower taxes for families.",
+            "The lawmakers met with farmers to hear their problems."
+          ]
+        },
+        {
+          "word": "constitution",
+          "def": "The main set of laws that a country follows",
+          "ipa": "/ˌkɑnstəˈtuʃən/",
+          "ex": [
+            "Students learn about the constitution in history class.",
+            "The constitution protects free speech.",
+            "Changing the constitution takes a lot of votes."
+          ]
+        },
+        {
+          "word": "ceremony",
+          "def": "A formal event for an important moment",
+          "ipa": "/ˈsɛrəˌmoʊni/",
+          "ex": [
+            "The wedding ceremony lasted one hour.",
+            "My parents came to my graduation ceremony.",
+            "The mayor spoke at the ceremony for the new bridge."
+          ]
+        },
+        {
+          "word": "temporary order",
+          "def": "An official rule that lasts only a short time",
+          "ipa": "/ˈtɛmpəˌrɛri ˈɔrdər/",
+          "ex": [
+            "The judge gave a temporary order to stop the building work.",
+            "A temporary order closed the beach for two weeks.",
+            "The city used a temporary order to limit water use."
+          ]
+        },
+        {
+          "word": "ministry",
+          "def": "A large government department with its own leader",
+          "ipa": "/ˈmɪnəstri/",
+          "ex": [
+            "The health ministry shared new advice about the flu.",
+            "She works for the ministry of education.",
+            "Each ministry has its own budget."
+          ]
+        },
+        {
+          "word": "biggest worries",
+          "def": "The things that make people most afraid or upset",
+          "ipa": "/ˈbɪɡəst ˈwɜriz/",
+          "ex": [
+            "Money is one of my biggest worries.",
+            "Her biggest worries are her health and her job.",
+            "Rent is among the biggest worries for young people."
+          ]
+        },
+        {
+          "word": "key issue",
+          "def": "A very important topic or problem",
+          "ipa": "/ki ˈɪʃu/",
+          "ex": [
+            "Health care is a key issue for older voters.",
+            "Safety was the key issue at the school meeting.",
+            "Prices are a key issue in every election."
+          ]
+        },
+        {
+          "word": "presidential election",
+          "def": "A vote to choose a country's president",
+          "ipa": "/ˌprɛzəˈdɛnʃəl ɪˈlɛkʃən/",
+          "ex": [
+            "The presidential election takes place every four years.",
+            "Many young people voted in the presidential election.",
+            "The TV station showed the presidential election results all night."
+          ]
+        },
+        {
+          "word": "criminal gangs",
+          "def": "Groups of people who commit crimes together",
+          "ipa": "/ˈkrɪmənəl ɡæŋz/",
+          "ex": [
+            "Criminal gangs sell drugs in some cities.",
+            "The police arrested members of two criminal gangs.",
+            "Criminal gangs often try to hire young people."
+          ]
+        },
+        {
+          "word": "federal police",
+          "def": "Police who work for the national government, not for one state or city",
+          "ipa": "/ˈfɛdərəl pəˈlis/",
+          "ex": [
+            "The federal police arrested three men at the airport.",
+            "Her brother works for the federal police.",
+            "The federal police can work in every state."
+          ]
+        },
+        {
+          "word": "state lines",
+          "def": "The borders between states in one country",
+          "ipa": "/steɪt laɪnz/",
+          "ex": [
+            "We drove across state lines to visit my uncle.",
+            "Some laws change when you cross state lines.",
+            "The company ships its products across state lines."
+          ]
+        },
+        {
+          "word": "tougher",
+          "def": "Stricter and harder on people who break rules",
+          "ipa": "/ˈtʌfər/",
+          "ex": [
+            "The school is tougher on students who cheat.",
+            "Many voters want tougher laws on drunk driving.",
+            "The new coach is tougher than the old one."
+          ]
+        },
+        {
+          "word": "maximum-security prisons",
+          "def": "Prisons with the strictest rules and most guards",
+          "ipa": "/ˈmæksəməm sɪˈkjʊrəti ˈprɪzənz/",
+          "ex": [
+            "Maximum-security prisons hold the most dangerous people.",
+            "Visits are very short in maximum-security prisons.",
+            "The state is building two new maximum-security prisons."
+          ]
+        },
+        {
+          "word": "property",
+          "def": "Things that someone owns, like land, homes or cars",
+          "ipa": "/ˈprɑpərti/",
+          "ex": [
+            "The family sold its property near the lake.",
+            "Please do not touch other people's property.",
+            "The thief left the stolen property in a car."
+          ]
+        },
+        {
+          "word": "funds",
+          "def": "Amounts of money kept for a special use",
+          "ipa": "/fʌndz/",
+          "ex": [
+            "The school has two funds, one for sports and one for music.",
+            "Our town keeps funds to fix old roads and bridges.",
+            "The club spends its funds on trips and new uniforms."
+          ]
+        },
+        {
+          "word": "senate",
+          "def": "One of the two groups of lawmakers in a country's congress",
+          "ipa": "/ˈsɛnət/",
+          "ex": [
+            "The senate voted on the new tax law.",
+            "The plan still needs a vote in the senate.",
+            "She worked in the senate for twelve years."
+          ]
+        },
+        {
+          "word": "punish",
+          "def": "To make someone suffer because they did something wrong",
+          "ipa": "/ˈpʌnɪʃ/",
+          "ex": [
+            "The school will punish students who cheat.",
+            "Judges can punish drivers who break the law.",
+            "My parents did not punish me for the broken window."
+          ]
+        },
+        {
+          "word": "in his place",
+          "def": "Instead of him, doing what he would do",
+          "ipa": "/ɪn hɪz pleɪs/",
+          "ex": [
+            "My dad was sick, so my uncle drove us in his place.",
+            "The coach could not come, so his assistant spoke in his place.",
+            "Tom was busy, so his sister went to the party in his place."
+          ]
+        },
+        {
+          "word": "flow of money",
+          "def": "The way money moves from one person or place to another",
+          "ipa": "/floʊ əv ˈmʌni/",
+          "ex": [
+            "The bank watches the flow of money in and out of accounts.",
+            "A new tax can slow the flow of money to small towns.",
+            "Tourism brings a steady flow of money to the island."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "Brazil changed its constitution so that national, state and city police fight gangs together. It is also creating a separate ministry to fight crime that begins work in 2027.",
+          "a": true,
+          "why": "The constitution now asks all police forces to team up. A new ministry will split off from the justice ministry and take over the federal police."
+        },
+        {
+          "s": "Each state in Brazil handed its police to a new national office that will fight crime. The vice president will lead this office, and states will no longer control any officers.",
+          "a": false,
+          "why": "Close, but states keep control of their police. The new ministry will only take over the federal police forces."
+        },
+        {
+          "s": "Brazil hired thousands of new officers to guard its borders before a big sports event next year. Most of them will work in the far south of the country for the next two years.",
+          "a": false,
+          "why": "Brazil changed its constitution and is creating a new ministry to fight crime. Nothing was said about new border officers."
+        }
+      ],
+      "tf": [
+        {
+          "s": "Brazil's vice president will head up the new crime-fighting ministry.",
+          "a": true,
+          "why": "He was chosen to lead the ministry when it starts work in 2027."
+        },
+        {
+          "s": "National, state and city forces must work alone under the change.",
+          "a": false,
+          "why": "They must team up and share information to fight crime."
+        },
+        {
+          "s": "Gang leaders will be locked up in maximum-security prisons.",
+          "a": true,
+          "why": "The change is tougher on gang leaders and sends them to these prisons."
+        },
+        {
+          "s": "The change makes it easier for gang leaders to get out of prison early.",
+          "a": false,
+          "why": "It makes it harder for them to get out early."
+        },
+        {
+          "s": "The vice president wants to cut off the flow of money to gangs.",
+          "a": true,
+          "why": "At the ceremony, he said this is the best way to fight crime."
+        },
+        {
+          "s": "The new ministry will stay part of the justice ministry.",
+          "a": false,
+          "why": "The order will split off the new ministry from the justice ministry."
+        }
+      ]
+    },
+    {
       "id": "canada-cash-rush-2026",
       "number": 347,
       "headline": "Canadians rush for cash after a cyberattack warning",
