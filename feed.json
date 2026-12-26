@@ -1,6 +1,486 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "stories": [
+    {
+      "id": "meta-ai-photo-labels-2026",
+      "number": 346,
+      "headline": "Instagram and Facebook want labels on AI photos",
+      "badge": "Money",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n346-meta-ai-photo-labels-2026-flat.webp",
+      "position": "center 40%",
+      "sources": [
+        {
+          "title": "Instagram bans 'unlabeled realistic AI content' from recommendations (The Verge)",
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+        },
+        {
+          "title": "Instagram cracks down on undisclosed realistic AI-generated content (TechCrunch)",
+          "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+        },
+        {
+          "title": "Meta will start penalizing accounts that don't label 'realistic' AI content (Engadget)",
+          "url": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/"
+        },
+        {
+          "title": "Evolving Our Approach to Labeling AI-Generated Content on Instagram (Instagram for Creators)",
+          "url": "https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Some pictures made with AI now look like real photos. On December 2, 2026, Meta, the company that owns Instagram and Facebook, started to {{roll out}} new rules for these images. The company wants to {{crack down}} on [[realistic]] AI pictures that do not carry a [[label]] saying AI made them. Many [[viewers]] cannot easily {{tell these images apart}} from real photos.",
+          "verbs": [
+            {
+              "display": "roll out",
+              "base": "roll out",
+              "correct": "To begin to use new rules",
+              "wrong": "To ask users about new rules",
+              "correctFirst": true,
+              "why": "Many schools roll out new rules in September. Banks roll out new safety rules for online payments. On December 2, 2026, Meta started to roll out new rules for realistic AI pictures."
+            },
+            {
+              "display": "crack down",
+              "base": "crack down",
+              "correct": "To act strictly to stop something",
+              "wrong": "To teach people about something",
+              "correctFirst": false,
+              "why": "Police crack down on fast drivers near schools. Many cities crack down on loud parties at night. Meta wants to crack down on realistic AI pictures that do not carry a label."
+            },
+            {
+              "display": "tell these images apart",
+              "base": "tell apart",
+              "correct": "To see how two things are different",
+              "wrong": "To choose which of two things is better",
+              "correctFirst": true,
+              "why": "Most people cannot tell the twins apart. Some shoppers cannot tell fake bags apart from real ones. Many viewers cannot easily tell AI images apart from real photos."
+            }
+          ]
+        },
+        {
+          "text": "Before this change, the rule on AI labels [[covered]] only video and audio. Now it also covers [[still images]]. If viewers could {{mix up}} an AI picture with a real photo, it needs a label. People can still {{put up}} realistic AI images if they label them. The rule does not cover cartoons or photos with only [[minor edits]] made with AI.",
+          "verbs": [
+            {
+              "display": "mix up",
+              "base": "mix up",
+              "correct": "To think one thing is another",
+              "wrong": "To compare one thing to another",
+              "correctFirst": false,
+              "why": "Young kids often mix up left and right. My grandma mixes up my name with my brother's name. If viewers could mix up an AI picture with a real photo, it needs a label."
+            },
+            {
+              "display": "put up",
+              "base": "put up",
+              "correct": "To share something online",
+              "wrong": "To sell something online",
+              "correctFirst": true,
+              "why": "My sister puts up a new photo every day. Many restaurants put up their menus online. People can still put up realistic AI images on Instagram if they label them."
+            }
+          ]
+        },
+        {
+          "text": "If a post needs a label but has none, it will be {{left out}} of [[recommendations]]. These are posts Instagram shows to people who do not [[follow]] the account. If an account [[repeatedly]] breaks the rule, it could lose recommendations for all its posts. Instagram says the label itself does not {{push a post down}}. The app sends a [[notice]] when a post loses recommendations. The owner can add a label or ask Instagram to {{look into}} the decision.",
+          "verbs": [
+            {
+              "display": "left out",
+              "base": "leave out",
+              "correct": "To not include something",
+              "wrong": "To move something to the end",
+              "correctFirst": false,
+              "why": "The teacher leaves out the hardest questions. Some maps leave out small roads. If a post needs a label but has none, it will be left out of recommendations."
+            },
+            {
+              "display": "push a post down",
+              "base": "push down",
+              "correct": "To make something appear lower",
+              "wrong": "To prove that something is false",
+              "correctFirst": true,
+              "why": "A bad review pushes a restaurant down on the list. Two losses push a team down in the rankings. Instagram says the label itself does not push a post down."
+            },
+            {
+              "display": "look into",
+              "base": "look into",
+              "correct": "To study a problem to learn the facts",
+              "wrong": "To change something that was a mistake",
+              "correctFirst": false,
+              "why": "The bank looks into every strange payment. Our manager looks into each complaint from a customer. The owner of a post can ask Instagram to look into the decision."
+            }
+          ]
+        },
+        {
+          "text": "Before someone posts, a warning {{pops up}} if a file carries signs of AI, such as a [[watermark]] from the tool that made it. Some [[editing tools]] can {{set off}} this warning too. Instagram also added a label for photos it can [[confirm]] came from its own camera, even after [[cropping]]. The company is not {{taking down}} AI images. It only limits how far images without a label [[spread]]. It [[admits]] its [[detection tools]] can [[make mistakes]].",
+          "verbs": [
+            {
+              "display": "pops up",
+              "base": "pop up",
+              "correct": "To suddenly be seen on a screen",
+              "wrong": "To be sent to someone by email",
+              "correctFirst": true,
+              "why": "An ad pops up when I open the game. A message pops up when my battery is low. Before someone posts, a warning pops up if a file carries signs of AI."
+            },
+            {
+              "display": "set off",
+              "base": "set off",
+              "correct": "To make a warning start",
+              "wrong": "To change what a warning says",
+              "correctFirst": false,
+              "why": "Smoke from the toast sets off the alarm. A small cat sometimes sets off our door alarm. Some editing tools can set off Instagram's AI warning too."
+            },
+            {
+              "display": "taking down",
+              "base": "take down",
+              "correct": "To remove something from a website",
+              "wrong": "To check something before it is posted",
+              "correctFirst": true,
+              "why": "The store takes down old ads from its website every month. The school takes down a post if it has a mistake. Instagram is not taking down AI images that have no label."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Roll out",
+          "def": "To begin to use new rules",
+          "ipa": "/roʊl aʊt/",
+          "ex": [
+            "The city rolled out new parking rules last spring.",
+            "Our bank is rolling out new rules for online payments.",
+            "The school rolled out a new phone rule in March."
+          ]
+        },
+        {
+          "verb": "Crack down",
+          "def": "To act strictly to stop something",
+          "ipa": "/kræk daʊn/",
+          "ex": [
+            "The city is cracking down on illegal parking.",
+            "The new principal cracked down on cheating.",
+            "Police cracked down on people selling fake tickets."
+          ]
+        },
+        {
+          "verb": "Tell apart",
+          "def": "To see how two things are different",
+          "ipa": "/tɛl əˈpɑrt/",
+          "ex": [
+            "I can't tell their two dogs apart.",
+            "Can you tell these two coins apart?",
+            "It is hard to tell fake bills apart from real money."
+          ]
+        },
+        {
+          "verb": "Mix up",
+          "def": "To think one thing is another",
+          "ipa": "/mɪks ʌp/",
+          "ex": [
+            "I often mixed up the two sisters at first.",
+            "The waiter mixed up our orders.",
+            "She mixed up the dates and came a day early."
+          ]
+        },
+        {
+          "verb": "Put up",
+          "def": "To share something online",
+          "ipa": "/pʊt ʌp/",
+          "ex": [
+            "He put up a video of his trip to Florida.",
+            "The museum put up photos of its new paintings online.",
+            "She puts up a recipe on her blog every week."
+          ]
+        },
+        {
+          "verb": "Leave out",
+          "def": "To not include something",
+          "ipa": "/liv aʊt/",
+          "ex": [
+            "The report left out an important number.",
+            "Please don't leave out your phone number.",
+            "The movie leaves out a few parts of the book."
+          ]
+        },
+        {
+          "verb": "Push down",
+          "def": "To make something appear lower",
+          "ipa": "/pʊʃ daʊn/",
+          "ex": [
+            "Two bad games pushed the team down in the rankings.",
+            "Newer videos pushed her post down on the page.",
+            "A few bad reviews pushed the hotel down on the list."
+          ]
+        },
+        {
+          "verb": "Look into",
+          "def": "To study a problem to learn the facts",
+          "ipa": "/lʊk ˈɪntu/",
+          "ex": [
+            "The police are looking into the fire.",
+            "The school will look into the problem.",
+            "We asked the airline to look into our lost bag."
+          ]
+        },
+        {
+          "verb": "Pop up",
+          "def": "To suddenly be seen on a screen",
+          "ipa": "/pɑp ʌp/",
+          "ex": [
+            "A window popped up and asked for my password.",
+            "Ads keep popping up on this website.",
+            "A reminder pops up on my phone at eight."
+          ]
+        },
+        {
+          "verb": "Set off",
+          "def": "To make a warning start",
+          "ipa": "/sɛt ɔf/",
+          "ex": [
+            "Burnt toast set off the smoke alarm.",
+            "Someone set off a car alarm at midnight.",
+            "A bag left on the floor set off the airport alarm."
+          ]
+        },
+        {
+          "verb": "Take down",
+          "def": "To remove something from a website",
+          "ipa": "/teɪk daʊn/",
+          "ex": [
+            "The company took down the false ad from its website.",
+            "She took down the photo from her profile after her friend complained.",
+            "The website took down the video in one hour."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "realistic",
+          "def": "Looking like the real thing",
+          "ipa": "/ˌriəˈlɪstɪk/",
+          "ex": [
+            "The toy dinosaur looks very realistic.",
+            "The game has realistic pictures of big cities.",
+            "She paints realistic flowers."
+          ]
+        },
+        {
+          "word": "label",
+          "def": "A short note that gives information about something",
+          "ipa": "/ˈleɪbəl/",
+          "ex": [
+            "Read the label before you take the medicine.",
+            "The label on the shirt says it is cotton.",
+            "Every box has a label with an address."
+          ]
+        },
+        {
+          "word": "viewers",
+          "def": "People who watch or look at something",
+          "ipa": "/ˈvjuərz/",
+          "ex": [
+            "The show has millions of viewers.",
+            "Many viewers called the station after the news.",
+            "The painting makes viewers feel calm."
+          ]
+        },
+        {
+          "word": "covered",
+          "def": "Applied to something or included it",
+          "ipa": "/ˈkʌvərd/",
+          "ex": [
+            "The old rule covered only full-time workers.",
+            "The dress code covered teachers as well as students.",
+            "The school's phone rule covered tablets too."
+          ]
+        },
+        {
+          "word": "still images",
+          "def": "Pictures that do not move",
+          "ipa": "/stɪl ˈɪmɪdʒɪz/",
+          "ex": [
+            "The museum shows still images from old movies.",
+            "My camera can take video and still images.",
+            "The website uses still images instead of videos."
+          ]
+        },
+        {
+          "word": "minor edits",
+          "def": "Small changes to a photo, video or text",
+          "ipa": "/ˈmaɪnər ˈɛdɪts/",
+          "ex": [
+            "The editor made a few minor edits to my story.",
+            "The photo needed only minor edits.",
+            "My boss asked for minor edits to the report."
+          ]
+        },
+        {
+          "word": "recommendations",
+          "def": "Things an app or person suggests you might like",
+          "ipa": "/ˌrɛkəmɛnˈdeɪʃənz/",
+          "ex": [
+            "The app gives me movie recommendations every night.",
+            "My friend's book recommendations are always good.",
+            "The store's website shows recommendations based on what you buy."
+          ]
+        },
+        {
+          "word": "follow",
+          "def": "To choose to see someone's posts on an app",
+          "ipa": "/ˈfɑloʊ/",
+          "ex": [
+            "I follow my favorite chef on Instagram.",
+            "Many students follow their school's page.",
+            "Do you follow any news accounts?"
+          ]
+        },
+        {
+          "word": "repeatedly",
+          "def": "Many times",
+          "ipa": "/rɪˈpitɪdli/",
+          "ex": [
+            "The phone rang repeatedly during the meeting.",
+            "He was repeatedly late for work.",
+            "The teacher repeatedly asked for quiet."
+          ]
+        },
+        {
+          "word": "notice",
+          "def": "A short message that tells you about something",
+          "ipa": "/ˈnoʊtɪs/",
+          "ex": [
+            "The landlord sent a notice about the rent increase.",
+            "We got a notice that the library will close early.",
+            "A notice on the door said the store was closed."
+          ]
+        },
+        {
+          "word": "watermark",
+          "def": "A mark on a picture that shows who made it",
+          "ipa": "/ˈwɔtərˌmɑrk/",
+          "ex": [
+            "The photographer adds a watermark to every photo.",
+            "You can see a light watermark in the corner.",
+            "The free version of the app puts a watermark on your video."
+          ]
+        },
+        {
+          "word": "editing tools",
+          "def": "Programs used to change photos or videos",
+          "ipa": "/ˈɛdɪtɪŋ tulz/",
+          "ex": [
+            "My phone has simple editing tools for photos.",
+            "She learned to use editing tools for her videos.",
+            "Good editing tools can make old photos look new."
+          ]
+        },
+        {
+          "word": "confirm",
+          "def": "To show that something is true",
+          "ipa": "/kənˈfɜrm/",
+          "ex": [
+            "The doctor confirmed that my arm was broken.",
+            "The photo confirmed that he was at the party.",
+            "Tests confirmed that the water was safe."
+          ]
+        },
+        {
+          "word": "cropping",
+          "def": "Making a photo smaller by cutting its edges",
+          "ipa": "/ˈkrɑpɪŋ/",
+          "ex": [
+            "Cropping can remove a stranger from your picture.",
+            "After cropping, the photo looked much better.",
+            "She is cropping the photo for her profile."
+          ]
+        },
+        {
+          "word": "spread",
+          "def": "To move to more and more people",
+          "ipa": "/sprɛd/",
+          "ex": [
+            "Bad news can spread very fast.",
+            "The story spread across the school in one day.",
+            "Colds spread easily in winter."
+          ]
+        },
+        {
+          "word": "admits",
+          "def": "Says that something bad or wrong is true",
+          "ipa": "/ədˈmɪts/",
+          "ex": [
+            "He admits that he forgot her birthday.",
+            "The coach admits the team played badly.",
+            "She admits she was wrong about the date."
+          ]
+        },
+        {
+          "word": "detection tools",
+          "def": "Programs or machines that find something",
+          "ipa": "/dɪˈtɛkʃən tulz/",
+          "ex": [
+            "Banks use detection tools to stop fake payments.",
+            "Schools use detection tools to find copied essays.",
+            "Airports have detection tools for metal objects."
+          ]
+        },
+        {
+          "word": "make mistakes",
+          "def": "Do something wrong without meaning to",
+          "ipa": "/meɪk mɪˈsteɪks/",
+          "ex": [
+            "People make mistakes when they learn a language.",
+            "Tired workers make mistakes more often.",
+            "It is fine to make mistakes in practice."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "Instagram and Facebook now ask people to label AI pictures that look like real photos. Posts that skip this step can lose the chance to reach people who do not follow the account.",
+          "a": true,
+          "why": "The new rules cover realistic AI images. Unlabeled ones are left out of recommendations, but they are not taken down."
+        },
+        {
+          "s": "Instagram and Facebook have started to remove realistic AI images unless people mark them clearly. Anyone who does add the note will also see fewer people view their pictures.",
+          "a": false,
+          "why": "Close, but Instagram is not taking down AI images. The label itself does not push a post down."
+        },
+        {
+          "s": "Instagram and Facebook plan to let users pay a monthly fee to hide all ads from their feed. The company says this option will first be offered in a small number of countries.",
+          "a": false,
+          "why": "Meta's news was about new rules that ask people to label realistic AI pictures. There was no paid plan without ads."
+        }
+      ],
+      "tf": [
+        {
+          "s": "Meta started to roll out new rules for realistic AI pictures.",
+          "a": true,
+          "why": "On December 2, 2026, Meta, the owner of Instagram and Facebook, started new rules that ask for labels on AI pictures that look real."
+        },
+        {
+          "s": "The label rule already covered still images before this change.",
+          "a": false,
+          "why": "Before, the rule covered only video and audio. Meta started to roll out the rule for still images on December 2, 2026."
+        },
+        {
+          "s": "Unlabeled realistic AI posts are left out of recommendations.",
+          "a": true,
+          "why": "Instagram does not show these posts to people who do not follow the account."
+        },
+        {
+          "s": "Instagram is taking down every AI picture that has no label.",
+          "a": false,
+          "why": "The company is not taking down AI images. It only limits how far images without a label spread."
+        },
+        {
+          "s": "Instagram says the AI label itself pushes a post down.",
+          "a": false,
+          "why": "The label itself does not push a post down. Only posts without a needed label lose recommendations."
+        },
+        {
+          "s": "A warning pops up when a file carries signs of AI tools.",
+          "a": true,
+          "why": "Before someone posts, the app warns them if the file has signs such as a watermark."
+        }
+      ]
+    },
     {
       "id": "clothing-rental-everyday-2026",
       "number": 345,
