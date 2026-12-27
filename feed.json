@@ -2,6 +2,520 @@
   "updated": "2026-12-27",
   "stories": [
     {
+      "id": "meta-smart-glasses-dutch-ban-2026",
+      "number": 350,
+      "headline": "Dutch court stops sales of Meta's smart glasses",
+      "badge": "Technology",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n350-meta-smart-glasses-dutch-ban-2026-flat.webp",
+      "position": "center 40%",
+      "sources": [
+        {
+          "title": "Dutch court orders Meta to halt sales of smart glasses in Netherlands (CNBC)",
+          "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
+        },
+        {
+          "title": "Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns (ABC News)",
+          "url": "https://abcnews.com/International/wireStory/dutch-court-bans-sales-meta-glasses-netherlands-citing-139164747"
+        },
+        {
+          "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears (Al Jazeera)",
+          "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "On December 24, 2026, a court in the Netherlands ordered Meta to stop selling its smart glasses there. Meta owns Facebook and Instagram. Its glasses have a camera and can [[record]] video. They first {{came out}} in 2021, and sales later {{took off}}. More than 7 million [[pairs]] were sold worldwide in 2025. The [[interim]] [[ruling]] did not stop people from wearing the glasses.",
+          "verbs": [
+            {
+              "display": "came out",
+              "base": "come out",
+              "correct": "To become available to buy",
+              "wrong": "To become cheaper to buy",
+              "correctFirst": true,
+              "why": "A new version of this phone comes out every fall. Her favorite writer's books usually come out in May. Meta's smart glasses first came out in 2021."
+            },
+            {
+              "display": "took off",
+              "base": "take off",
+              "correct": "To become successful very quickly",
+              "wrong": "To become more common online",
+              "correctFirst": false,
+              "why": "Some small businesses take off in their first year. A new game often takes off when students tell their friends. Sales of Meta's smart glasses took off after 2021."
+            }
+          ]
+        },
+        {
+          "text": "The court said the glasses looked like [[ordinary]] glasses, which helped them {{blend in}}. A small light {{comes on}} when someone is recording, but in the court's view, the light did not warn others well enough. The court said people could be filmed [[without their knowledge]]. It added that any normal-looking glasses might have a camera, and this could make people {{hold back}} around others.",
+          "verbs": [
+            {
+              "display": "blend in",
+              "base": "blend in",
+              "correct": "To look normal and not be noticed",
+              "wrong": "To pass safety checks without trouble",
+              "correctFirst": true,
+              "why": "The gray cat blends in on the stone steps. Police officers without uniforms blend in at big concerts. The smart glasses looked like ordinary glasses, which helped them blend in."
+            },
+            {
+              "display": "comes on",
+              "base": "come on",
+              "correct": "To start working",
+              "wrong": "To change color",
+              "correctFirst": false,
+              "why": "The porch light comes on when it gets dark. The heat comes on at six every morning. A small light comes on when someone records with the glasses."
+            },
+            {
+              "display": "hold back",
+              "base": "hold back",
+              "correct": "To not act or speak freely",
+              "wrong": "To become angry very easily",
+              "correctFirst": true,
+              "why": "Shy students often hold back in class discussions. I hold back when my boss is in the room. The court said people might hold back around others because any glasses might have a camera."
+            }
+          ]
+        },
+        {
+          "text": "Three Dutch groups {{took on}} Meta in court. One protects [[consumers]], and the other two work for [[digital rights]]. Meta argued that only users were [[responsible]] for [[misuse]]. The court {{threw out}} that argument. It said users were responsible for their actions, but Meta also had a [[duty]] to {{build in}} strong [[safeguards]]. The court also said Meta could not use recordings of people living in the Netherlands to [[train]] AI. If Meta did not [[obey]], [[fines]] of 100,000 euros a day would {{kick in}} on January 18, 2027. They would stop at 10 million euros.",
+          "verbs": [
+            {
+              "display": "took on",
+              "base": "take on",
+              "correct": "To challenge someone powerful",
+              "wrong": "To give someone expert advice",
+              "correctFirst": false,
+              "why": "Small stores take on big companies every day. In this movie, a young lawyer takes on a rich factory owner. Three Dutch groups took on Meta in court."
+            },
+            {
+              "display": "threw out",
+              "base": "throw out",
+              "correct": "To officially refuse to accept something",
+              "wrong": "To delay a decision about something",
+              "correctFirst": true,
+              "why": "Judges throw out cases that have no evidence. The city throws out complaints that arrive too late. The court threw out Meta's argument about users."
+            },
+            {
+              "display": "build in",
+              "base": "build in",
+              "correct": "To make something part of a product",
+              "wrong": "To test something before selling it",
+              "correctFirst": false,
+              "why": "Many car companies build in cameras to help drivers park. This phone maker builds in a strong flashlight. The court said Meta had a duty to build in strong safeguards."
+            },
+            {
+              "display": "kick in",
+              "base": "kick in",
+              "correct": "To start to have an effect",
+              "wrong": "To become twice as large",
+              "correctFirst": true,
+              "why": "The medicine kicks in after about 20 minutes. Lower ticket prices kick in after 5 p.m. The daily fines would kick in on January 18, 2027, if Meta did not obey."
+            }
+          ]
+        },
+        {
+          "text": "Meta did not {{back down}}. It said the court was wrong about how its products worked and promised to [[appeal]]. It {{stood by}} its glasses, saying they protected [[privacy]] much better than smartphones. A Dutch [[eyewear chain]] had stopped selling the glasses earlier in 2026. In October 2026, Norway's government {{came up with}} a plan for a [[temporary ban]] on smart glasses in places like schools, health care buildings, and gyms with [[locker rooms]].",
+          "verbs": [
+            {
+              "display": "back down",
+              "base": "back down",
+              "correct": "To stop defending your side",
+              "wrong": "To answer questions right away",
+              "correctFirst": false,
+              "why": "My brother never backs down in an argument. Sometimes a company backs down when its workers complain. Meta did not back down after the ruling and said it would appeal."
+            },
+            {
+              "display": "stood by",
+              "base": "stand by",
+              "correct": "To continue to support something",
+              "wrong": "To change the design of something",
+              "correctFirst": true,
+              "why": "The reporter stands by her story when people question it. Good companies stand by their products. Meta stood by its glasses after the ruling."
+            },
+            {
+              "display": "came up with",
+              "base": "come up with",
+              "correct": "To create an idea or a plan",
+              "wrong": "To ask experts to check a plan",
+              "correctFirst": false,
+              "why": "My daughter comes up with a new game every weekend. Our team comes up with ideas at the Monday meeting. Norway's government came up with a plan for a temporary ban in some places."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Come out",
+          "def": "To become available to buy",
+          "ipa": "/kʌm aʊt/",
+          "ex": [
+            "The band's new album came out on Friday.",
+            "When does the next model come out?",
+            "This video game came out ten years ago."
+          ]
+        },
+        {
+          "verb": "Take off",
+          "def": "To become successful very quickly",
+          "ipa": "/teɪk ɔf/",
+          "ex": [
+            "Her online store took off last spring.",
+            "The singer's career took off after one song.",
+            "Nobody expected the little restaurant to take off."
+          ]
+        },
+        {
+          "verb": "Blend in",
+          "def": "To look normal and not be noticed",
+          "ipa": "/blɛnd ɪn/",
+          "ex": [
+            "He wore a plain jacket to blend in with the crowd.",
+            "The green frog blends in with the leaves.",
+            "She wanted to blend in, so she dressed like everyone else."
+          ]
+        },
+        {
+          "verb": "Come on",
+          "def": "To start working",
+          "ipa": "/kʌm ɑn/",
+          "ex": [
+            "The lights came on when I opened the door.",
+            "A red light comes on when the battery is low.",
+            "The air conditioner didn't come on last night."
+          ]
+        },
+        {
+          "verb": "Hold back",
+          "def": "To not act or speak freely",
+          "ipa": "/hoʊld bæk/",
+          "ex": [
+            "Don't hold back if you have something to say.",
+            "He held back at the meeting because his manager was there.",
+            "She never holds back when she talks about politics."
+          ]
+        },
+        {
+          "verb": "Take on",
+          "def": "To challenge someone powerful",
+          "ipa": "/teɪk ɑn/",
+          "ex": [
+            "A group of parents took on the school district.",
+            "The small airline took on its biggest competitor.",
+            "She isn't afraid to take on powerful people."
+          ]
+        },
+        {
+          "verb": "Throw out",
+          "def": "To officially refuse to accept something",
+          "ipa": "/θroʊ aʊt/",
+          "ex": [
+            "The judge threw out the case after one hour.",
+            "The committee threw out his request.",
+            "The court could throw out the new rule."
+          ]
+        },
+        {
+          "verb": "Build in",
+          "def": "To make something part of a product",
+          "ipa": "/bɪld ɪn/",
+          "ex": [
+            "The company built in a lock to protect children.",
+            "They built in an alarm that rings when the door is open.",
+            "The designers built in extra pockets."
+          ]
+        },
+        {
+          "verb": "Kick in",
+          "def": "To start to have an effect",
+          "ipa": "/kɪk ɪn/",
+          "ex": [
+            "The new tax kicks in next month.",
+            "My coffee hasn't kicked in yet.",
+            "The discount kicked in after my third order."
+          ]
+        },
+        {
+          "verb": "Back down",
+          "def": "To stop defending your side",
+          "ipa": "/bæk daʊn/",
+          "ex": [
+            "Neither side wanted to back down.",
+            "The landlord backed down and lowered the rent.",
+            "She knew she was right, so she didn't back down."
+          ]
+        },
+        {
+          "verb": "Stand by",
+          "def": "To continue to support something",
+          "ipa": "/stænd baɪ/",
+          "ex": [
+            "I stand by my decision.",
+            "The scientists stood by their results.",
+            "The coach stood by his plan after the team lost."
+          ]
+        },
+        {
+          "verb": "Come up with",
+          "def": "To create an idea or a plan",
+          "ipa": "/kʌm ʌp wɪð/",
+          "ex": [
+            "We came up with a name for the puppy.",
+            "Can you come up with a better plan?",
+            "She came up with a simple way to save water."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "record",
+          "def": "To save sounds or moving pictures with a device",
+          "ipa": "/rɪˈkɔrd/",
+          "ex": [
+            "I record my daughter's piano concerts.",
+            "The camera can record for two hours.",
+            "Did you record the meeting?"
+          ]
+        },
+        {
+          "word": "pairs",
+          "def": "Things with two matching parts, like glasses or pants",
+          "ipa": "/pɛrz/",
+          "ex": [
+            "She owns four pairs of sunglasses.",
+            "I packed three pairs of jeans.",
+            "The classroom has ten pairs of scissors."
+          ]
+        },
+        {
+          "word": "interim",
+          "def": "Used for a short time, until a final decision or person replaces it",
+          "ipa": "/ˈɪntərəm/",
+          "ex": [
+            "The school has an interim principal this year.",
+            "The judge gave an interim decision in May.",
+            "She was the interim manager for six months."
+          ]
+        },
+        {
+          "word": "ruling",
+          "def": "An official decision by a court",
+          "ipa": "/ˈrulɪŋ/",
+          "ex": [
+            "The judge will announce her ruling on Monday.",
+            "The family was happy with the ruling.",
+            "The ruling changed how schools use cameras."
+          ]
+        },
+        {
+          "word": "ordinary",
+          "def": "Normal, not special or different",
+          "ipa": "/ˈɔrdəˌnɛri/",
+          "ex": [
+            "It was an ordinary Tuesday morning.",
+            "They live in an ordinary house.",
+            "This looks like an ordinary pen."
+          ]
+        },
+        {
+          "word": "without their knowledge",
+          "def": "When they do not know that something is happening",
+          "ipa": "/wɪˈðaʊt ðɛr ˈnɑlɪdʒ/",
+          "ex": [
+            "He sold his parents' car without their knowledge.",
+            "Someone used their names without their knowledge.",
+            "The company changed the workers' hours without their knowledge."
+          ]
+        },
+        {
+          "word": "consumers",
+          "def": "People who buy and use products or services",
+          "ipa": "/kənˈsumərz/",
+          "ex": [
+            "Consumers want lower prices.",
+            "The new law protects consumers.",
+            "Many consumers read reviews before they buy."
+          ]
+        },
+        {
+          "word": "digital rights",
+          "def": "People's rights when they use the internet and technology",
+          "ipa": "/ˈdɪdʒɪtəl raɪts/",
+          "ex": [
+            "The lawyer wrote a book about digital rights.",
+            "The class learned about digital rights.",
+            "Digital rights are important to people who use social media."
+          ]
+        },
+        {
+          "word": "responsible",
+          "def": "Being the one to blame if something goes wrong",
+          "ipa": "/rɪˈspɑnsəbəl/",
+          "ex": [
+            "Who is responsible for this mistake?",
+            "The truck driver was responsible for the accident.",
+            "The company was responsible for the damage to my car."
+          ]
+        },
+        {
+          "word": "misuse",
+          "def": "The use of something in a wrong or harmful way",
+          "ipa": "/ˌmɪsˈjus/",
+          "ex": [
+            "The manager reported the misuse of company money.",
+            "Misuse of this medicine is dangerous.",
+            "The school has rules against the misuse of computers."
+          ]
+        },
+        {
+          "word": "duty",
+          "def": "Something you must do because it is right or required",
+          "ipa": "/ˈduti/",
+          "ex": [
+            "Parents have a duty to protect their children.",
+            "It is your duty to tell the truth in court.",
+            "Doctors have a duty to help sick people."
+          ]
+        },
+        {
+          "word": "safeguards",
+          "def": "Rules or features that protect people from harm",
+          "ipa": "/ˈseɪfˌɡɑrdz/",
+          "ex": [
+            "The bank has safeguards against fraud.",
+            "The factory added new safeguards after the accident.",
+            "Good safeguards keep children safe online."
+          ]
+        },
+        {
+          "word": "train",
+          "def": "To teach a computer system by giving it a lot of data",
+          "ipa": "/treɪn/",
+          "ex": [
+            "They used old photos to train the program.",
+            "It takes a lot of data to train AI.",
+            "The company used thousands of recordings to train its voice system."
+          ]
+        },
+        {
+          "word": "obey",
+          "def": "To do what a rule, law, or person tells you to do",
+          "ipa": "/oʊˈbeɪ/",
+          "ex": [
+            "All drivers must obey the speed limit.",
+            "The dog does not always obey its owner.",
+            "Players have to obey the rules of the game."
+          ]
+        },
+        {
+          "word": "fines",
+          "def": "Money that people or companies must pay when they break a rule",
+          "ipa": "/faɪnz/",
+          "ex": [
+            "The city gives fines for illegal parking.",
+            "He paid two fines last month.",
+            "Fines for speeding are high in this state."
+          ]
+        },
+        {
+          "word": "appeal",
+          "def": "To ask a higher court to change a decision",
+          "ipa": "/əˈpil/",
+          "ex": [
+            "His lawyer plans to appeal.",
+            "They have 30 days to appeal.",
+            "The company lost the case and decided to appeal."
+          ]
+        },
+        {
+          "word": "privacy",
+          "def": "The right to keep your personal life and information secret",
+          "ipa": "/ˈpraɪvəsi/",
+          "ex": [
+            "Teenagers want more privacy at home.",
+            "The website has rules to protect your privacy.",
+            "The famous actor asked for privacy."
+          ]
+        },
+        {
+          "word": "eyewear chain",
+          "def": "A group of stores that sell glasses under one name",
+          "ipa": "/ˈaɪˌwɛr tʃeɪn/",
+          "ex": [
+            "She works for a large eyewear chain.",
+            "The eyewear chain opened a store at the mall.",
+            "This eyewear chain offers free eye exams."
+          ]
+        },
+        {
+          "word": "temporary ban",
+          "def": "A rule that stops something for a limited time",
+          "ipa": "/ˈtɛmpəˌrɛri bæn/",
+          "ex": [
+            "The city announced a temporary ban on campfires.",
+            "There is a temporary ban on fishing in the lake.",
+            "The player got a temporary ban for fighting."
+          ]
+        },
+        {
+          "word": "locker rooms",
+          "def": "Rooms where people change clothes for sports",
+          "ipa": "/ˈlɑkər rumz/",
+          "ex": [
+            "The locker rooms are next to the pool.",
+            "The gym cleaned its locker rooms.",
+            "Phones are not allowed in the locker rooms."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "A Dutch court stopped Meta from selling its camera glasses because people could be filmed without knowing it. Meta defended the product and said it would challenge the decision.",
+          "a": true,
+          "why": "The court said the glasses looked normal, which helped them blend in, and their light did not warn people well enough. Meta stood by its glasses."
+        },
+        {
+          "s": "Judges ended the sale of Meta's glasses in the Netherlands because they had no recording light. They said users alone were responsible for the privacy of the people around them.",
+          "a": false,
+          "why": "Close, but the glasses do have a light that comes on during recording. The court also said Meta had a duty to protect people."
+        },
+        {
+          "s": "Meta showed a new pair of smart glasses that can translate conversations for travelers. The company chose the Netherlands as the first country where shoppers could try them.",
+          "a": false,
+          "why": "This story is about a court ruling on glasses that Meta already sold. It does not describe a new product."
+        }
+      ],
+      "tf": [
+        {
+          "s": "A court ordered Meta to stop selling its smart glasses in the Netherlands.",
+          "a": true,
+          "why": "Three Dutch groups took on Meta, and the court ordered it to stop sales in the country."
+        },
+        {
+          "s": "The court said the recording light warned people well enough.",
+          "a": false,
+          "why": "A small light comes on, but the court said people could still be filmed without their knowledge."
+        },
+        {
+          "s": "The court agreed that only users were responsible for misuse of the glasses.",
+          "a": false,
+          "why": "It threw out that argument and said Meta also had a duty to build in strong safeguards."
+        },
+        {
+          "s": "The court said the design of the glasses helped them blend in.",
+          "a": true,
+          "why": "The glasses look like ordinary glasses, so other people may not know that they have a camera."
+        },
+        {
+          "s": "Norway's government came up with a plan to stop all sales of smart glasses.",
+          "a": false,
+          "why": "Its plan was for a temporary ban in some places, such as schools and health care buildings."
+        },
+        {
+          "s": "Meta stood by its glasses and said it would appeal.",
+          "a": true,
+          "why": "Meta did not back down. It said its glasses protected privacy much better than any smartphone."
+        }
+      ]
+    },
+    {
       "id": "la-wildlife-crossing-opens-2026",
       "number": 349,
       "headline": "World's largest wildlife bridge opens near Los Angeles",
