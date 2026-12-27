@@ -1,6 +1,542 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "stories": [
+    {
+      "id": "la-wildlife-crossing-opens-2026",
+      "number": 349,
+      "headline": "World's largest wildlife bridge opens near Los Angeles",
+      "badge": "World",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n349-la-wildlife-crossing-opens-2026-flat.webp",
+      "position": "center 45%",
+      "sources": [
+        {
+          "title": "Wildlife traffic can roam freely across this unique California highway crossing (NPR)",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6064071/wildlife-traffic-can-roam-freely-across-this-unique-california-highway-crossing"
+        },
+        {
+          "title": "Wildlife crossing over 101 Fwy. officially open with ribbon-cutting ceremony in Agoura Hills (ABC7 Los Angeles)",
+          "url": "https://abc7.com/post/wallis-annenberg-wildlife-crossing-101-freeway-officially-open-ribbon-cutting-ceremony-agoura-hills/20111243/"
+        },
+        {
+          "title": "What to know about the world's largest wildlife crossing in Los Angeles County (ABC News)",
+          "url": "https://abcnews.com/US/worlds-largest-wildlife-crossing-los-angeles-county/story?id=138633776"
+        },
+        {
+          "title": "Over a freeway near LA, animals can roam safely thanks to the world's largest wildlife crossing (AP, via Anchorage Daily News)",
+          "url": "https://www.adn.com/alaska-news/wildlife/2026/11/18/over-a-freeway-near-la-animals-can-roam-safely-thanks-to-the-worlds-largest-wildlife-crossing/"
+        },
+        {
+          "title": "World's largest wildlife crossing finally has an opening date (KTLA)",
+          "url": "https://ktla.com/news/local-news/annenberg-wildlife-crossing-opening-date/amp/"
+        },
+        {
+          "title": "Los Angeles opens world's largest wildlife crossing (video, ABC News)",
+          "url": "https://www.youtube.com/watch?v=i73M7hC2nxo"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "On December 2, 2026, the world's largest [[wildlife]] bridge opened near Los Angeles, California. It lets wild animals walk safely over one of the country's busiest [[freeways]]. About 300,000 [[vehicles]] use that road every day. The 1,250-foot bridge is covered with [[soil]] and [[native plants]], so it {{blends in}} with the hills. Two [[coyotes]] and a [[raccoon]] {{checked out}} the bridge before the [[opening ceremony]].",
+          "verbs": [
+            {
+              "display": "blends in",
+              "base": "blend in",
+              "correct": "To match what is near it",
+              "wrong": "To change color with the season",
+              "correctFirst": true,
+              "why": "A gray car blends in on a cloudy day. This brown bird blends in with the dry grass. The bridge is covered with soil and native plants, so it blends in with the hills."
+            },
+            {
+              "display": "checked out",
+              "base": "check out",
+              "correct": "To explore something new",
+              "wrong": "To damage part of something",
+              "correctFirst": false,
+              "why": "Kids check out every new park in town. My cat checks out each box we bring home. Two coyotes and a raccoon checked out the bridge before the opening ceremony."
+            }
+          ]
+        },
+        {
+          "text": "The bridge was built mainly for mountain lions, big wild cats in the mountains west of the city. For decades, scientists [[tracked]] the cats with [[collars]]. They {{found out}} that busy roads kept the cats [[trapped]] in a small area. Most animals that reach the freeway {{turn around}}. So the cats have few [[mates]] outside their own family. The leader of the bridge campaign said [[birth defects]] have started to {{crop up}}.",
+          "verbs": [
+            {
+              "display": "found out",
+              "base": "find out",
+              "correct": "To learn something new",
+              "wrong": "To warn people about something",
+              "correctFirst": true,
+              "why": "Students find out their grades online. Parents often find out about school news from their kids. Scientists found out that busy roads kept the cats trapped in a small area."
+            },
+            {
+              "display": "turn around",
+              "base": "turn around",
+              "correct": "To return by the same path",
+              "wrong": "To wait until it is dark",
+              "correctFirst": false,
+              "why": "Hikers turn around when a storm starts. Many drivers turn around at the closed bridge. Most animals that reach the freeway turn around."
+            },
+            {
+              "display": "crop up",
+              "base": "crop up",
+              "correct": "To appear without warning",
+              "wrong": "To become harder to treat",
+              "correctFirst": true,
+              "why": "Small problems crop up in every new house. Questions crop up during long meetings. The leader of the bridge campaign said birth defects have started to crop up."
+            }
+          ]
+        },
+        {
+          "text": "A famous mountain lion crossed two freeways and lived in a big Los Angeles park, with roads on all sides. He was a [[symbol]] of the trapped cats. In 2022, a car likely hit him. He was badly hurt and sick, so he was {{put down}}. The campaign's leader used his story to {{drum up}} donations. More than 6,000 people {{chipped in}}. One rich [[donor]] gave 25 million dollars through her [[foundation]]. She {{passed away}} before the opening.",
+          "verbs": [
+            {
+              "display": "put down",
+              "base": "put down",
+              "correct": "To end a sick or hurt animal's life",
+              "wrong": "To carry a hurt animal to a doctor",
+              "correctFirst": false,
+              "why": "Vets put down an animal only when it suffers too much. Some farmers put down a horse with a broken leg. In 2022, the famous mountain lion was badly hurt and sick, so he was put down."
+            },
+            {
+              "display": "drum up",
+              "base": "drum up",
+              "correct": "To get money or support by trying hard",
+              "wrong": "To say thank you for money or support",
+              "correctFirst": true,
+              "why": "Students drum up money for trips with bake sales. Our team drums up support on social media. The campaign's leader used his story to drum up donations."
+            },
+            {
+              "display": "chipped in",
+              "base": "chip in",
+              "correct": "To each give a part of the money",
+              "wrong": "To write a letter to show support",
+              "correctFirst": false,
+              "why": "Coworkers chip in for a birthday cake. Neighbors chip in to fix the old fence. More than 6,000 people chipped in for the bridge."
+            },
+            {
+              "display": "passed away",
+              "base": "pass away",
+              "correct": "To die, in polite words",
+              "wrong": "To move to another country",
+              "correctFirst": true,
+              "why": "Many people pass away at home with their families. Some patients pass away in the hospital. The donor passed away before the bridge opened."
+            }
+          ]
+        },
+        {
+          "text": "The bridge cost 114 million dollars, up from about 90 million in early plans. The money came from the government and private gifts. In 2023 and 2024, heavy rain {{set back}} the work. At the same time, [[inflation]] {{drove up}} costs. Some [[critics]] called it [[wasteful spending]]. The National Park Service {{set up}} cameras that have [[spotted]] a [[bobcat]], deer and a mountain lion near or on it.",
+          "verbs": [
+            {
+              "display": "set back",
+              "base": "set back",
+              "correct": "To make work take longer",
+              "wrong": "To make work more dangerous",
+              "correctFirst": false,
+              "why": "Bad weather often sets back building work. A broken machine sets back a whole project. Heavy rain set back the work on the bridge."
+            },
+            {
+              "display": "drove up",
+              "base": "drive up",
+              "correct": "To make a price rise",
+              "wrong": "To make costs hard to plan",
+              "correctFirst": true,
+              "why": "Bad weather drives up the price of fruit. Big events drive up hotel prices. Inflation drove up the cost of the bridge."
+            },
+            {
+              "display": "set up",
+              "base": "set up",
+              "correct": "To place something so it is ready",
+              "wrong": "To repair something that is broken",
+              "correctFirst": false,
+              "why": "Teachers set up chairs before the school play. Stores set up cameras near the doors. The National Park Service set up cameras that have spotted a bobcat, deer and a mountain lion."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Blend in",
+          "def": "To match what is near it",
+          "ipa": "/blɛnd ɪn/",
+          "ex": [
+            "The new building blends in with the old houses.",
+            "Her green coat blended in with the trees.",
+            "The paint color blends in with the wall."
+          ]
+        },
+        {
+          "verb": "Check out",
+          "def": "To explore something new",
+          "ipa": "/tʃɛk aʊt/",
+          "ex": [
+            "We checked out the new library on Saturday.",
+            "The dog checked out every corner of the yard.",
+            "Let's check out the new food truck."
+          ]
+        },
+        {
+          "verb": "Find out",
+          "def": "To learn something new",
+          "ipa": "/faɪnd aʊt/",
+          "ex": [
+            "I found out the store closes at nine.",
+            "She found out her flight was late.",
+            "We found out that the test was easy."
+          ]
+        },
+        {
+          "verb": "Turn around",
+          "def": "To return by the same path",
+          "ipa": "/tɜrn əˈraʊnd/",
+          "ex": [
+            "We turned around when the road was closed.",
+            "The hikers turned around before the top.",
+            "He turned around and drove home."
+          ]
+        },
+        {
+          "verb": "Crop up",
+          "def": "To appear without warning",
+          "ipa": "/krɑp ʌp/",
+          "ex": [
+            "A problem cropped up at work today.",
+            "Mistakes crop up when we hurry.",
+            "Something cropped up, so I missed the party."
+          ]
+        },
+        {
+          "verb": "Put down",
+          "def": "To end a sick or hurt animal's life",
+          "ipa": "/pʊt daʊn/",
+          "ex": [
+            "The old dog was put down when it was very sick.",
+            "The vet put down the injured deer.",
+            "They decided to put down their sick cat."
+          ]
+        },
+        {
+          "verb": "Drum up",
+          "def": "To get money or support by trying hard",
+          "ipa": "/drʌm ʌp/",
+          "ex": [
+            "The club drummed up money for new uniforms.",
+            "She drummed up support for the new park.",
+            "We need to drum up more donations."
+          ]
+        },
+        {
+          "verb": "Chip in",
+          "def": "To each give a part of the money",
+          "ipa": "/tʃɪp ɪn/",
+          "ex": [
+            "We all chipped in for a gift.",
+            "Everyone chipped in ten dollars for pizza.",
+            "His friends chipped in to pay for the trip."
+          ]
+        },
+        {
+          "verb": "Pass away",
+          "def": "To die, in polite words",
+          "ipa": "/pæs əˈweɪ/",
+          "ex": [
+            "Her grandfather passed away last spring.",
+            "The singer passed away at age 90.",
+            "Our neighbor passed away in his sleep."
+          ]
+        },
+        {
+          "verb": "Set back",
+          "def": "To make work take longer",
+          "ipa": "/sɛt ˈbæk/",
+          "ex": [
+            "A long strike set back the new subway line.",
+            "The fire set back our plans by a year.",
+            "Bad weather set back the harvest."
+          ]
+        },
+        {
+          "verb": "Drive up",
+          "def": "To make a price rise",
+          "ipa": "/draɪv ʌp/",
+          "ex": [
+            "The new stadium drove up rents nearby.",
+            "A small harvest drove up the price of coffee.",
+            "High demand drives up ticket prices."
+          ]
+        },
+        {
+          "verb": "Set up",
+          "def": "To place something so it is ready",
+          "ipa": "/sɛt ʌp/",
+          "ex": [
+            "We set up the tent before dark.",
+            "The workers set up a stage in the park.",
+            "She set up a camera in the backyard."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "wildlife",
+          "def": "Wild animals that live in nature",
+          "ipa": "/ˈwaɪldˌlaɪf/",
+          "ex": [
+            "The park protects its wildlife.",
+            "We saw a lot of wildlife on our hike.",
+            "Wildlife needs clean water."
+          ]
+        },
+        {
+          "word": "freeways",
+          "def": "Large, fast highways with no traffic lights",
+          "ipa": "/ˈfriˌweɪz/",
+          "ex": [
+            "Los Angeles has many freeways.",
+            "The freeways are full at five o'clock.",
+            "Two freeways meet near the airport."
+          ]
+        },
+        {
+          "word": "vehicles",
+          "def": "Cars, trucks, buses and other machines that carry people",
+          "ipa": "/ˈviəkəlz/",
+          "ex": [
+            "Two vehicles were parked outside.",
+            "The road is closed to all vehicles.",
+            "Electric vehicles are quiet."
+          ]
+        },
+        {
+          "word": "soil",
+          "def": "The top layer of the ground, where plants grow",
+          "ipa": "/sɔɪl/",
+          "ex": [
+            "These tomatoes need rich soil and a lot of sun.",
+            "The soil in our yard is very dry this summer.",
+            "She put fresh soil in the flower pots."
+          ]
+        },
+        {
+          "word": "native plants",
+          "def": "Plants that grow naturally in a place",
+          "ipa": "/ˈneɪtɪv plænts/",
+          "ex": [
+            "Native plants need less water.",
+            "The school garden has only native plants.",
+            "Bees like native plants."
+          ]
+        },
+        {
+          "word": "coyotes",
+          "def": "Wild animals like small, thin dogs",
+          "ipa": "/kaɪˈoʊtiz/",
+          "ex": [
+            "Coyotes sometimes walk through our neighborhood at night.",
+            "We heard coyotes in the hills.",
+            "Coyotes eat mice and rabbits."
+          ]
+        },
+        {
+          "word": "raccoon",
+          "def": "A small gray animal with a striped tail and dark eye marks",
+          "ipa": "/ræˈkun/",
+          "ex": [
+            "A raccoon opened our trash can.",
+            "The raccoon climbed the tree.",
+            "We saw a raccoon near the river."
+          ]
+        },
+        {
+          "word": "opening ceremony",
+          "def": "An event to celebrate that a new place is open",
+          "ipa": "/ˈoʊpənɪŋ ˈsɛrəˌmoʊni/",
+          "ex": [
+            "The mayor spoke at the opening ceremony.",
+            "The new school had an opening ceremony in September.",
+            "Kids cut a big ribbon at the opening ceremony."
+          ]
+        },
+        {
+          "word": "tracked",
+          "def": "Followed the movements of a person, animal or thing over time",
+          "ipa": "/trækt/",
+          "ex": [
+            "The company tracked the package from the store to my house.",
+            "The hunters tracked the deer through the snow.",
+            "The airline tracked my lost suitcase and found it in Denver."
+          ]
+        },
+        {
+          "word": "collars",
+          "def": "Bands worn around an animal's neck",
+          "ipa": "/ˈkɑlərz/",
+          "ex": [
+            "Our dogs wear red collars.",
+            "The collars help scientists track the wolves.",
+            "Some cat collars have small bells."
+          ]
+        },
+        {
+          "word": "trapped",
+          "def": "Not able to leave a place",
+          "ipa": "/træpt/",
+          "ex": [
+            "The bird was trapped inside the store.",
+            "Snow kept us trapped in the cabin.",
+            "A cat was trapped in the tree."
+          ]
+        },
+        {
+          "word": "mates",
+          "def": "Partners that animals have babies with",
+          "ipa": "/meɪts/",
+          "ex": [
+            "Some birds keep the same mates for life.",
+            "Male frogs call to find mates.",
+            "Wolves often stay with their mates."
+          ]
+        },
+        {
+          "word": "birth defects",
+          "def": "Health problems a baby has from birth",
+          "ipa": "/bɜrθ ˈdiˌfɛkts/",
+          "ex": [
+            "Doctors check babies for birth defects.",
+            "Good food can lower the risk of birth defects.",
+            "Some birth defects can be fixed with surgery."
+          ]
+        },
+        {
+          "word": "symbol",
+          "def": "A thing that stands for an idea",
+          "ipa": "/ˈsɪmbəl/",
+          "ex": [
+            "The eagle is a symbol of the U.S.",
+            "A heart is a symbol of love.",
+            "The old bridge became a symbol of the town."
+          ]
+        },
+        {
+          "word": "donor",
+          "def": "A person who gives money to help a cause",
+          "ipa": "/ˈdoʊnər/",
+          "ex": [
+            "A donor paid for the new hospital wing.",
+            "The museum thanked every donor by name.",
+            "Each donor gets a small gift from the school."
+          ]
+        },
+        {
+          "word": "foundation",
+          "def": "A group that gives money to good causes",
+          "ipa": "/faʊnˈdeɪʃən/",
+          "ex": [
+            "The foundation pays for new school books.",
+            "Her foundation helps sick children.",
+            "A local foundation gave money to the library."
+          ]
+        },
+        {
+          "word": "inflation",
+          "def": "A general rise in prices",
+          "ipa": "/ɪnˈfleɪʃən/",
+          "ex": [
+            "Inflation makes food more expensive.",
+            "Workers want raises because of inflation.",
+            "Inflation was high in 2022."
+          ]
+        },
+        {
+          "word": "critics",
+          "def": "People who say something is bad or wrong",
+          "ipa": "/ˈkrɪtɪks/",
+          "ex": [
+            "Critics say the plan costs too much.",
+            "The new law has many critics.",
+            "Critics did not like the movie."
+          ]
+        },
+        {
+          "word": "wasteful spending",
+          "def": "Using too much money on things that are not needed",
+          "ipa": "/ˈweɪstfəl ˈspɛndɪŋ/",
+          "ex": [
+            "Voters are angry about wasteful spending.",
+            "The mayor wants to stop wasteful spending.",
+            "Some people call new stadiums wasteful spending."
+          ]
+        },
+        {
+          "word": "spotted",
+          "def": "Saw or noticed something, often something hard to see",
+          "ipa": "/ˈspɑtɪd/",
+          "ex": [
+            "I spotted my friend in the crowd at the airport.",
+            "The teacher spotted two mistakes in my homework.",
+            "We spotted a small bird in the tall grass."
+          ]
+        },
+        {
+          "word": "bobcat",
+          "def": "A wild cat about twice the size of a house cat",
+          "ipa": "/ˈbɑbˌkæt/",
+          "ex": [
+            "A bobcat walked across the trail.",
+            "The bobcat hid in the tall grass.",
+            "Hikers saw a bobcat near the lake."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "A huge bridge covered with plants opened over a busy freeway near Los Angeles on December 2. It was built mostly so trapped mountain lions can reach new partners and stay healthy.",
+          "a": true,
+          "why": "The bridge opened over a busy freeway. Roads had trapped the cats, so birth defects started to crop up."
+        },
+        {
+          "s": "California built a wildlife bridge over a freeway mainly to stop crashes between cars and deer. Officials say the mountain lions in the area are doing well and need no help.",
+          "a": false,
+          "why": "Close, but the bridge is mainly for mountain lions. Scientists found out that roads kept the cats trapped."
+        },
+        {
+          "s": "Los Angeles plans to close one lane of a freeway each night so wild animals can cross safely. Drivers will use smaller roads while the city tests the new rules for a year.",
+          "a": false,
+          "why": "No lanes were closed. Most animals turn around at the freeway, so a new bridge lets them cross above it."
+        }
+      ],
+      "tf": [
+        {
+          "s": "The world's largest wildlife bridge opened near Los Angeles.",
+          "a": true,
+          "why": "It opened on December 2, and coyotes and a raccoon checked it out even before the ceremony."
+        },
+        {
+          "s": "The bridge was built mainly for deer that live near the freeway.",
+          "a": false,
+          "why": "It was built mainly for mountain lions. Scientists found out that roads kept them trapped."
+        },
+        {
+          "s": "Most animals turn around when they reach the busy freeway.",
+          "a": true,
+          "why": "Because of this, the trapped cats have few partners outside their own family."
+        },
+        {
+          "s": "Experts see no health problems in the trapped mountain lions.",
+          "a": false,
+          "why": "The leader of the bridge campaign said birth defects have started to crop up."
+        },
+        {
+          "s": "Thousands of people chipped in for the bridge.",
+          "a": true,
+          "why": "More than 6,000 people gave money, and one rich donor's foundation also helped."
+        },
+        {
+          "s": "The bridge cost less than its builders first expected.",
+          "a": false,
+          "why": "Heavy rain set back the work, and rising prices drove up costs."
+        }
+      ]
+    },
     {
       "id": "brazil-security-ministry-2026",
       "number": 348,
