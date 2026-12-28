@@ -2,6 +2,472 @@
   "updated": "2026-12-28",
   "stories": [
     {
+      "id": "peru-tarantulas-socks-2026",
+      "number": 354,
+      "headline": "Over 3,000 tarantulas found in socks in Peru",
+      "badge": "World",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n354-peru-tarantulas-socks-2026-flat.webp",
+      "position": "center 55%",
+      "sources": [
+        {
+          "title": "Peru airport officials discover 3,000 tarantulas smuggled inside dirty socks (The Guardian)",
+          "url": "https://www.theguardian.com/world/2026/nov/06/3000-tarantulas-smuggled-inside-dirty-socks-peru"
+        },
+        {
+          "title": "Aeropuerto: SERFOR y Aduanas incautan más de 3000 tarántulas en maletas de dos alemanes y un polaco (SERFOR, gob.pe)",
+          "url": "https://www.gob.pe/institucion/serfor/noticias/1470002-aeropuerto-serfor-y-aduanas-incautan-mas-de-3000-tarantulas-en-maletas-de-dos-alemanes-y-un-polaco"
+        },
+        {
+          "title": "Over 3,000 tarantulas were found stuffed in socks in luggage at Peru airport (Fox News)",
+          "url": "https://www.foxnews.com/travel/travelers-busted-airport-over-3000-tarantulas-hidden-away-socks"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "More than 3,000 live tarantulas were found hidden in socks inside three suitcases at the main airport in Lima, the capital of Peru. Two travelers from Germany and one from Poland were {{checking in}} for a flight to Germany when officers stopped them. Peru's wildlife agency announced the find on November 4, 2026. It said officers did careful [[detective work]] to {{track down}} the group. The three are [[accused]] of trying to [[smuggle]] the spiders out of the country.",
+          "verbs": [
+            {
+              "display": "checking in",
+              "base": "check in",
+              "correct": "To report for a flight at the airport",
+              "wrong": "To buy a ticket for a later flight",
+              "correctFirst": true,
+              "why": "Passengers check in at the airline desk and leave their big bags there. We always check in two hours before an international flight. The three travelers were checking in for a flight to Germany when officials stopped them."
+            },
+            {
+              "display": "track down",
+              "base": "track down",
+              "correct": "To find a person after a long search",
+              "wrong": "To prove that a person broke the law",
+              "correctFirst": false,
+              "why": "The police track down most missing hikers within a day. Reporters often track down people who saw an accident. Peru's wildlife agency said officers did careful detective work to track down the group."
+            }
+          ]
+        },
+        {
+          "text": "Each suitcase held 15 to 22 socks, and each sock had a [[label]]. The tarantulas were at different [[stages]] of life, from eggs to babies to adults. The agency's airport [[technician]] said the smugglers had {{picked out}} many different kinds [[with great care]]. Some kinds have not been named by scientists yet. Experts are still {{figuring out}} which [[species]] they all are.",
+          "verbs": [
+            {
+              "display": "picked out",
+              "base": "pick out",
+              "correct": "To choose something carefully",
+              "wrong": "To raise animals at home",
+              "correctFirst": false,
+              "why": "She picks out the best apples at the market. He always picks out his clothes the night before work. The smugglers picked out many different kinds of tarantulas with great care."
+            },
+            {
+              "display": "figuring out",
+              "base": "figure out",
+              "correct": "To learn the answer by studying",
+              "wrong": "To disagree about an answer",
+              "correctFirst": true,
+              "why": "Doctors run tests to figure out what is wrong. Students figure out the meaning of a new word from the sentence. Experts are still figuring out which species the tarantulas are."
+            }
+          ]
+        },
+        {
+          "text": "According to the technician, tarantulas like these {{stand out}} because of their bright colors and large size. That makes them popular with [[collectors]]. One spider can sell for about 500 euros in Europe. The [[total value]] of all the spiders could {{add up to}} about 1.5 million euros. Police [[detained]] the three travelers. They now [[face]] a [[criminal case]]. In November 2024, a [[search]] of another traveler at the same airport {{turned up}} 320 tarantulas.",
+          "verbs": [
+            {
+              "display": "stand out",
+              "base": "stand out",
+              "correct": "To be easy to notice",
+              "wrong": "To scare other animals",
+              "correctFirst": true,
+              "why": "Her red coat stands out in the snow. A tall player stands out in every team photo. Tarantulas like these stand out because of their bright colors and large size."
+            },
+            {
+              "display": "add up to",
+              "base": "add up to",
+              "correct": "To reach a total amount",
+              "wrong": "To drop to a lower price",
+              "correctFirst": false,
+              "why": "Small daily costs add up to a lot of money. Ten-dollar lunches add up to 200 dollars a month. The total value of all the spiders could add up to about 1.5 million euros."
+            },
+            {
+              "display": "turned up",
+              "base": "turn up",
+              "correct": "To discover something during a search",
+              "wrong": "To harm something during a search",
+              "correctFirst": true,
+              "why": "A quick look in the closet turns up my old winter jacket. Police searches often turn up stolen phones. In November 2024, a search of another traveler at the same airport turned up 320 tarantulas."
+            }
+          ]
+        },
+        {
+          "text": "Once experts finish their checks, the spiders will be {{handed over}} to an [[approved]] [[breeding center]]. The agency says it will {{keep up}} its work against [[wildlife trafficking]]. According to Interpol, the international police group, this trade {{brings in}} about 20 billion dollars a year around the world. Experts say it is also one of the main reasons that some wild species are {{dying out}}.",
+          "verbs": [
+            {
+              "display": "handed over",
+              "base": "hand over",
+              "correct": "To give something to someone else",
+              "wrong": "To sell something at a low price",
+              "correctFirst": false,
+              "why": "The old owner hands over the keys on the last day. Stores hand over lost wallets to the police. Once experts finish their checks, the spiders will be handed over to an approved breeding center."
+            },
+            {
+              "display": "keep up",
+              "base": "keep up",
+              "correct": "To continue doing something",
+              "wrong": "To ask for help with something",
+              "correctFirst": true,
+              "why": "She keeps up her daily walks all winter. The team keeps up the hard work all season. Peru's wildlife agency says it will keep up its work against wildlife trafficking."
+            },
+            {
+              "display": "brings in",
+              "base": "bring in",
+              "correct": "To earn an amount of money",
+              "wrong": "To hide an amount of money",
+              "correctFirst": false,
+              "why": "Her small bakery brings in about 900 dollars a day. The summer fair brings in money for the school. According to Interpol, wildlife trafficking brings in about 20 billion dollars a year."
+            },
+            {
+              "display": "dying out",
+              "base": "die out",
+              "correct": "To stop existing completely",
+              "wrong": "To become afraid of people",
+              "correctFirst": true,
+              "why": "Some birds die out when their forests disappear. Old languages die out when no children learn them. Experts say wildlife trafficking is one of the main reasons that some wild species are dying out."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Check in",
+          "def": "To report for a flight at the airport",
+          "ipa": "/tʃɛk ɪn/",
+          "ex": [
+            "You can check in at the airport or on the airline's app.",
+            "Please check in at least one hour before your flight.",
+            "The line to check in for flights to Miami is very long."
+          ]
+        },
+        {
+          "verb": "Track down",
+          "def": "To find a person after a long search",
+          "ipa": "/træk daʊn/",
+          "ex": [
+            "It took me years to track down my old college roommate.",
+            "The detective tracked down the driver who hit our car.",
+            "A nurse helped us track down the right doctor."
+          ]
+        },
+        {
+          "verb": "Pick out",
+          "def": "To choose something carefully",
+          "ipa": "/pɪk aʊt/",
+          "ex": [
+            "Can you help me pick out a gift for my mom?",
+            "We picked out a small table for the kitchen.",
+            "The kids picked out a puppy at the shelter."
+          ]
+        },
+        {
+          "verb": "Figure out",
+          "def": "To learn the answer by studying",
+          "ipa": "/ˈfɪɡjər aʊt/",
+          "ex": [
+            "I can't figure out how this new phone works.",
+            "The mechanic figured out why the car was making noise.",
+            "We need to figure out the best way to get there."
+          ]
+        },
+        {
+          "verb": "Stand out",
+          "def": "To be easy to notice",
+          "ipa": "/stænd aʊt/",
+          "ex": [
+            "Bright yellow signs stand out on the highway.",
+            "Her voice really stood out in the school choir.",
+            "One house on our street stands out because it is purple."
+          ]
+        },
+        {
+          "verb": "Add up to",
+          "def": "To reach a total amount",
+          "ipa": "/æd ʌp tu/",
+          "ex": [
+            "Our phone and internet bills add up to 150 dollars a month.",
+            "A few dollars a day add up to enough for a used car.",
+            "Unpaid parking tickets can add up to a very large bill."
+          ]
+        },
+        {
+          "verb": "Turn up",
+          "def": "To discover something during a search",
+          "ipa": "/tɝn ʌp/",
+          "ex": [
+            "A search of the park turned up a lost wallet.",
+            "Cleaning the garage turned up some old family photos.",
+            "The police search turned up no new clues."
+          ]
+        },
+        {
+          "verb": "Hand over",
+          "def": "To give something to someone else",
+          "ipa": "/hænd ˈoʊvər/",
+          "ex": [
+            "Please hand over your ticket at the gate.",
+            "The guard asked us to hand over our bags.",
+            "He handed over the money to the cashier."
+          ]
+        },
+        {
+          "verb": "Keep up",
+          "def": "To continue doing something",
+          "ipa": "/kip ʌp/",
+          "ex": [
+            "Keep up the good work, everyone.",
+            "If you keep up your practice, your English will get better.",
+            "She kept up her piano lessons for ten years."
+          ]
+        },
+        {
+          "verb": "Bring in",
+          "def": "To earn an amount of money",
+          "ipa": "/brɪŋ ɪn/",
+          "ex": [
+            "His second job brings in an extra 500 dollars a month.",
+            "The new movie brought in millions in its first weekend.",
+            "How much does a food truck bring in each summer?"
+          ]
+        },
+        {
+          "verb": "Die out",
+          "def": "To stop existing completely",
+          "ipa": "/daɪ aʊt/",
+          "ex": [
+            "Many large animals died out long ago.",
+            "Some local customs die out when young people move away.",
+            "Scientists fear this frog could die out within 20 years."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "detective work",
+          "def": "Careful work to collect facts and find out who did something",
+          "ipa": "/dɪˈtɛktɪv wɝk/",
+          "ex": [
+            "It took a lot of detective work to find my grandfather's old house.",
+            "Good detective work helped the reporter learn the truth.",
+            "Finding the cheapest flight takes some detective work."
+          ]
+        },
+        {
+          "word": "accused",
+          "def": "Said to have done something wrong or against the law",
+          "ipa": "/əˈkjuzd/",
+          "ex": [
+            "The man is accused of stealing a car.",
+            "She was accused of cheating on the test.",
+            "He says he was wrongly accused."
+          ]
+        },
+        {
+          "word": "smuggle",
+          "def": "To take something into or out of a country secretly and against the law",
+          "ipa": "/ˈsmʌɡəl/",
+          "ex": [
+            "Some people try to smuggle cigarettes across the border.",
+            "It is a crime to smuggle rare birds into the country.",
+            "Guards found a man trying to smuggle gold in his shoes."
+          ]
+        },
+        {
+          "word": "label",
+          "def": "A small piece of paper or cloth with information written on it",
+          "ipa": "/ˈleɪbəl/",
+          "ex": [
+            "Read the label before you take any medicine.",
+            "Each jar in the kitchen has a label.",
+            "The label on my shirt says to wash it in cold water."
+          ]
+        },
+        {
+          "word": "stages",
+          "def": "Steps or periods in the way something grows or changes",
+          "ipa": "/ˈsteɪdʒɪz/",
+          "ex": [
+            "Babies learn to talk in stages.",
+            "The new bridge is being built in three stages.",
+            "Butterflies go through several stages before they can fly."
+          ]
+        },
+        {
+          "word": "technician",
+          "def": "A worker with special skills in one kind of job",
+          "ipa": "/tɛkˈnɪʃən/",
+          "ex": [
+            "A lab technician took a sample of my blood.",
+            "The technician fixed our internet in ten minutes.",
+            "She works as a technician at a hospital."
+          ]
+        },
+        {
+          "word": "with great care",
+          "def": "Very carefully, paying close attention",
+          "ipa": "/wɪð ɡreɪt kɛr/",
+          "ex": [
+            "He carried the cake to the table with great care.",
+            "Nurses handle newborn babies with great care.",
+            "She chose her words with great care."
+          ]
+        },
+        {
+          "word": "species",
+          "def": "A group of animals or plants of the same kind",
+          "ipa": "/ˈspiʃiz/",
+          "ex": [
+            "Many species of birds live in this park.",
+            "Scientists found a new species of frog.",
+            "The panda is a species that needs our help."
+          ]
+        },
+        {
+          "word": "collectors",
+          "def": "People who keep and buy many things of one kind as a hobby",
+          "ipa": "/kəˈlɛktərz/",
+          "ex": [
+            "Stamp collectors meet every month at the library.",
+            "Old comic books are popular with collectors.",
+            "Some collectors pay a lot for rare baseball cards."
+          ]
+        },
+        {
+          "word": "total value",
+          "def": "The amount of money that everything together is worth",
+          "ipa": "/ˈtoʊtəl ˈvælju/",
+          "ex": [
+            "The total value of the house and car is about 300,000 dollars.",
+            "Insurance paid the total value of the stolen items.",
+            "The total value of the gifts was more than 1,000 dollars."
+          ]
+        },
+        {
+          "word": "detained",
+          "def": "Kept by the police for a time, usually for questioning",
+          "ipa": "/dɪˈteɪnd/",
+          "ex": [
+            "Two men were detained after the fight.",
+            "The driver was detained for a few hours and then let go.",
+            "Police detained a woman at the border."
+          ]
+        },
+        {
+          "word": "face",
+          "def": "To have a difficult situation ahead",
+          "ipa": "/feɪs/",
+          "ex": [
+            "Many families face higher rent next year.",
+            "Drivers who speed face large fines.",
+            "The players face a hard game on Friday."
+          ]
+        },
+        {
+          "word": "criminal case",
+          "def": "A matter in court about a person who may have broken the law",
+          "ipa": "/ˈkrɪmənəl keɪs/",
+          "ex": [
+            "The judge heard a criminal case about a stolen truck.",
+            "A criminal case can take months to end.",
+            "The criminal case against him was dropped."
+          ]
+        },
+        {
+          "word": "search",
+          "def": "A careful look for something or someone",
+          "ipa": "/sɝtʃ/",
+          "ex": [
+            "The search of the house took two hours.",
+            "Guards did a search of every bag at the gate.",
+            "After a long search, we found the cat in the garage."
+          ]
+        },
+        {
+          "word": "approved",
+          "def": "Officially accepted as good enough or safe",
+          "ipa": "/əˈpruvd/",
+          "ex": [
+            "Only approved drivers can use the company van.",
+            "This is an approved list of books for the class.",
+            "Use an approved car seat for your baby."
+          ]
+        },
+        {
+          "word": "breeding center",
+          "def": "A place where animals are kept safely so they can have young",
+          "ipa": "/ˈbridɪŋ ˈsɛntər/",
+          "ex": [
+            "The zoo has a breeding center for rare turtles.",
+            "Young wolves from the breeding center went to a large park.",
+            "A breeding center helped save the bird from disappearing."
+          ]
+        },
+        {
+          "word": "wildlife trafficking",
+          "def": "The illegal buying and selling of wild animals and plants",
+          "ipa": "/ˈwaɪldˌlaɪf ˈtræfɪkɪŋ/",
+          "ex": [
+            "Wildlife trafficking puts many rare animals in danger.",
+            "The police unit works to stop wildlife trafficking.",
+            "Buying a wild parrot online can be part of wildlife trafficking."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "Officials at Lima's main airport stopped three European travelers carrying over 3,000 tarantulas in socks. The trade in spiders like these earns a lot of money and harms wild species.",
+          "a": true,
+          "why": "The travelers were stopped while checking in for a flight to Germany. Wildlife trafficking brings in about 20 billion dollars a year and is one of the main reasons some species are dying out."
+        },
+        {
+          "s": "Workers in Peru found thousands of spiders hidden in suitcases headed for Germany. The three owners paid a small fine and were then allowed to fly home with all of the animals.",
+          "a": false,
+          "why": "Close, but the travelers were detained and will face a criminal case. The spiders will be handed over to an approved breeding center in Peru."
+        },
+        {
+          "s": "Peru has opened a new center near Lima where visitors can watch experts care for tarantulas. Its goal is to teach children that these large, hairy spiders are calm and not dangerous.",
+          "a": false,
+          "why": "This story is about officials who tracked down three travelers trying to smuggle more than 3,000 tarantulas out of Peru in socks."
+        }
+      ],
+      "tf": [
+        {
+          "s": "Officials found more than 3,000 tarantulas hidden in socks.",
+          "a": true,
+          "why": "The spiders were packed in socks inside three suitcases, and officials found them as the travelers were checking in."
+        },
+        {
+          "s": "The travelers had already flown to Germany with the spiders.",
+          "a": false,
+          "why": "Officials stopped them while they were checking in for their flight to Germany."
+        },
+        {
+          "s": "The smugglers picked out many different kinds of tarantulas.",
+          "a": true,
+          "why": "An agency technician said they chose many different kinds with great care."
+        },
+        {
+          "s": "Scientists already know the names of all the species.",
+          "a": false,
+          "why": "Some kinds have not been named yet, and experts are still figuring out which species they are."
+        },
+        {
+          "s": "The three travelers now face a criminal case in Peru.",
+          "a": true,
+          "why": "Officers tracked down the group, and all three travelers now face a criminal case."
+        },
+        {
+          "s": "The spiders will be handed over to collectors in Europe.",
+          "a": false,
+          "why": "They will be handed over to an approved breeding center once experts finish their checks."
+        }
+      ]
+    },
+    {
       "id": "us-strikes-cuba-2026",
       "number": 353,
       "headline": "U.S. military strikes a shipyard in Cuba's capital",
