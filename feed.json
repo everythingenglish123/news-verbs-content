@@ -2,6 +2,516 @@
   "updated": "2026-12-28",
   "stories": [
     {
+      "id": "us-strikes-cuba-2026",
+      "number": 353,
+      "headline": "U.S. military strikes a shipyard in Cuba's capital",
+      "badge": "World",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n353-us-strikes-cuba-2026-flat.webp",
+      "position": "center 55%",
+      "sources": [
+        {
+          "title": "U.S. military launches strikes against Cuba following weeks of anticipated action (CBS News)",
+          "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+        },
+        {
+          "title": "Trump says U.S. launched a 'precision strike' against Cuba (CNBC)",
+          "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
+        },
+        {
+          "title": "US lawmakers increasingly warn Trump against taking military action in Cuba (Al Jazeera)",
+          "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba"
+        },
+        {
+          "title": "US-Cuba strikes latest: Trump launches missile attack on Havana after escalating tensions (The Independent, on Yahoo News)",
+          "url": "https://au.news.yahoo.com/us-cuba-strikes-latest-trump-072256677.html"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "At about 2 a.m. on December 28, 2026, the U.S. military {{carried out}} a strike on Cuba. Cuba is an island country about 90 miles from Florida. U.S. officials said [[fighter jets]] hit a navy [[shipyard]] in the capital's port. The goal, they said, was to {{knock out}} [[drones]] and [[missiles]] in four [[warehouses]]. Two officials said that day that no more strikes were planned.",
+          "verbs": [
+            {
+              "display": "carried out",
+              "base": "carry out",
+              "correct": "To do something that was planned",
+              "wrong": "To practice something many times",
+              "correctFirst": true,
+              "why": "Our school carries out a fire drill every month. The city carries out repairs on its bridges each summer. The U.S. military carried out a strike on Cuba on December 28, 2026."
+            },
+            {
+              "display": "knock out",
+              "base": "knock out",
+              "correct": "To make something stop working",
+              "wrong": "To take something for your own use",
+              "correctFirst": false,
+              "why": "Storms often knock out the lights in our town. Heavy snow sometimes knocks out phone service. U.S. officials said the goal was to knock out drones and missiles."
+            }
+          ]
+        },
+        {
+          "text": "President Trump announced the strike on social media. He said Cuba was building attack drones that could [[threaten]] the United States. He also said the weapons were destroyed, but reporters could not immediately confirm that [[claim]]. He warned of a stronger attack if Cuba made any [[offensive]] move. Cuba had [[denied]] that it was a threat. Some [[analysts]] had questioned whether [[public evidence]] {{backed up}} U.S. claims about the danger. On December 27, Cuba's president said his country wanted peace but would {{fight back}} if it was attacked.",
+          "verbs": [
+            {
+              "display": "backed up",
+              "base": "back up",
+              "correct": "To show that something is true",
+              "wrong": "To make something easier to understand",
+              "correctFirst": true,
+              "why": "Good students back up their answers with facts. The store's records back up her story about the missing money. Some analysts had questioned whether public evidence backed up U.S. claims about the danger."
+            },
+            {
+              "display": "fight back",
+              "base": "fight back",
+              "correct": "To defend yourself against someone",
+              "wrong": "To close the borders of a country",
+              "correctFirst": false,
+              "why": "The small cat fights back when the dog bothers it. Some people fight back when a thief takes their bag. Cuba's president said his country would fight back if it was attacked."
+            }
+          ]
+        },
+        {
+          "text": "In 2026, the U.S. added [[sanctions]] and {{cut off}} much of the island's fuel supply. Cuba, which has a [[communist]] government, had long [[power outages]] and [[shortages]] of food and medicine. The two sides held talks, but the talks {{broke down}}. In the weeks before the strike, the U.S. {{built up}} its forces near the island. On December 26, Cuba's president said his country would not {{give in}}.",
+          "verbs": [
+            {
+              "display": "cut off",
+              "base": "cut off",
+              "correct": "To stop the supply of something",
+              "wrong": "To raise the price of something",
+              "correctFirst": true,
+              "why": "The company cuts off the water when people don't pay their bills. Some parents cut off their children's spending money after bad grades. The U.S. cut off much of the island's fuel supply."
+            },
+            {
+              "display": "broke down",
+              "base": "break down",
+              "correct": "To end without an agreement",
+              "wrong": "To move to another country",
+              "correctFirst": false,
+              "why": "Talks break down when neither side listens. Discussions about pay sometimes break down after a few days. Talks between the U.S. and Cuba broke down earlier in 2026."
+            },
+            {
+              "display": "built up",
+              "base": "build up",
+              "correct": "To increase something over time",
+              "wrong": "To move something in secret",
+              "correctFirst": true,
+              "why": "Many families build up their savings before they buy a house. The store builds up its stock of toys before Christmas. The U.S. built up its forces near the island before the strike."
+            },
+            {
+              "display": "give in",
+              "base": "give in",
+              "correct": "To accept what the other side wants",
+              "wrong": "To ask other countries for money",
+              "correctFirst": false,
+              "why": "My parents never give in when my brother asks for a motorcycle. The owner gives in when all the workers ask for more pay. Cuba's president said his country would not give in."
+            }
+          ]
+        },
+        {
+          "text": "Before the strike, U.S. lawmakers from both parties {{spoke out}} against an attack. They said Trump needed their [[approval]] to start [[military action]]. Some said Cuba was not an [[immediate threat]]. Others worried that the U.S. could {{end up}} in another [[costly]] war. Some lawmakers disagreed. One from Florida called Cuba's government a danger to [[national security]]. Trump had not {{ruled out}} military action. After the strike, the top U.S. diplomat said the island's people [[deserved]] freedom and peace.",
+          "verbs": [
+            {
+              "display": "spoke out",
+              "base": "speak out",
+              "correct": "To say your opinion in public",
+              "wrong": "To sign an official letter",
+              "correctFirst": true,
+              "why": "Many parents speak out against the new school rules at town meetings. She speaks out when she sees unfair treatment at work. U.S. lawmakers from both parties spoke out against an attack."
+            },
+            {
+              "display": "end up",
+              "base": "end up",
+              "correct": "To finally be in a place or situation",
+              "wrong": "To lose many soldiers or weapons",
+              "correctFirst": false,
+              "why": "People who don't save money often end up in debt. We always end up at the same restaurant on Fridays. Some lawmakers worried that the U.S. could end up in another costly war."
+            },
+            {
+              "display": "ruled out",
+              "base": "rule out",
+              "correct": "To say something will not happen",
+              "wrong": "To make plans for something",
+              "correctFirst": true,
+              "why": "The mayor rules out a tax increase every year. Our boss doesn't rule out changes to the schedule. Trump had not ruled out military action before the strike on Cuba."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Carry out",
+          "def": "To do something that was planned",
+          "ipa": "/ˈkæri aʊt/",
+          "ex": [
+            "The workers carried out the plan in three days.",
+            "The hospital carried out a safety test last week.",
+            "It took a year to carry out the project."
+          ]
+        },
+        {
+          "verb": "Knock out",
+          "def": "To make something stop working",
+          "ipa": "/nɑk aʊt/",
+          "ex": [
+            "The storm knocked out power to 5,000 homes.",
+            "A fallen tree knocked out our internet.",
+            "Lightning can knock out traffic lights."
+          ]
+        },
+        {
+          "verb": "Back up",
+          "def": "To show that something is true",
+          "ipa": "/bæk ʌp/",
+          "ex": [
+            "Can you back up that statement with numbers?",
+            "The video backed up the driver's story.",
+            "She had no evidence to back up her opinion."
+          ]
+        },
+        {
+          "verb": "Fight back",
+          "def": "To defend yourself against someone",
+          "ipa": "/faɪt bæk/",
+          "ex": [
+            "He fought back when someone tried to take his phone.",
+            "The older boy pushed him, but he didn't fight back.",
+            "The class taught us how to fight back safely."
+          ]
+        },
+        {
+          "verb": "Cut off",
+          "def": "To stop the supply of something",
+          "ipa": "/kʌt ɔf/",
+          "ex": [
+            "The city cut off our water for two hours.",
+            "They cut off his electricity because he didn't pay.",
+            "The flood cut off the town's supply of clean water."
+          ]
+        },
+        {
+          "verb": "Break down",
+          "def": "To end without an agreement",
+          "ipa": "/breɪk daʊn/",
+          "ex": [
+            "The pay talks broke down after ten hours.",
+            "Discussions broke down because nobody trusted the other side.",
+            "If the talks break down, the project will stop."
+          ]
+        },
+        {
+          "verb": "Build up",
+          "def": "To increase something over time",
+          "ipa": "/bɪld ʌp/",
+          "ex": [
+            "She built up a large collection of books.",
+            "The town is building up its supply of road salt for winter.",
+            "He built up his savings for ten years."
+          ]
+        },
+        {
+          "verb": "Give in",
+          "def": "To accept what the other side wants",
+          "ipa": "/ɡɪv ɪn/",
+          "ex": [
+            "The company gave in and raised their pay.",
+            "Don't give in just because he is angry.",
+            "After a long argument, my sister finally gave in."
+          ]
+        },
+        {
+          "verb": "Speak out",
+          "def": "To say your opinion in public",
+          "ipa": "/spik aʊt/",
+          "ex": [
+            "Several doctors spoke out against the new law.",
+            "He was afraid to speak out at first.",
+            "The singer often speaks out about poverty."
+          ]
+        },
+        {
+          "verb": "End up",
+          "def": "To finally be in a place or situation",
+          "ipa": "/ɛnd ʌp/",
+          "ex": [
+            "He took the wrong bus and ended up in another town.",
+            "If you don't rest, you could end up in the hospital.",
+            "They wanted to live in the city, but they ended up in a small town."
+          ]
+        },
+        {
+          "verb": "Rule out",
+          "def": "To say something will not happen",
+          "ipa": "/rul aʊt/",
+          "ex": [
+            "The school ruled out a longer winter break.",
+            "The coach hasn't ruled out a change for the next game.",
+            "The airline ruled out job cuts."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "fighter jets",
+          "def": "Fast military planes made for attacks and defense",
+          "ipa": "/ˈfaɪtər dʒɛts/",
+          "ex": [
+            "Two fighter jets flew above the stadium.",
+            "The museum has old fighter jets.",
+            "The air force bought ten new fighter jets."
+          ]
+        },
+        {
+          "word": "shipyard",
+          "def": "A place where ships are built or repaired",
+          "ipa": "/ˈʃɪpˌjɑrd/",
+          "ex": [
+            "My uncle works at a shipyard.",
+            "The ferry is at the shipyard for repairs.",
+            "The shipyard hired 200 new workers."
+          ]
+        },
+        {
+          "word": "drones",
+          "def": "Machines that move without a person inside, often in the air",
+          "ipa": "/droʊnz/",
+          "ex": [
+            "Farmers use drones to check their fields.",
+            "The film crew used drones to record the beach.",
+            "Drones are not allowed near the airport."
+          ]
+        },
+        {
+          "word": "missiles",
+          "def": "Weapons that travel a long way and explode when they hit something",
+          "ipa": "/ˈmɪsəlz/",
+          "ex": [
+            "The two countries agreed to destroy some of their missiles.",
+            "The ship carries missiles.",
+            "The army tested two missiles over the ocean."
+          ]
+        },
+        {
+          "word": "warehouses",
+          "def": "Large buildings where goods are stored",
+          "ipa": "/ˈwɛrˌhaʊzɪz/",
+          "ex": [
+            "The company has warehouses in six states.",
+            "Those warehouses are full of furniture.",
+            "Trucks leave the warehouses early in the morning."
+          ]
+        },
+        {
+          "word": "threaten",
+          "def": "To be a possible danger to someone or something",
+          "ipa": "/ˈθrɛtən/",
+          "ex": [
+            "Wildfires threaten several towns in the area.",
+            "Rising seas threaten homes near the beach.",
+            "These insects threaten the farmer's apple trees."
+          ]
+        },
+        {
+          "word": "claim",
+          "def": "A statement that something is true, often without proof",
+          "ipa": "/kleɪm/",
+          "ex": [
+            "Nobody believed his claim about the money.",
+            "The company made a false claim about its vitamins.",
+            "Scientists tested the claim."
+          ]
+        },
+        {
+          "word": "offensive",
+          "def": "Used for attacking, not for defending",
+          "ipa": "/əˈfɛnsɪv/",
+          "ex": [
+            "The army bought offensive weapons.",
+            "The general said there was no offensive plan.",
+            "The two countries limited their offensive missiles."
+          ]
+        },
+        {
+          "word": "denied",
+          "def": "Said that something was not true",
+          "ipa": "/dɪˈnaɪd/",
+          "ex": [
+            "He denied that he broke the window.",
+            "The company denied the report.",
+            "She denied taking the money."
+          ]
+        },
+        {
+          "word": "analysts",
+          "def": "People who study a subject and explain what it means",
+          "ipa": "/ˈænəlɪsts/",
+          "ex": [
+            "Analysts expect food prices to rise.",
+            "The bank hired two new analysts.",
+            "Many analysts were surprised by the election results."
+          ]
+        },
+        {
+          "word": "public evidence",
+          "def": "Facts or proof that everyone can see",
+          "ipa": "/ˈpʌblɪk ˈɛvɪdəns/",
+          "ex": [
+            "There is no public evidence that the mayor lied.",
+            "The group asked for public evidence about the water problem.",
+            "The police have not shared any public evidence in the case."
+          ]
+        },
+        {
+          "word": "sanctions",
+          "def": "Limits on trade or money that one country uses to punish another",
+          "ipa": "/ˈsæŋkʃənz/",
+          "ex": [
+            "The sanctions made it hard to sell oil.",
+            "Several countries agreed to end the sanctions.",
+            "The bank could not send money because of the sanctions."
+          ]
+        },
+        {
+          "word": "communist",
+          "def": "Based on a system where the state owns most property and businesses",
+          "ipa": "/ˈkɑmjənɪst/",
+          "ex": [
+            "She studied the history of communist countries.",
+            "The country had a communist government for 40 years.",
+            "The communist system ended there many years ago."
+          ]
+        },
+        {
+          "word": "power outages",
+          "def": "Times when there is no electricity",
+          "ipa": "/ˈpaʊər ˈaʊtɪdʒɪz/",
+          "ex": [
+            "We keep candles at home for power outages.",
+            "The storm caused power outages across the state.",
+            "Power outages are common here in the summer."
+          ]
+        },
+        {
+          "word": "shortages",
+          "def": "Times when there is not enough of something",
+          "ipa": "/ˈʃɔrtɪdʒɪz/",
+          "ex": [
+            "The dry summer caused water shortages.",
+            "Many hospitals have shortages of nurses.",
+            "The factory closed because of shortages of parts."
+          ]
+        },
+        {
+          "word": "approval",
+          "def": "Official permission to do something",
+          "ipa": "/əˈpruvəl/",
+          "ex": [
+            "You need your manager's approval to take a day off.",
+            "The city gave its approval for the new park.",
+            "They can't build the house without approval."
+          ]
+        },
+        {
+          "word": "military action",
+          "def": "The use of soldiers, planes, ships, or weapons",
+          "ipa": "/ˈmɪləˌtɛri ˈækʃən/",
+          "ex": [
+            "The leaders wanted peace, not military action.",
+            "The country's president decided against military action.",
+            "Many people protested against military action."
+          ]
+        },
+        {
+          "word": "immediate threat",
+          "def": "A danger that could cause harm very soon",
+          "ipa": "/ɪˈmidiət θrɛt/",
+          "ex": [
+            "The fire was not an immediate threat to the town.",
+            "Doctors said the illness was an immediate threat to his life.",
+            "The storm is no longer an immediate threat."
+          ]
+        },
+        {
+          "word": "costly",
+          "def": "Causing a lot of loss or expense",
+          "ipa": "/ˈkɔstli/",
+          "ex": [
+            "The mistake was costly for the company.",
+            "They had a long and costly legal fight.",
+            "Roof repairs can be costly."
+          ]
+        },
+        {
+          "word": "national security",
+          "def": "The safety of a country and its people",
+          "ipa": "/ˈnæʃənəl sɪˈkjʊrəti/",
+          "ex": [
+            "She has a job in national security.",
+            "The papers were kept secret for national security.",
+            "The two leaders talked about national security."
+          ]
+        },
+        {
+          "word": "deserved",
+          "def": "Should have something because it was right or fair",
+          "ipa": "/dɪˈzɜrvd/",
+          "ex": [
+            "The workers deserved better pay.",
+            "She studied hard and deserved a good grade.",
+            "Everyone said the team deserved to win."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "The U.S. attacked a site in Cuba and said it held weapons that could threaten Americans. Cuba had denied being a danger, and some U.S. lawmakers had warned against an attack.",
+          "a": true,
+          "why": "U.S. officials said the military carried out the strike to destroy drones and missiles. Before it, lawmakers from both parties spoke out against an attack."
+        },
+        {
+          "s": "American forces hit a shipyard after lawmakers from both parties approved the plan. The U.S. president said the island's leaders had refused to sell their drones and missiles.",
+          "a": false,
+          "why": "Close, but lawmakers did not approve the strike. Many said the U.S. president needed their approval first."
+        },
+        {
+          "s": "Cuba and the United States signed a deal to bring more food and fuel to the island. Leaders of the two countries met in Florida and promised to begin regular trade again.",
+          "a": false,
+          "why": "This story is about a U.S. military strike. Talks between the two countries broke down earlier in 2026."
+        }
+      ],
+      "tf": [
+        {
+          "s": "The U.S. military carried out a strike on a shipyard in Cuba.",
+          "a": true,
+          "why": "U.S. officials said fighter jets hit a navy shipyard in the capital's port on December 28, 2026."
+        },
+        {
+          "s": "U.S. officials said the goal was to destroy Cuba's power plants.",
+          "a": false,
+          "why": "They said the goal was to knock out drones and missiles in four warehouses."
+        },
+        {
+          "s": "Cuba's president said his country would fight back if it was attacked.",
+          "a": true,
+          "why": "He said Cuba wanted peace but would defend itself. He also said it would not give in."
+        },
+        {
+          "s": "Talks between the U.S. and Cuba ended in an agreement before the strike.",
+          "a": false,
+          "why": "The talks broke down earlier in 2026, and the conflict continued."
+        },
+        {
+          "s": "The U.S. had cut off much of Cuba's fuel supply before the strike.",
+          "a": true,
+          "why": "The U.S. also added sanctions, and Cuba had long power outages and shortages of food and medicine."
+        },
+        {
+          "s": "Lawmakers from only one U.S. party spoke out against an attack on Cuba.",
+          "a": false,
+          "why": "Lawmakers from both parties were against it. They said Trump needed their approval."
+        }
+      ]
+    },
+    {
       "id": "el-nino-record-strength-2026",
       "number": 352,
       "headline": "Strongest El Niño on record will last into 2027",
