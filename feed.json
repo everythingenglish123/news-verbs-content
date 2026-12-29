@@ -2,6 +2,486 @@
   "updated": "2026-12-29",
   "stories": [
     {
+      "id": "shearwaters-jet-lag-2026",
+      "number": 357,
+      "headline": "Some birds get jet lag on fast flights home",
+      "badge": "Science",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n357-shearwaters-jet-lag-2026-flat.webp",
+      "position": "center 55%",
+      "sources": [
+        {
+          "title": "Research shows some birds experience jet lag (NPR)",
+          "url": "https://www.npr.org/2026/10/29/nx-s1-6019228/manx-shearwater-jet-lag-birds"
+        },
+        {
+          "title": "Seabirds get jet lag, too, and it can throw them a bit off course (Science News)",
+          "url": "https://www.sciencenews.org/article/seabird-jet-lag-navigation-off-course"
+        },
+        {
+          "title": "Rapid longitudinal flights cause time shifts and Sun compass error (Science)",
+          "url": "https://www.science.org/doi/10.1126/science.adz2542"
+        },
+        {
+          "title": "New Study Finds Birds Suffer From Jet Lag | 10's Late News (video, 10 News)",
+          "url": "https://www.youtube.com/watch?v=6sFHozoYjEY"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "People are not the only ones who get [[jet lag]]. A study published in the journal Science on October 29, 2026, found that a bird called the Manx shearwater gets it too. Jet lag happens after a fast flight across [[time zones]], when the [[body clock]] cannot {{keep up}} with [[local time]]. It {{throws the birds off}} course a little.",
+          "verbs": [
+            {
+              "display": "keep up",
+              "base": "keep up",
+              "correct": "To move or change at the same speed",
+              "wrong": "To become slower when things change",
+              "correctFirst": true,
+              "why": "She walks so fast that I never keep up. Our old printer can't keep up with all the orders. On fast flights, the birds' body clocks cannot keep up with the new local time."
+            },
+            {
+              "display": "throws the birds off",
+              "base": "throw off",
+              "correct": "To make someone go the wrong way",
+              "wrong": "To make someone slower than usual",
+              "correctFirst": false,
+              "why": "Strong winds sometimes throw small boats off course. A broken compass throws hikers off course in the woods. Jet lag throws the Manx shearwaters off course a little."
+            }
+          ]
+        },
+        {
+          "text": "Manx shearwaters, common around Britain, are [[close relatives]] of the [[albatross]]. Couples [[mate for life]] and [[lay]] just one egg. While one partner sits on it in the [[nest]], the other {{heads out}} to sea to hunt for fish and [[squid]]. These [[hunting trips]] can last up to two weeks and cover hundreds of miles. Once the birds {{fill up}} on food, they race home, often in a day.",
+          "verbs": [
+            {
+              "display": "heads out",
+              "base": "head out",
+              "correct": "To leave and go somewhere",
+              "wrong": "To follow a group somewhere",
+              "correctFirst": true,
+              "why": "We head out to the lake every Saturday morning. Fishing boats head out before sunrise. One partner heads out to sea to hunt while the other sits on the egg."
+            },
+            {
+              "display": "fill up",
+              "base": "fill up",
+              "correct": "To eat until you are full",
+              "wrong": "To share food with a partner",
+              "correctFirst": false,
+              "why": "Kids often fill up on snacks before dinner. I usually fill up on bread at restaurants. Once the shearwaters fill up on fish and squid, they race home."
+            }
+          ]
+        },
+        {
+          "text": "To {{get back}} to the nest, the birds are believed to use the sun as a [[compass]]. But the sun moves across the sky. So a bird must know the time to {{figure out}} which way to fly. Scientists at the University of Oxford {{looked into}} whether fast flights confuse this system. Over 20 years, they put GPS [[trackers]] on 1,045 birds. Then they {{went through}} 1,837 flights home.",
+          "verbs": [
+            {
+              "display": "get back",
+              "base": "get back",
+              "correct": "To return to a place",
+              "wrong": "To stay close to a place",
+              "correctFirst": true,
+              "why": "My parents get back from work at six. Most kids get back from school by four. The birds use the sun as a compass to get back to their nests."
+            },
+            {
+              "display": "figure out",
+              "base": "figure out",
+              "correct": "To find the answer by thinking",
+              "wrong": "To remember something from before",
+              "correctFirst": false,
+              "why": "Hikers often use a map to figure out which way to go. Kids figure out the rules of a new game very fast. A bird must know the time of day to figure out which way to fly."
+            },
+            {
+              "display": "looked into",
+              "base": "look into",
+              "correct": "To study a question carefully",
+              "wrong": "To disagree about a question",
+              "correctFirst": true,
+              "why": "The school looks into every complaint from parents. Doctors look into why some people sleep badly. Scientists at Oxford looked into whether fast flights confuse the birds."
+            },
+            {
+              "display": "went through",
+              "base": "go through",
+              "correct": "To check things carefully, one by one",
+              "wrong": "To choose only the best examples",
+              "correctFirst": false,
+              "why": "My teacher goes through every test with a red pen. The bank goes through each loan request with care. The Oxford team went through 1,837 flights home."
+            }
+          ]
+        },
+        {
+          "text": "On fast flights east or west, the birds {{ended up}} slightly [[off course]]. These mistakes {{lined up with}} what the team had [[predicted]] from jet lag. But the [[errors]] were tiny. A seven-degree error added only about 3 miles to a 600-mile trip, and the birds still got home. They also {{stuck with}} the sun compass while following a [[coast]] they could see. A [[biologist]] in Canada who was not on the team called the paper \"so cool.\"",
+          "verbs": [
+            {
+              "display": "ended up",
+              "base": "end up",
+              "correct": "To finally be in a certain place or state",
+              "wrong": "To start moving in a certain direction",
+              "correctFirst": true,
+              "why": "People who skip the map often end up in the wrong town. If I miss the bus, I end up late for work. On fast flights east or west, the birds ended up slightly off course."
+            },
+            {
+              "display": "lined up with",
+              "base": "line up with",
+              "correct": "To match something closely",
+              "wrong": "To be worse than something else",
+              "correctFirst": false,
+              "why": "His story lines up with what the other witnesses say. Test results often line up with what the doctor expects. The birds' mistakes lined up with what the scientists had predicted from jet lag."
+            },
+            {
+              "display": "stuck with",
+              "base": "stick with",
+              "correct": "To keep using something",
+              "wrong": "To need something less",
+              "correctFirst": true,
+              "why": "Many people stick with the same phone brand for years. I stick with my usual route to work because I know it well. The birds stuck with the sun compass even while following a coast they could see."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Keep up",
+          "def": "To move or change at the same speed",
+          "ipa": "/kip ʌp/",
+          "ex": [
+            "Please walk slower. I can't keep up.",
+            "The little factory can't keep up with all the new orders.",
+            "My grandfather keeps up with his grandkids on long walks."
+          ]
+        },
+        {
+          "verb": "Throw off",
+          "def": "To make someone go the wrong way",
+          "ipa": "/θroʊ ɔf/",
+          "ex": [
+            "A strong current can throw a swimmer off course.",
+            "The storm threw the small plane off course.",
+            "Fog threw the sailors off course, and they landed on the wrong beach."
+          ]
+        },
+        {
+          "verb": "Head out",
+          "def": "To leave and go somewhere",
+          "ipa": "/hɛd aʊt/",
+          "ex": [
+            "We should head out early to miss the traffic.",
+            "The fishermen head out at five in the morning.",
+            "After lunch, we headed out to the beach."
+          ]
+        },
+        {
+          "verb": "Fill up",
+          "def": "To eat until you are full",
+          "ipa": "/fɪl ʌp/",
+          "ex": [
+            "Don't fill up on chips before dinner.",
+            "We filled up on pizza before the movie.",
+            "Soup helps me fill up without eating too much."
+          ]
+        },
+        {
+          "verb": "Get back",
+          "def": "To return to a place",
+          "ipa": "/ɡɛt bæk/",
+          "ex": [
+            "We got back from our vacation late last night.",
+            "Call me when you get back to the hotel.",
+            "It took us three hours to get back home."
+          ]
+        },
+        {
+          "verb": "Figure out",
+          "def": "To find the answer by thinking",
+          "ipa": "/ˈfɪɡjər aʊt/",
+          "ex": [
+            "I can't figure out how to use this new phone.",
+            "We need to figure out the fastest way to the airport.",
+            "She figured out the answer before anyone else."
+          ]
+        },
+        {
+          "verb": "Look into",
+          "def": "To study a question carefully",
+          "ipa": "/lʊk ˈɪntu/",
+          "ex": [
+            "The police are looking into the car accident.",
+            "My boss promised to look into the problem.",
+            "The city will look into complaints about the noise."
+          ]
+        },
+        {
+          "verb": "Go through",
+          "def": "To check things carefully, one by one",
+          "ipa": "/ɡoʊ θru/",
+          "ex": [
+            "The lawyer went through every page of the contract.",
+            "Let's go through your homework together.",
+            "He goes through his emails every morning."
+          ]
+        },
+        {
+          "verb": "End up",
+          "def": "To finally be in a certain place or state",
+          "ipa": "/ɛnd ʌp/",
+          "ex": [
+            "We got lost and ended up on the other side of town.",
+            "If you don't study, you might end up failing the test.",
+            "She ended up in Chicago after college."
+          ]
+        },
+        {
+          "verb": "Line up with",
+          "def": "To match something closely",
+          "ipa": "/laɪn ʌp wɪð/",
+          "ex": [
+            "Her answers line up with the facts in the report.",
+            "The new numbers line up with last year's results.",
+            "Does his story line up with what the neighbors saw?"
+          ]
+        },
+        {
+          "verb": "Stick with",
+          "def": "To keep using something",
+          "ipa": "/stɪk wɪð/",
+          "ex": [
+            "I think I'll stick with my old laptop for another year.",
+            "She stuck with the same doctor for twenty years.",
+            "If a plan works, stick with it."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "jet lag",
+          "def": "A tired, confused feeling after a long flight across time zones",
+          "ipa": "/dʒɛt læɡ/",
+          "ex": [
+            "Jet lag kept me awake all night after my trip to Tokyo.",
+            "Jet lag makes me sleepy all afternoon.",
+            "Jet lag is often worse when you fly east."
+          ]
+        },
+        {
+          "word": "time zones",
+          "def": "Areas of the world that use the same clock time",
+          "ipa": "/taɪm zoʊnz/",
+          "ex": [
+            "The United States has several time zones.",
+            "It is hard to plan a call across three time zones.",
+            "My phone changes the clock when I enter new time zones."
+          ]
+        },
+        {
+          "word": "body clock",
+          "def": "The natural sense of time that tells your body when to sleep and wake",
+          "ipa": "/ˈbɑdi klɑk/",
+          "ex": [
+            "Night work can confuse your body clock.",
+            "My body clock wakes me at six, even on Sundays.",
+            "Babies need time to set their body clock."
+          ]
+        },
+        {
+          "word": "local time",
+          "def": "The clock time in a particular place",
+          "ipa": "/ˈloʊkəl taɪm/",
+          "ex": [
+            "The flight lands at noon local time.",
+            "Please check the local time before you call your cousin in London.",
+            "The game starts at 8 p.m. local time."
+          ]
+        },
+        {
+          "word": "close relatives",
+          "def": "Animals or people that are closely connected by family",
+          "ipa": "/kloʊs ˈrɛlətɪvz/",
+          "ex": [
+            "Wolves and dogs are close relatives.",
+            "Only close relatives came to the small wedding.",
+            "Lions and tigers are close relatives."
+          ]
+        },
+        {
+          "word": "albatross",
+          "def": "A very large ocean bird with long wings",
+          "ipa": "/ˈælbəˌtrɔs/",
+          "ex": [
+            "An albatross can fly for hours without moving its wings.",
+            "We saw an albatross from the deck of the ship.",
+            "The albatross spends most of its life at sea."
+          ]
+        },
+        {
+          "word": "mate for life",
+          "def": "To stay with the same partner until death",
+          "ipa": "/meɪt fɔr laɪf/",
+          "ex": [
+            "Some kinds of swans mate for life.",
+            "Do wolves really mate for life?",
+            "Many people think penguins mate for life, but not all of them do."
+          ]
+        },
+        {
+          "word": "lay",
+          "def": "To produce an egg from the body",
+          "ipa": "/leɪ/",
+          "ex": [
+            "Our chickens lay four eggs a day.",
+            "Most snakes lay eggs in warm places.",
+            "Some fish lay thousands of eggs at one time."
+          ]
+        },
+        {
+          "word": "nest",
+          "def": "A home that a bird builds for its eggs and babies",
+          "ipa": "/nɛst/",
+          "ex": [
+            "A robin built a nest in our tree.",
+            "The baby birds stayed in the nest for two weeks.",
+            "Don't touch the nest, or the mother may leave it."
+          ]
+        },
+        {
+          "word": "squid",
+          "def": "A soft sea animal with many long arms",
+          "ipa": "/skwɪd/",
+          "ex": [
+            "Fried squid is popular in many seaside restaurants.",
+            "Whales often hunt squid in deep water.",
+            "The squid shot black ink into the water."
+          ]
+        },
+        {
+          "word": "hunting trips",
+          "def": "Journeys that animals or people make to find and catch food",
+          "ipa": "/ˈhʌntɪŋ trɪps/",
+          "ex": [
+            "Polar bears go on long hunting trips across the ice.",
+            "My uncle takes two hunting trips every fall.",
+            "Wolves can walk many miles on hunting trips."
+          ]
+        },
+        {
+          "word": "compass",
+          "def": "A tool or guide that shows which direction is north, south, east or west",
+          "ipa": "/ˈkʌmpəs/",
+          "ex": [
+            "Bring a compass when you hike in the mountains.",
+            "The old sailor used a compass to steer the ship.",
+            "My phone has a compass app."
+          ]
+        },
+        {
+          "word": "trackers",
+          "def": "Small devices that record where something goes",
+          "ipa": "/ˈtrækərz/",
+          "ex": [
+            "We put trackers on our suitcases before the trip.",
+            "Some parents use trackers to know where their kids are.",
+            "The zoo uses trackers to follow its released animals."
+          ]
+        },
+        {
+          "word": "off course",
+          "def": "Away from the right direction or path",
+          "ipa": "/ɔf kɔrs/",
+          "ex": [
+            "The wind pushed our boat off course.",
+            "The plane flew off course during the storm.",
+            "Without a map, the hikers soon went off course."
+          ]
+        },
+        {
+          "word": "predicted",
+          "def": "Said that something would happen before it happened",
+          "ipa": "/prɪˈdɪktɪd/",
+          "ex": [
+            "The weather report predicted rain for Monday.",
+            "Few people predicted that the small team would win.",
+            "Prices rose just as experts had predicted."
+          ]
+        },
+        {
+          "word": "errors",
+          "def": "Mistakes in a direction, number or answer",
+          "ipa": "/ˈɛrərz/",
+          "ex": [
+            "The math test had three small errors.",
+            "Errors in the map caused us to miss the turn.",
+            "The computer found errors in the report."
+          ]
+        },
+        {
+          "word": "coast",
+          "def": "The land next to the sea",
+          "ipa": "/koʊst/",
+          "ex": [
+            "We drove along the coast for three days.",
+            "Many big cities are on the coast.",
+            "Storms often hit the coast in late summer."
+          ]
+        },
+        {
+          "word": "biologist",
+          "def": "A scientist who studies living things",
+          "ipa": "/baɪˈɑlədʒɪst/",
+          "ex": [
+            "The biologist studies frogs in the rainforest.",
+            "My sister wants to be a biologist.",
+            "A biologist visited our class to talk about bees."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "A study found that Manx shearwaters get a kind of jet lag on fast flights east or west. Their body clock no longer matches local time, so their sun compass sends them slightly off course.",
+          "a": true,
+          "why": "On fast flights, the birds' body clocks cannot keep up with local time. They end up a few miles off course but still reach home."
+        },
+        {
+          "s": "Scientists found that jet lag makes Manx shearwaters lose their way at sea for days. Because of it, many tired parents never return to their eggs after long hunting trips at sea.",
+          "a": false,
+          "why": "Close, but the errors are tiny. A seven-degree error adds only about 3 miles to a 600-mile trip, and the birds still get back to the nest."
+        },
+        {
+          "s": "Researchers in Britain counted shearwater nests on rocky islands for twenty years. They learned that the number of breeding couples has dropped because there are fewer fish nearby.",
+          "a": false,
+          "why": "The study is about jet lag. Fast flights throw the birds off course a little because their body clocks no longer match local time."
+        }
+      ],
+      "tf": [
+        {
+          "s": "Manx shearwaters can get a kind of jet lag on fast flights home.",
+          "a": true,
+          "why": "When they fly fast east or west, their body clocks no longer match local time, and they end up slightly off course."
+        },
+        {
+          "s": "Jet lag throws the birds far off course on their way home.",
+          "a": false,
+          "why": "It throws them off course only a little, about 3 miles on a 600-mile trip, and they still reach home."
+        },
+        {
+          "s": "The birds stop using the sun compass when they can see a coast.",
+          "a": false,
+          "why": "They stuck with the sun compass even while following a coast they could see."
+        },
+        {
+          "s": "The birds are believed to use the sun to figure out which way to fly.",
+          "a": true,
+          "why": "The sun moves across the sky, so a bird must know the time of day to choose the right direction."
+        },
+        {
+          "s": "Jet lag happens when the body clock cannot keep up with local time.",
+          "a": true,
+          "why": "After a fast trip across time zones, the body clock is still set to the old place."
+        },
+        {
+          "s": "The birds' errors did not match what the scientists predicted.",
+          "a": false,
+          "why": "Their small mistakes lined up with what the scientists had predicted from jet lag."
+        }
+      ]
+    },
+    {
       "id": "doordash-buys-instacart-2026",
       "number": 356,
       "headline": "DoorDash agrees to buy grocery app Instacart",
