@@ -2,6 +2,460 @@
   "updated": "2026-12-30",
   "stories": [
     {
+      "id": "colorado-glaciers-thinning-2026",
+      "number": 360,
+      "headline": "Colorado's glaciers shrink fast after a hot, dry year",
+      "badge": "Nature",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n360-colorado-glaciers-thinning-2026-flat.webp",
+      "position": "center 45%",
+      "sources": [
+        {
+          "title": "Little snow and record heat dramatically shrank Colorado's glaciers (The Associated Press, on weather.com)",
+          "url": "https://weather.com/2026/10/27/news/weather/little-snow-and-record-heat-dramatically-shrank-colorados-glaciers"
+        },
+        {
+          "title": "St. Mary's Glacier, a Colorado landmark, has melted amid a record-hot summer (Post Independent)",
+          "url": "https://www.postindependent.com/news/colorado-st-mary-glacier-melted-hot-summer/"
+        },
+        {
+          "title": "A fifth of Swiss Alpine ice has vanished in five years (SWI swissinfo.ch)",
+          "url": "https://www.swissinfo.ch/eng/glaciers-permafrost/a-fifth-of-swiss-alpine-ice-has-vanished-in-five-years/92132132"
+        },
+        {
+          "title": "Colorado just experienced its hottest summer on record, continuing 15-month streak of above-average temperatures (Post Independent)",
+          "url": "https://www.postindependent.com/news/colorado-hottest-summer-record/"
+        },
+        {
+          "title": "Glaciers in Colorado thinned dramatically due to record low snow and heat in 2026 (video, Associated Press)",
+          "url": "https://www.youtube.com/watch?v=Ntl23vsubGU"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Three of the [[best-known]] [[glaciers]] in Colorado, a western U.S. state, lost a lot of ice in 2026. On October 27, 2026, the Associated Press reported [[measurements]] by a glacier scientist at Colorado State University. Scientists usually study glaciers over many years. But 2026 {{stood out}} as an [[unusual]] year. The scientist wanted to {{find out}} how that one year changed the ice.",
+          "verbs": [
+            {
+              "display": "stood out",
+              "base": "stand out",
+              "correct": "To be clearly different from others",
+              "wrong": "To be remembered by many people",
+              "correctFirst": true,
+              "why": "Her red coat stands out in a crowd. One tall tree stands out in an open field. The year 2026 stood out, so the scientist measured it alone."
+            },
+            {
+              "display": "find out",
+              "base": "find out",
+              "correct": "To learn a fact by checking",
+              "wrong": "To explain a fact to others",
+              "correctFirst": false,
+              "why": "Doctors run tests to find out what is wrong. Students check the map to find out the distance. The scientist wanted to find out how one unusual year changed the ice."
+            }
+          ]
+        },
+        {
+          "text": "In Colorado's mountains, snow {{builds up}} every winter, but the 2026 [[snowpack]] was the worst [[on record]]. Then came the state's hottest summer on record. All three glaciers [[thinned]]. Andrews Glacier lost more than 12 feet of ice. Arapaho Glacier lost nearly 10 feet, and Isabelle Glacier lost about 6.5 feet. That is twice as fast as in the previous five years. If this [[pace]] {{keeps up}}, they could disappear within 20 years, the scientist says.",
+          "verbs": [
+            {
+              "display": "builds up",
+              "base": "build up",
+              "correct": "To slowly become greater",
+              "wrong": "To become hard like ice",
+              "correctFirst": true,
+              "why": "Mail builds up when we go on vacation. Dust builds up under the bed. Snow builds up in Colorado's mountains every winter, but the 2026 snowpack was the worst on record."
+            },
+            {
+              "display": "keeps up",
+              "base": "keep up",
+              "correct": "To continue without changing",
+              "wrong": "To get faster every year",
+              "correctFirst": false,
+              "why": "If the rain keeps up, the game stops. Farmers are happy when the warm weather keeps up. If this pace keeps up, the glaciers could disappear within the next 20 years."
+            }
+          ]
+        },
+        {
+          "text": "St. Mary's Glacier is really a [[snowfield]]. It is easy to reach, so hikers and skiers have {{shown up}} there for years. In September 2026, it melted completely for what seems to be the first time. A student who {{helps out}} on the scientist's project has [[photographed]] the glaciers every year since 2022.",
+          "verbs": [
+            {
+              "display": "shown up",
+              "base": "show up",
+              "correct": "To arrive somewhere",
+              "wrong": "To camp for a night",
+              "correctFirst": true,
+              "why": "Many fans show up early for big games. Ducks show up at the lake every spring. Because the snowfield is easy to reach, hikers and skiers have shown up there for years."
+            },
+            {
+              "display": "helps out",
+              "base": "help out",
+              "correct": "To do useful tasks for others",
+              "wrong": "To lead a small group of people",
+              "correctFirst": false,
+              "why": "My son helps out at the food bank on Saturdays. Neighbors help out when someone is sick. A student helps out on the scientist's glacier project."
+            }
+          ]
+        },
+        {
+          "text": "Swiss glaciers are [[shrinking]] too. They lost 5.5 percent of their ice in 2026. Over five years, their losses {{add up to}} almost 20 percent. [[Wildfires]] can {{speed up}} melting. [[Soot]] from fires darkens the ice, so it {{soaks up}} more sunlight. An [[earth scientist]] at a Canadian university says glaciers could {{grow back}} if the world {{cuts back on}} [[carbon pollution]]. That could take several hundred years.",
+          "verbs": [
+            {
+              "display": "add up to",
+              "base": "add up to",
+              "correct": "To reach a total of",
+              "wrong": "To slow to a rate of",
+              "correctFirst": true,
+              "why": "Small costs add up to a lot of money. Ten minutes a day adds up to more than an hour a week. Over five years, Swiss glacier losses add up to almost 20 percent."
+            },
+            {
+              "display": "speed up",
+              "base": "speed up",
+              "correct": "To make something happen faster",
+              "wrong": "To hide the signs of something",
+              "correctFirst": false,
+              "why": "Salt speeds up melting on icy roads. Practice speeds up your typing. Wildfires can speed up melting on glaciers."
+            },
+            {
+              "display": "soaks up",
+              "base": "soak up",
+              "correct": "To absorb light or heat",
+              "wrong": "To spread light or heat",
+              "correctFirst": true,
+              "why": "Dark clothes soak up the sun's heat. Black roads soak up heat on summer days. Dirty ice soaks up more sunlight, so it melts faster."
+            },
+            {
+              "display": "grow back",
+              "base": "grow back",
+              "correct": "To form again after being lost",
+              "wrong": "To stay the same size as today",
+              "correctFirst": false,
+              "why": "Hair grows back after a haircut. Grass grows back after a dry summer. An earth scientist says glaciers could grow back, but it may take several hundred years."
+            },
+            {
+              "display": "cuts back on",
+              "base": "cut back on",
+              "correct": "To make or use less of something",
+              "wrong": "To make people pay for something",
+              "correctFirst": true,
+              "why": "Many families cut back on sugar. He cuts back on coffee in the evening. Glaciers could grow back if the world cuts back on carbon pollution."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Stand out",
+          "def": "To be clearly different from others",
+          "ipa": "/stænd aʊt/",
+          "ex": [
+            "Bright yellow cars stand out in traffic.",
+            "Her voice stands out in the choir.",
+            "One student stands out because he asks great questions."
+          ]
+        },
+        {
+          "verb": "Find out",
+          "def": "To learn a fact by checking",
+          "ipa": "/faɪnd aʊt/",
+          "ex": [
+            "I called the store to find out when it opens.",
+            "She wants to find out who sent the flowers.",
+            "We can find out the price on the website."
+          ]
+        },
+        {
+          "verb": "Build up",
+          "def": "To slowly become greater",
+          "ipa": "/bɪld ʌp/",
+          "ex": [
+            "Leaves build up in the yard every fall.",
+            "Dirty dishes build up when nobody cleans the kitchen.",
+            "Water builds up on the road after a big storm."
+          ]
+        },
+        {
+          "verb": "Keep up",
+          "def": "To continue without changing",
+          "ipa": "/kip ʌp/",
+          "ex": [
+            "If the snow keeps up, schools will close.",
+            "The cold weather kept up for two weeks.",
+            "Sales are good, and we hope it keeps up."
+          ]
+        },
+        {
+          "verb": "Show up",
+          "def": "To arrive somewhere",
+          "ipa": "/ʃoʊ ʌp/",
+          "ex": [
+            "Only five people showed up for the meeting.",
+            "He always shows up on time.",
+            "Hundreds of people show up for the town parade."
+          ]
+        },
+        {
+          "verb": "Help out",
+          "def": "To do useful tasks for others",
+          "ipa": "/hɛlp aʊt/",
+          "ex": [
+            "My aunt helps out at the school library.",
+            "Can you help out at the bake sale this weekend?",
+            "Older kids help out with the summer camp."
+          ]
+        },
+        {
+          "verb": "Add up to",
+          "def": "To reach a total of",
+          "ipa": "/æd ʌp tu/",
+          "ex": [
+            "Our phone bills add up to 90 dollars a month.",
+            "His small savings add up to a lot over ten years.",
+            "The two jobs add up to 50 hours a week."
+          ]
+        },
+        {
+          "verb": "Speed up",
+          "def": "To make something happen faster",
+          "ipa": "/spid ʌp/",
+          "ex": [
+            "A fan speeds up the drying of wet paint.",
+            "The new machine speeds up our work.",
+            "Warm weather speeds up the growth of the plants."
+          ]
+        },
+        {
+          "verb": "Soak up",
+          "def": "To absorb light or heat",
+          "ipa": "/soʊk ʌp/",
+          "ex": [
+            "Dark roofs soak up the summer sun.",
+            "The sand soaks up heat all afternoon.",
+            "Dark cars soak up a lot of heat in the sun."
+          ]
+        },
+        {
+          "verb": "Grow back",
+          "def": "To form again after being lost",
+          "ipa": "/groʊ bæk/",
+          "ex": [
+            "His beard grew back in two weeks.",
+            "The forest grows back slowly after a fire.",
+            "Your fingernail will grow back in a few months."
+          ]
+        },
+        {
+          "verb": "Cut back on",
+          "def": "To make or use less of something",
+          "ipa": "/kʌt bæk ɑn/",
+          "ex": [
+            "We cut back on restaurant meals to save money.",
+            "Doctors tell him to cut back on salt.",
+            "The city cut back on water use during the dry summer."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "best-known",
+          "def": "Known by the most people",
+          "ipa": "/ˈbɛstˌnoʊn/",
+          "ex": [
+            "It is one of the best-known songs in the world.",
+            "The Golden Gate Bridge is one of the best-known sights in America.",
+            "She is the best-known doctor in our small town."
+          ]
+        },
+        {
+          "word": "glaciers",
+          "def": "Huge, thick areas of ice that last all year and move slowly",
+          "ipa": "/ˈgleɪʃərz/",
+          "ex": [
+            "Visitors to Alaska often take boat trips to see glaciers.",
+            "Some glaciers move only a few inches a day.",
+            "Many glaciers sit high in the mountains."
+          ]
+        },
+        {
+          "word": "measurements",
+          "def": "Exact numbers that show the size or amount of something",
+          "ipa": "/ˈmɛʒərmənts/",
+          "ex": [
+            "The tailor took my measurements for a new suit.",
+            "Write down the measurements of the window.",
+            "The builder wrote the measurements of each room in a notebook."
+          ]
+        },
+        {
+          "word": "unusual",
+          "def": "Different from what normally happens",
+          "ipa": "/ʌnˈjuʒuəl/",
+          "ex": [
+            "It is unusual to see snow here in May.",
+            "He has an unusual name.",
+            "The dog made an unusual sound."
+          ]
+        },
+        {
+          "word": "snowpack",
+          "def": "The snow that collects in the mountains during winter",
+          "ipa": "/ˈsnoʊˌpæk/",
+          "ex": [
+            "A deep snowpack means more water for farms in summer.",
+            "Skiers are happy when the snowpack is thick.",
+            "The snowpack melts slowly in April and May."
+          ]
+        },
+        {
+          "word": "on record",
+          "def": "Since people first kept exact measurements",
+          "ipa": "/ɑn ˈrɛkərd/",
+          "ex": [
+            "It was the coldest day on record in the city.",
+            "This is the wettest spring on record.",
+            "Last July was the hottest month on record."
+          ]
+        },
+        {
+          "word": "thinned",
+          "def": "Became less thick",
+          "ipa": "/θɪnd/",
+          "ex": [
+            "The fog thinned as the morning got warmer.",
+            "His hair thinned as he got older.",
+            "The ice on the pond thinned in the warm weather."
+          ]
+        },
+        {
+          "word": "pace",
+          "def": "The speed at which something happens",
+          "ipa": "/peɪs/",
+          "ex": [
+            "The team works at a steady pace.",
+            "She runs at a fast pace every morning.",
+            "Change in our town happens at a slow pace."
+          ]
+        },
+        {
+          "word": "snowfield",
+          "def": "A large area of snow that stays all year but does not move",
+          "ipa": "/ˈsnoʊˌfild/",
+          "ex": [
+            "We crossed a snowfield near the top of the mountain.",
+            "The snowfield shines white even in August.",
+            "Climbers rest at the edge of the snowfield."
+          ]
+        },
+        {
+          "word": "photographed",
+          "def": "Took pictures of",
+          "ipa": "/ˈfoʊtəˌgræft/",
+          "ex": [
+            "She photographed the sunset from the beach.",
+            "A friend photographed the bride and groom in the park.",
+            "He photographed every room before he sold the house."
+          ]
+        },
+        {
+          "word": "shrinking",
+          "def": "Getting smaller",
+          "ipa": "/ˈʃrɪŋkɪŋ/",
+          "ex": [
+            "The small town is shrinking as young people leave.",
+            "My savings are shrinking every month.",
+            "The lake is shrinking in the dry weather."
+          ]
+        },
+        {
+          "word": "Wildfires",
+          "def": "Large fires that spread fast through forests or grassland",
+          "ipa": "/ˈwaɪldˌfaɪərz/",
+          "ex": [
+            "Wildfires closed several roads in California.",
+            "Wildfires are common in dry, windy weather.",
+            "Wildfires burned thousands of acres of forest."
+          ]
+        },
+        {
+          "word": "Soot",
+          "def": "Black powder made by smoke",
+          "ipa": "/sʊt/",
+          "ex": [
+            "The old fireplace was covered in soot.",
+            "Soot from the candle made the wall gray.",
+            "He washed the soot from his hands."
+          ]
+        },
+        {
+          "word": "earth scientist",
+          "def": "A scientist who studies the land, rocks, water and air of our planet",
+          "ipa": "/ɝθ ˈsaɪəntɪst/",
+          "ex": [
+            "An earth scientist studies how mountains form.",
+            "She works as an earth scientist for the state.",
+            "The earth scientist took samples of the soil."
+          ]
+        },
+        {
+          "word": "carbon pollution",
+          "def": "Gases from burning fuels such as coal, oil and gas that warm the planet",
+          "ipa": "/ˈkɑrbən pəˈluʃən/",
+          "ex": [
+            "Cars and trucks add a lot of carbon pollution to the air.",
+            "The city wants to lower its carbon pollution.",
+            "Solar power makes very little carbon pollution."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "A very dry winter and a record hot summer made three Colorado glaciers lose ice twice as fast as before. A well-known snowfield also melted completely, and Swiss glaciers lost a lot too.",
+          "a": true,
+          "why": "Colorado had its worst snowpack and hottest summer on record. The glaciers thinned at double their earlier rate, and St. Mary's melted completely."
+        },
+        {
+          "s": "Three Colorado glaciers thinned at double their earlier rate after a dry winter and a hot summer. The scientist says they will be gone within five years and can never form again.",
+          "a": false,
+          "why": "Close, but the scientist says they could disappear within the next 20 years, and an earth scientist says they could grow back over several hundred years."
+        },
+        {
+          "s": "A ski resort in Colorado is building a large new chair lift on an old glacier for next winter. Owners hope that the project draws more visitors and helps the nearby town earn money.",
+          "a": false,
+          "why": "Nothing is being built. New measurements show that Colorado's glaciers thinned fast after little snow and a very hot summer."
+        }
+      ],
+      "tf": [
+        {
+          "s": "A glacier scientist wanted to find out how one unusual year changed the ice.",
+          "a": true,
+          "why": "Scientists usually study glaciers over many years, but 2026 stood out, so the scientist measured that year alone."
+        },
+        {
+          "s": "Heavy snow built up in Colorado's mountains before the hot summer of 2026.",
+          "a": false,
+          "why": "Colorado had its worst snowpack on record, so very little snow built up in the mountains."
+        },
+        {
+          "s": "The three Colorado glaciers thinned twice as fast as in the previous five years.",
+          "a": true,
+          "why": "Their thinning doubled. If this pace keeps up, the scientist says, they could disappear within the next 20 years."
+        },
+        {
+          "s": "A snowfield that is popular with skiers melted completely in 2026.",
+          "a": true,
+          "why": "Hikers and skiers have shown up there for years, but in September 2026 it melted completely."
+        },
+        {
+          "s": "Glaciers in Switzerland also lost a large amount of ice in 2026.",
+          "a": true,
+          "why": "Swiss glaciers also lost ice. Over five years, their losses add up to almost 20 percent."
+        },
+        {
+          "s": "An earth scientist says the glaciers could grow back in just a few years.",
+          "a": false,
+          "why": "The earth scientist says glaciers could grow back if the world cuts back on carbon pollution, but it could take several hundred years."
+        }
+      ]
+    },
+    {
       "id": "labubu-craze-fades-2026",
       "number": 359,
       "headline": "The Labubu doll craze is starting to fade",
