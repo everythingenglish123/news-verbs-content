@@ -2,6 +2,518 @@
   "updated": "2026-12-30",
   "stories": [
     {
+      "id": "labubu-craze-fades-2026",
+      "number": 359,
+      "headline": "The Labubu doll craze is starting to fade",
+      "badge": "Money",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n359-labubu-craze-fades-2026-flat.webp",
+      "position": "center 35%",
+      "sources": [
+        {
+          "title": "Labubu sales are slumping. Is the craze over? (BBC News)",
+          "url": "https://www.bbc.co.uk/news/articles/cmvg652l927lo"
+        },
+        {
+          "title": "Labubu-maker Pop Mart's shares extend declines as third-quarter sales plunge (CNBC)",
+          "url": "https://www.cnbc.com/2026/10/28/labubu-pop-mart-third-quarter-earnings.html"
+        },
+        {
+          "title": "Pop Mart reports 45 to 50% revenue decline as Labubu sales weaken across major markets (South China Morning Post)",
+          "url": "https://www.scmp.com/business/china-business/article/3372313/pop-mart-reports-45-50-revenue-decline-labubu-sales-weaken-across-major-markets"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "A [[superfan]] in North Carolina {{gave up}} his tech job in 2024 to make videos about Labubu dolls [[full time]]. The dolls are small, [[furry]] monsters with pointed teeth. He has {{shelled out}} more than 50,000 dollars on over 400 of them. His videos once got 10,000 [[views]] quickly. Now he [[struggles]] to reach that number.",
+          "verbs": [
+            {
+              "display": "gave up",
+              "base": "give up",
+              "correct": "To quit a job by choice",
+              "wrong": "To change the hours of a job",
+              "correctFirst": true,
+              "why": "Many people give up a job when they move to a new city. Some people give up a stressful job to travel for a year. A superfan in North Carolina gave up his tech job in 2024 to make Labubu videos full time."
+            },
+            {
+              "display": "shelled out",
+              "base": "shell out",
+              "correct": "To pay a lot of money",
+              "wrong": "To borrow a lot of money",
+              "correctFirst": false,
+              "why": "Parents shell out a lot of money for school clothes every fall. He shells out 200 dollars for each concert ticket. The superfan has shelled out more than 50,000 dollars on over 400 dolls."
+            }
+          ]
+        },
+        {
+          "text": "Pop Mart, a toy company based in Beijing, makes Labubu dolls. The dolls [[launched]] in 2019 and later {{took off}} around the world. Celebrities such as Kim Kardashian {{showed them off}} as [[fashion items]]. Many were sold in [[blind boxes]]. Fans {{lined up}} and {{snapped up}} the boxes, often for 15 dollars or more. Some paid much more for [[rare]] dolls on the [[resale market]].",
+          "verbs": [
+            {
+              "display": "took off",
+              "base": "take off",
+              "correct": "To become popular very fast",
+              "wrong": "To be copied by other companies",
+              "correctFirst": false,
+              "why": "Some songs take off after one famous singer shares them. A small restaurant often takes off after a good review. Labubu dolls took off around the world after they launched in 2019."
+            },
+            {
+              "display": "showed them off",
+              "base": "show off",
+              "correct": "To display something with pride",
+              "wrong": "To sell something at a high price",
+              "correctFirst": true,
+              "why": "Kids show off their new shoes on the first day of school. He shows off his garden to every visitor. Celebrities such as Kim Kardashian showed Labubu dolls off as fashion items."
+            },
+            {
+              "display": "lined up",
+              "base": "line up",
+              "correct": "To form a line and wait",
+              "wrong": "To order things online",
+              "correctFirst": false,
+              "why": "People line up for hours to buy a new phone. Kids line up outside the classroom after lunch. Fans lined up outside stores to buy Labubu blind boxes."
+            },
+            {
+              "display": "snapped up",
+              "base": "snap up",
+              "correct": "To buy something quickly",
+              "wrong": "To trade something with others",
+              "correctFirst": true,
+              "why": "Shoppers snap up cheap TVs on Black Friday. Collectors snap up rare coins at every big sale. Fans snapped up Labubu blind boxes, often for 15 dollars or more."
+            }
+          ]
+        },
+        {
+          "text": "On October 27, 2026, Pop Mart reported a [[sharp drop]] in sales. From July to September, sales fell 45 to 50 percent from a year earlier. In the Americas, they fell 70 to 75 percent. The company's [[shares]] have lost more than half their value since a [[peak]] in 2025. An expert at a China research company says that when Pop Mart {{ramped up}} [[production]], the dolls felt less special. The [[excitement]] about Labubu started to {{wear off}}.",
+          "verbs": [
+            {
+              "display": "ramped up",
+              "base": "ramp up",
+              "correct": "To increase the amount made",
+              "wrong": "To move work to a new country",
+              "correctFirst": false,
+              "why": "Toy factories ramp up production every fall. A bakery ramps up its bread making every December. An expert says that when Pop Mart ramped up production, the dolls felt less special."
+            },
+            {
+              "display": "wear off",
+              "base": "wear off",
+              "correct": "To slowly become weaker",
+              "wrong": "To become hard to control",
+              "correctFirst": true,
+              "why": "The pain from a bee sting wears off after an hour. The fun of a new phone wears off after a few weeks. After Pop Mart made many more dolls, the excitement about Labubu started to wear off."
+            }
+          ]
+        },
+        {
+          "text": "Pop Mart is now {{branching out}} into other characters, such as Twinkle Twinkle. It has also {{set up}} a [[theme park]] in Beijing and plans a Labubu film. The superfan has {{moved on}} to other [[trends]], like Hello Kitty. A [[collector]] in Canada is {{cutting back}} and only buys dolls she will enjoy for years. Other fans are {{holding on to}} their collections. A fan in Liverpool, England, loves her 70 Pop Mart toys as much as ever.",
+          "verbs": [
+            {
+              "display": "branching out",
+              "base": "branch out",
+              "correct": "To start doing new kinds of things",
+              "wrong": "To change the look of old products",
+              "correctFirst": true,
+              "why": "Many small bakeries branch out and sell coffee too. Singers often branch out into acting. Pop Mart is now branching out into other characters, such as Twinkle Twinkle."
+            },
+            {
+              "display": "set up",
+              "base": "set up",
+              "correct": "To build and open something",
+              "wrong": "To buy something from a rival",
+              "correctFirst": false,
+              "why": "Cities set up cooling centers in hot weather. The school sets up a small library for new students. Pop Mart has set up a theme park in Beijing."
+            },
+            {
+              "display": "moved on",
+              "base": "move on",
+              "correct": "To start liking something new",
+              "wrong": "To sell one thing to buy another",
+              "correctFirst": true,
+              "why": "Kids move on to new games every few months. Many readers move on to a new author after one series. The superfan has moved on to other trends, like Hello Kitty."
+            },
+            {
+              "display": "cutting back",
+              "base": "cut back",
+              "correct": "To buy or spend less",
+              "wrong": "To sell old things online",
+              "correctFirst": false,
+              "why": "Families cut back when prices rise. My parents cut back on eating at restaurants in the winter. A collector in Canada is cutting back and only buys dolls she will enjoy for years."
+            },
+            {
+              "display": "holding on to",
+              "base": "hold on to",
+              "correct": "To keep something you own",
+              "wrong": "To add new things to something",
+              "correctFirst": true,
+              "why": "Many people hold on to their old photos for years. She holds on to her first car because she loves it. Other fans are holding on to their Labubu collections."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Give up",
+          "def": "To quit a job by choice",
+          "ipa": "/ɡɪv ʌp/",
+          "ex": [
+            "He gave up his job at the bank to become a teacher.",
+            "She doesn't want to give up her job after the baby comes.",
+            "My uncle gave up a good job to start his own business."
+          ]
+        },
+        {
+          "verb": "Shell out",
+          "def": "To pay a lot of money",
+          "ipa": "/ʃɛl aʊt/",
+          "ex": [
+            "We shelled out 600 dollars to fix the car.",
+            "Fans shell out a lot for front-row seats.",
+            "I don't want to shell out that much for a jacket."
+          ]
+        },
+        {
+          "verb": "Take off",
+          "def": "To become popular very fast",
+          "ipa": "/teɪk ɔf/",
+          "ex": [
+            "Her cooking videos took off last summer.",
+            "Electric bikes really took off in our city.",
+            "The new game took off with teenagers right away."
+          ]
+        },
+        {
+          "verb": "Show off",
+          "def": "To display something with pride",
+          "ipa": "/ʃoʊ ɔf/",
+          "ex": [
+            "She showed off her new ring to her coworkers.",
+            "He likes to show off his car on the weekend.",
+            "The kids showed off their art at the school fair."
+          ]
+        },
+        {
+          "verb": "Line up",
+          "def": "To form a line and wait",
+          "ipa": "/laɪn ʌp/",
+          "ex": [
+            "We lined up early to get good seats.",
+            "Hundreds of people lined up for free ice cream.",
+            "Please line up at the door when the bell rings."
+          ]
+        },
+        {
+          "verb": "Snap up",
+          "def": "To buy something quickly",
+          "ipa": "/snæp ʌp/",
+          "ex": [
+            "The cheap concert tickets were snapped up in minutes.",
+            "Buyers snapped up every house on our street.",
+            "I snapped up two pairs of boots during the sale."
+          ]
+        },
+        {
+          "verb": "Ramp up",
+          "def": "To increase the amount made",
+          "ipa": "/ræmp ʌp/",
+          "ex": [
+            "The company ramped up production of masks in 2020.",
+            "The factory ramps up toy production every fall.",
+            "The bakery ramped up its bread making for the big game."
+          ]
+        },
+        {
+          "verb": "Wear off",
+          "def": "To slowly become weaker",
+          "ipa": "/wɛr ɔf/",
+          "ex": [
+            "The medicine wore off by the evening.",
+            "His fear of the water wore off after a few swim lessons.",
+            "Wait until the coffee wears off before you try to sleep."
+          ]
+        },
+        {
+          "verb": "Branch out",
+          "def": "To start doing new kinds of things",
+          "ipa": "/bræntʃ aʊt/",
+          "ex": [
+            "The pizza place branched out and started selling salads.",
+            "After ten years of rock music, the band branched out.",
+            "Our small shop wants to branch out into online sales."
+          ]
+        },
+        {
+          "verb": "Set up",
+          "def": "To build and open something",
+          "ipa": "/sɛt ʌp/",
+          "ex": [
+            "The town set up a new park by the river.",
+            "They set up a food bank in the church basement.",
+            "The company set up a new office in Texas."
+          ]
+        },
+        {
+          "verb": "Move on",
+          "def": "To start liking something new",
+          "ipa": "/muv ɑn/",
+          "ex": [
+            "My son loved dinosaurs, but he moved on to space.",
+            "Most viewers moved on to a different show.",
+            "She moved on from tennis to golf when she turned 50."
+          ]
+        },
+        {
+          "verb": "Cut back",
+          "def": "To buy or spend less",
+          "ipa": "/kʌt bæk/",
+          "ex": [
+            "We had to cut back after I lost my job.",
+            "He is cutting back on new clothes to save money.",
+            "Many shoppers cut back when gas prices rise."
+          ]
+        },
+        {
+          "verb": "Hold on to",
+          "def": "To keep something you own",
+          "ipa": "/hoʊld ɑn tu/",
+          "ex": [
+            "I held on to my old baseball cards for 30 years.",
+            "Hold on to your receipt in case the shirt doesn't fit.",
+            "My grandmother held on to every letter my grandfather wrote."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "superfan",
+          "def": "A person who loves something much more than most fans do",
+          "ipa": "/ˈsupərˌfæn/",
+          "ex": [
+            "My cousin is a superfan of the Chicago Cubs.",
+            "A superfan waited three days to meet the singer.",
+            "Every superfan in the room knew all the words."
+          ]
+        },
+        {
+          "word": "full time",
+          "def": "For all the normal working hours of a week",
+          "ipa": "/fʊl taɪm/",
+          "ex": [
+            "She works full time at the hospital.",
+            "He now drives a taxi full time.",
+            "It is hard to take care of kids and work full time."
+          ]
+        },
+        {
+          "word": "furry",
+          "def": "Covered with soft, thick hair",
+          "ipa": "/ˈfɜri/",
+          "ex": [
+            "Our furry cat sleeps on my bed.",
+            "She bought a furry hat for the winter.",
+            "The baby loves her furry toy bear."
+          ]
+        },
+        {
+          "word": "views",
+          "def": "The number of times people have watched a video",
+          "ipa": "/vjuz/",
+          "ex": [
+            "My video of the dog got 500 views.",
+            "The cooking show gets millions of views online.",
+            "Funny videos often get more views than serious ones."
+          ]
+        },
+        {
+          "word": "struggles",
+          "def": "Tries hard but finds it difficult to do something",
+          "ipa": "/ˈstrʌɡəlz/",
+          "ex": [
+            "He struggles to sleep at night.",
+            "My grandfather struggles to read small print.",
+            "She struggles to pay rent every month."
+          ]
+        },
+        {
+          "word": "launched",
+          "def": "Was first offered to the public",
+          "ipa": "/lɔntʃt/",
+          "ex": [
+            "The new phone launched in September.",
+            "The website launched with only ten pages.",
+            "Our town's first food festival launched in 2015."
+          ]
+        },
+        {
+          "word": "fashion items",
+          "def": "Things people wear or carry to look stylish",
+          "ipa": "/ˈfæʃən ˈaɪtəmz/",
+          "ex": [
+            "Sunglasses are popular fashion items in summer.",
+            "Her store sells fashion items for teenagers.",
+            "Some bags are fashion items more than useful bags."
+          ]
+        },
+        {
+          "word": "blind boxes",
+          "def": "Closed boxes you buy without knowing which toy is inside",
+          "ipa": "/blaɪnd ˈbɑksɪz/",
+          "ex": [
+            "My daughter spends her allowance on blind boxes.",
+            "Collectors open blind boxes on video for their fans.",
+            "Some stores sell blind boxes near the checkout."
+          ]
+        },
+        {
+          "word": "rare",
+          "def": "Not common, so hard to find or see",
+          "ipa": "/rɛr/",
+          "ex": [
+            "My grandfather collects rare coins.",
+            "Snow is rare in this part of Texas.",
+            "She found a rare book at a yard sale."
+          ]
+        },
+        {
+          "word": "resale market",
+          "def": "A market where people sell things they already bought to new buyers",
+          "ipa": "/ˈriseɪl ˈmɑrkɪt/",
+          "ex": [
+            "Concert tickets often cost more on the resale market.",
+            "There is a big resale market for old sneakers.",
+            "He sells rare video games on the resale market."
+          ]
+        },
+        {
+          "word": "sharp drop",
+          "def": "A big and sudden fall in an amount",
+          "ipa": "/ʃɑrp drɑp/",
+          "ex": [
+            "There was a sharp drop in temperature overnight.",
+            "The store saw a sharp drop in customers after the storm.",
+            "A sharp drop in gas prices helped many drivers."
+          ]
+        },
+        {
+          "word": "shares",
+          "def": "Small equal parts of a company that people can buy",
+          "ipa": "/ʃɛrz/",
+          "ex": [
+            "She bought 100 shares of a car company.",
+            "His shares are worth more than last year.",
+            "Workers at the firm can buy shares at a lower price."
+          ]
+        },
+        {
+          "word": "peak",
+          "def": "The highest point of something",
+          "ipa": "/pik/",
+          "ex": [
+            "Gas prices reached their peak in June.",
+            "Store sales reach their peak in December.",
+            "He was at the peak of his career at 35."
+          ]
+        },
+        {
+          "word": "production",
+          "def": "The work of making things in large numbers",
+          "ipa": "/prəˈdʌkʃən/",
+          "ex": [
+            "Car production stopped during the strike.",
+            "The farm doubled its egg production.",
+            "Production of the new phone starts next month."
+          ]
+        },
+        {
+          "word": "excitement",
+          "def": "A strong happy feeling about something new or fun",
+          "ipa": "/ɪkˈsaɪtmənt/",
+          "ex": [
+            "The children were full of excitement before the trip.",
+            "There was a lot of excitement about the new stadium.",
+            "Her excitement grew in the days before the wedding."
+          ]
+        },
+        {
+          "word": "theme park",
+          "def": "A large park with rides and shows built around one idea",
+          "ipa": "/θim pɑrk/",
+          "ex": [
+            "We spent the whole day at a theme park in Florida.",
+            "The theme park has a huge roller coaster.",
+            "Tickets to the theme park are expensive in summer."
+          ]
+        },
+        {
+          "word": "trends",
+          "def": "New things that many people like or do for a while",
+          "ipa": "/trɛndz/",
+          "ex": [
+            "Teenagers follow fashion trends on social media.",
+            "Some food trends last only one summer.",
+            "My mom never cares about new trends."
+          ]
+        },
+        {
+          "word": "collector",
+          "def": "A person who gathers things of one kind as a hobby",
+          "ipa": "/kəˈlɛktər/",
+          "ex": [
+            "My uncle is a coin collector.",
+            "A collector paid a lot for the old comic book.",
+            "Every collector wants the rare stamps."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "Labubu dolls from the Chinese company Pop Mart were a huge hit, but interest is fading fast. The firm's sales fell by about half from a year earlier, and some fans now buy fewer dolls or none.",
+          "a": true,
+          "why": "Pop Mart reported a sales drop of 45 to 50 percent. The excitement is wearing off, and fans are cutting back or moving on."
+        },
+        {
+          "s": "Pop Mart sold fewer toys because it could not make enough Labubu dolls for all its eager buyers. Shoppers who still want one must now pay strangers very high prices on the resale market.",
+          "a": false,
+          "why": "Close, but Pop Mart actually ramped up production. An expert says the dolls felt less special because there were so many of them."
+        },
+        {
+          "s": "A new Labubu movie opened in theaters across the world and earned record money on its first weekend. Parents say crowds of excited children waited for hours to see the furry monster on screen.",
+          "a": false,
+          "why": "Pop Mart only plans a Labubu film. The news is that its sales fell sharply as the craze started to wear off."
+        }
+      ],
+      "tf": [
+        {
+          "s": "A superfan gave up his tech job to make videos about Labubu dolls.",
+          "a": true,
+          "why": "He gave up his job in North Carolina in 2024 and has spent more than 50,000 dollars on the dolls."
+        },
+        {
+          "s": "The superfan says his Labubu videos get more views than ever.",
+          "a": false,
+          "why": "He says he now struggles to reach 10,000 views. The excitement about Labubu is starting to wear off."
+        },
+        {
+          "s": "Pop Mart reported that its sales grew strongly from July to September.",
+          "a": false,
+          "why": "Sales fell 45 to 50 percent in those three months, as the Labubu craze started to wear off."
+        },
+        {
+          "s": "An expert says the dolls felt less special after Pop Mart ramped up production.",
+          "a": true,
+          "why": "When the company made many more dolls, they were easy to find and no longer felt rare."
+        },
+        {
+          "s": "Pop Mart is branching out into characters other than Labubu.",
+          "a": true,
+          "why": "The company is branching out into characters such as Twinkle Twinkle and has set up a theme park in Beijing."
+        },
+        {
+          "s": "Every Labubu fan has moved on to other toys and trends.",
+          "a": false,
+          "why": "Some fans have moved on, but others are holding on to their collections and still love them."
+        }
+      ]
+    },
+    {
       "id": "eu-plans-hotter-world-2026",
       "number": 358,
       "headline": "EU tells countries to plan for a hotter world",
@@ -1997,6 +2509,10 @@
         {
           "title": "Over 3,000 tarantulas were found stuffed in socks in luggage at Peru airport (Fox News)",
           "url": "https://www.foxnews.com/travel/travelers-busted-airport-over-3000-tarantulas-hidden-away-socks"
+        },
+        {
+          "title": "3,000 Tarantulas Found In Smugglers' Socks (video, Inside Edition)",
+          "url": "https://www.youtube.com/watch?v=qyHKqkgLPjo"
         }
       ],
       "chunks": [
@@ -2467,6 +2983,10 @@
         {
           "title": "US-Cuba strikes latest: Trump launches missile attack on Havana after escalating tensions (The Independent, on Yahoo News)",
           "url": "https://au.news.yahoo.com/us-cuba-strikes-latest-trump-072256677.html"
+        },
+        {
+          "title": "US launches strike against Cuba to 'eliminate its offensive drone and missile program,' Trump says (video, ABC News)",
+          "url": "https://www.youtube.com/watch?v=Esgv86Sn27w"
         }
       ],
       "chunks": [
@@ -3503,10 +4023,6 @@
         {
           "title": "Justiça do Chile liberta 14 atletas franceses acusados de danificar sítio arqueológico do Gigante do Atacama (g1, in Portuguese)",
           "url": "https://g1.globo.com/mundo/noticia/2026/12/02/justica-chile-liberta-14-atletas-franceses-gigante-do-atacama.ghtml"
-        },
-        {
-          "title": "Chile arrests 14 French athletes over geoglyph trespassing • FRANCE 24 English (video, FRANCE 24 English)",
-          "url": "https://www.youtube.com/watch?v=cdGTeeKdTU4"
         }
       ],
       "chunks": [
@@ -4013,6 +4529,10 @@
         {
           "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears (Al Jazeera)",
           "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
+        },
+        {
+          "title": "Dutch court bans Meta glasses sales in Netherlands (video, ABC7)",
+          "url": "https://www.youtube.com/watch?v=ceIJFM2Y6B4"
         }
       ],
       "chunks": [
@@ -5553,6 +6073,10 @@
         {
           "title": "Big banks report low cash during holiday season (CTV News, CP24)",
           "url": "https://www.cp24.com/news/canada/2026/12/24/are-banks-running-out-of-cash-bank-of-canada-says-cash-withdrawals-over-and-above-regular-holiday-demand/"
+        },
+        {
+          "title": "Banks struggle to keep up as Canadians stash cash amid Ottawa's cyberattack warnings (video, Global News)",
+          "url": "https://www.youtube.com/watch?v=oAedN6ZDfX4"
         }
       ],
       "chunks": [
@@ -7077,6 +7601,10 @@
         {
           "title": "Trump's U.S.-China trade truce extended by six months, Bessent says (CNBC)",
           "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+        },
+        {
+          "title": "US-China trade relations: Truce reached in Busan extended for 6 months until July 2027 (video, CNA)",
+          "url": "https://www.youtube.com/watch?v=rfek7qpZ8yw"
         }
       ],
       "chunks": [
@@ -8073,6 +8601,10 @@
         {
           "title": "FDA Approves Galleri as First Multi-Cancer Detection Blood Test (AJMC)",
           "url": "https://www.ajmc.com/view/fda-approves-galleri-as-first-multi-cancer-detection-blood-test"
+        },
+        {
+          "title": "FDA approves prescription blood test that screens for multiple types of cancer (video, NBC News)",
+          "url": "https://www.youtube.com/watch?v=T2yJadHvlJk"
         }
       ],
       "chunks": [
@@ -8603,6 +9135,10 @@
         {
           "title": "IMF approves US$2bn Senegal loan and waives US$882m early repayment (3News)",
           "url": "https://3news.com/news/world/imf-approves-senegal-2bn-loan-waiver"
+        },
+        {
+          "title": "Senegal president welcomes $2 billion IMF bailout loan (video, africanews)",
+          "url": "https://www.youtube.com/watch?v=TPSS8sMtDX0"
         }
       ],
       "chunks": [
@@ -9145,8 +9681,8 @@
           "url": "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html"
         },
         {
-          "title": "Federal regulators shut down Indiana-based bank United Fidelity (video, WCNC)",
-          "url": "https://www.youtube.com/watch?v=LmSZ7PLUZ34"
+          "title": "United Fidelity Bank branches reopen as First Citizens Bank (video, CBS Chicago)",
+          "url": "https://www.youtube.com/watch?v=UVksz3_sJtQ"
         }
       ],
       "chunks": [
@@ -10153,6 +10689,10 @@
         {
           "title": "Clint Eastwood, Oscar-Winning Actor and Director, Dead at 96 (Rolling Stone)",
           "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/clint-eastwood-dead-obituary-1234810421/"
+        },
+        {
+          "title": "Remembering Clint Eastwood l 1930-2026 (video, ABC News)",
+          "url": "https://www.youtube.com/watch?v=zPen2EcrDPU"
         }
       ],
       "chunks": [
@@ -10651,6 +11191,10 @@
         {
           "title": "OpenAI shuts experiment after AI stages wedding, asks to operate forever and create 'daughter' (ABC News, Australia)",
           "url": "https://www.abc.net.au/news/2026-12-22/open-ai-model-builds-virtual-wedding/107526134"
+        },
+        {
+          "title": "OpenAI agents staged a virtual wedding and created a 'daughter' model (video, Reuters)",
+          "url": "https://www.youtube.com/watch?v=cZPaArVqXaA"
         }
       ],
       "chunks": [
@@ -11183,6 +11727,10 @@
         {
           "title": "U.S. Population Growth Slows Due to Historic Decline in Net International Migration (U.S. Census Bureau)",
           "url": "https://www.census.gov/newsroom/press-releases/2026/population-growth-slows.html"
+        },
+        {
+          "title": "U.S. population growth slows to record low as economists warn of possible decline (video, CBS6 Albany)",
+          "url": "https://www.youtube.com/watch?v=UpRyQbb9SPg"
         }
       ],
       "chunks": [
@@ -11695,6 +12243,10 @@
         {
           "title": "Security Council fails to break deadlock over next UN secretary-general (Al Jazeera)",
           "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general"
+        },
+        {
+          "title": "UN Security Council picks Catherine Pollard as interim UN chief (video, TRT World)",
+          "url": "https://www.youtube.com/watch?v=YSwJPjGJATs"
         }
       ],
       "chunks": [
@@ -12213,6 +12765,10 @@
         {
           "title": "EU fines TikTok €1.91 billion over 'addictive design' (Yahoo Finance)",
           "url": "https://finance.yahoo.com/media-advertising/articles/eu-fines-tiktok-1-91-111830904.html"
+        },
+        {
+          "title": "TikTok fined record US$2b by EU over 'addictive design' (video, CNA)",
+          "url": "https://www.youtube.com/watch?v=X7MXMhwlIOg"
         }
       ],
       "chunks": [
@@ -12759,6 +13315,10 @@
         {
           "title": "Duterte defiant after conviction (The Manila Times)",
           "url": "https://www.manilatimes.net/2026/12/19/news/duterte-defiant-after-conviction/2494396"
+        },
+        {
+          "title": "Sara Duterte Removed: Senate Votes 15-4 To Convict Philippine Vice President | WION News (video, WION)",
+          "url": "https://www.youtube.com/watch?v=Zhj9sUkyYxU"
         }
       ],
       "chunks": [
@@ -13775,6 +14335,10 @@
         {
           "title": "Apple will bring AI to devices and Siri in much anticipated OpenAI partnership (NPR)",
           "url": "https://www.npr.org/2024/06/10/nx-s1-4999051/apple-artificial-intelligence-partnership-openai-chatgpt-siri-iphone"
+        },
+        {
+          "title": "OpenAI countersues Apple over future of AI (video, KCENNews)",
+          "url": "https://www.youtube.com/watch?v=A2U0rl6LCIk"
         }
       ],
       "chunks": [
@@ -18467,6 +19031,10 @@
         {
           "title": "「マンジャロ」薬価引き下げに懸念 イーライリリーが声明 (Kobe Shimbun, in Japanese)",
           "url": "https://www.kobe-np.co.jp/news/economy/202608/0020666925.shtml"
+        },
+        {
+          "title": "Why have Korean weight-loss seekers been flocking to a Japanese island? (video, KOREA NOW)",
+          "url": "https://www.youtube.com/watch?v=4TskZFlF9Aw"
         }
       ],
       "chunks": [
@@ -19407,6 +19975,10 @@
         {
           "title": "Five Brain Profiles of Depression Identified (Neuroscience News)",
           "url": "https://neurosciencenews.com/five-brain-profiles-depression-31246/"
+        },
+        {
+          "title": "Scientists Identify Five Different Brain Activity Patterns Linked to Depression (video, Medical Dialogues)",
+          "url": "https://www.youtube.com/watch?v=vMp9VZiPKNE"
         }
       ],
       "chunks": [
