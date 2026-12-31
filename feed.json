@@ -2,6 +2,466 @@
   "updated": "2026-12-31",
   "stories": [
     {
+      "id": "longest-freight-train-2026",
+      "number": 363,
+      "headline": "South Africa runs what may be the longest freight train",
+      "badge": "World",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n363-longest-freight-train-2026-flat.webp",
+      "position": "center 60%",
+      "sources": [
+        {
+          "title": "WATCH | Transnet smashes world record with 7.6km freight train (News24)",
+          "url": "https://www.news24.com/business/economy/watch-transnet-smashes-world-record-with-76km-freight-train-20261020-1031"
+        },
+        {
+          "title": "Transnet Freight Rail claims record for the world's longest train (Railway Gazette International)",
+          "url": "https://www.railwaygazette.com/south-africa/2026/10/21/transnet-freight-rail-claims-record-for-the-worlds-longest-train/"
+        },
+        {
+          "title": "South Africa's public rail operator breaks record for world's longest freight train (BNN Bloomberg)",
+          "url": "https://www.bnnbloomberg.ca/business/company-news/2026/10/22/south-african-operator-regains-longest-train-record-with-hundreds-of-wagons/"
+        },
+        {
+          "title": "South Africa Tests World's Longest 7.6-Km Freight Train | WION (video, WION)",
+          "url": "https://www.youtube.com/watch?v=dfgDsm_l9no"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Transnet, the transport company owned by South Africa's government, says its [[rail division]] has {{pulled off}} a world record. It ran a [[freight train]] that was 7.6 kilometers long, or about 4.7 miles. The train was {{made up}} of 696 empty [[freight cars]]. It {{set out}} from a [[port]] on the country's west coast. It traveled 861 kilometers to the Northern Cape, a [[mining region]].",
+          "verbs": [
+            {
+              "display": "pulled off",
+              "base": "pull off",
+              "correct": "To succeed at something very hard",
+              "wrong": "To ask someone to check a result",
+              "correctFirst": true,
+              "why": "Our small team often pulls off big wins. She pulls off a perfect cake every time. Transnet, the transport company owned by South Africa's government, says its rail division has pulled off a world record."
+            },
+            {
+              "display": "made up",
+              "base": "make up",
+              "correct": "To form one whole thing together",
+              "wrong": "To take the place of many things",
+              "correctFirst": false,
+              "why": "Eleven players make up a soccer team. Students from ten countries make up the class. The record train was made up of 696 empty freight cars."
+            },
+            {
+              "display": "set out",
+              "base": "set out",
+              "correct": "To begin a long trip",
+              "wrong": "To move very slowly",
+              "correctFirst": true,
+              "why": "The hikers set out at sunrise. Many families set out early on a long drive. The record train set out from a port on South Africa's west coast."
+            }
+          ]
+        },
+        {
+          "text": "The trip took two days and ended on October 18, 2026. Trains on this line usually carry [[iron ore]]. Electric and diesel [[locomotives]] were {{spread out}} along the [[whole length]] of the record train. Before the trip, teams used [[computer models]] to {{figure out}} where to put each locomotive. [[Radio signals]] let the locomotives work as one [[unit]].",
+          "verbs": [
+            {
+              "display": "spread out",
+              "base": "spread out",
+              "correct": "To place things with space between them",
+              "wrong": "To put things in order from big to small",
+              "correctFirst": false,
+              "why": "Teachers spread out the desks during tests. Hotel workers spread out the chairs around the pool. Electric and diesel locomotives were spread out along the whole length of the train."
+            },
+            {
+              "display": "figure out",
+              "base": "figure out",
+              "correct": "To find an answer by thinking",
+              "wrong": "To show an answer to other people",
+              "correctFirst": true,
+              "why": "Good players figure out the other team's plan. My dad figures out most problems with his car. Teams used computer models to figure out where to put each locomotive."
+            }
+          ]
+        },
+        {
+          "text": "The trip came after yearly [[repair work]] on the line {{wrapped up}} on October 16. Rail [[experts]] rode on the train to {{look out for}} problems. The company will check whether its computer models {{hold up}} against data from the real trip. Besides the record, the company says it wanted to {{find out}} how to design and run very long trains.",
+          "verbs": [
+            {
+              "display": "wrapped up",
+              "base": "wrap up",
+              "correct": "To finish a job or event",
+              "wrong": "To stop for a short time",
+              "correctFirst": false,
+              "why": "The school year wraps up in early June. Our meeting usually wraps up by noon. The trip came after yearly repair work on the line wrapped up on October 16."
+            },
+            {
+              "display": "look out for",
+              "base": "look out for",
+              "correct": "To watch carefully for problems",
+              "wrong": "To fix problems as they happen",
+              "correctFirst": true,
+              "why": "Lifeguards look out for swimmers in trouble. Good drivers look out for kids near schools. Rail experts rode on the train to look out for problems."
+            },
+            {
+              "display": "hold up",
+              "base": "hold up",
+              "correct": "To stay true when tested",
+              "wrong": "To work faster than before",
+              "correctFirst": false,
+              "why": "A good idea holds up after many tests. His story holds up when the police check it. The company will check whether its computer models hold up against data from the real trip."
+            },
+            {
+              "display": "find out",
+              "base": "find out",
+              "correct": "To learn new facts about something",
+              "wrong": "To choose the best way to do something",
+              "correctFirst": true,
+              "why": "Students find out a lot on school trips. Doctors run tests to find out what is wrong. Besides the record, Transnet says it wanted to find out how to design and run very long trains."
+            }
+          ]
+        },
+        {
+          "text": "The old record, listed by Guinness World Records, the group that keeps official records, belonged to an Australian mining company's train from June 2001. It had 682 cars and was about 7.35 kilometers long. The new train is about 250 meters longer. South Africa held the record in 1989, so the company says it has {{taken back}} the [[title]]. The head of the company's rail division says the real value is the [[knowledge]] its teams gained. He says this will help {{build up}} its [[rail service]].",
+          "verbs": [
+            {
+              "display": "taken back",
+              "base": "take back",
+              "correct": "To win again a title you lost",
+              "wrong": "To keep a title for many years",
+              "correctFirst": false,
+              "why": "Some teams take back the trophy the next year. A strong runner often takes back first place. Transnet says South Africa has taken back the title it held in 1989."
+            },
+            {
+              "display": "build up",
+              "base": "build up",
+              "correct": "To make something stronger",
+              "wrong": "To make something cheaper",
+              "correctFirst": false,
+              "why": "Daily practice builds up your skills. A new coach builds up a weak team over a few seasons. The head of Transnet's rail division says the knowledge will help build up its rail service."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Pull off",
+          "def": "To succeed at something very hard",
+          "ipa": "/pʊl ɔf/",
+          "ex": [
+            "Nobody thought the small school could pull off the big show.",
+            "He pulls off hard magic tricks with no mistakes.",
+            "Can the team pull off a win without its best player?"
+          ]
+        },
+        {
+          "verb": "Make up",
+          "def": "To form one whole thing together",
+          "ipa": "/meɪk ʌp/",
+          "ex": [
+            "The committee is made up of parents and teachers.",
+            "Our band is made up of four old friends.",
+            "The city council is made up of nine members."
+          ]
+        },
+        {
+          "verb": "Set out",
+          "def": "To begin a long trip",
+          "ipa": "/sɛt aʊt/",
+          "ex": [
+            "We set out for the mountains before breakfast.",
+            "The sailors set out across the ocean in May.",
+            "They set out on a road trip from Chicago to Texas."
+          ]
+        },
+        {
+          "verb": "Spread out",
+          "def": "To place things with space between them",
+          "ipa": "/sprɛd aʊt/",
+          "ex": [
+            "The coach spreads out the cones across the field.",
+            "Spread out the chairs so people have more room.",
+            "The stores are spread out across the whole city."
+          ]
+        },
+        {
+          "verb": "Figure out",
+          "def": "To find an answer by thinking",
+          "ipa": "/ˈfɪɡjər aʊt/",
+          "ex": [
+            "I can't figure out how to use this new phone.",
+            "She figured out the math problem in two minutes.",
+            "We need to figure out the best way to get there."
+          ]
+        },
+        {
+          "verb": "Wrap up",
+          "def": "To finish a job or event",
+          "ipa": "/ræp ʌp/",
+          "ex": [
+            "Let's wrap up the meeting and go home.",
+            "The festival wraps up on Sunday night.",
+            "Filming wrapped up a month early."
+          ]
+        },
+        {
+          "verb": "Look out for",
+          "def": "To watch carefully for problems",
+          "ipa": "/lʊk aʊt fɔr/",
+          "ex": [
+            "Look out for ice on the roads this morning.",
+            "Bank workers look out for fake bills.",
+            "Parents look out for signs that a child is sick."
+          ]
+        },
+        {
+          "verb": "Hold up",
+          "def": "To stay true when tested",
+          "ipa": "/hoʊld ʌp/",
+          "ex": [
+            "Her answer holds up when you check the facts.",
+            "The old study does not hold up today.",
+            "Will his excuse hold up in front of the boss?"
+          ]
+        },
+        {
+          "verb": "Find out",
+          "def": "To learn new facts about something",
+          "ipa": "/faɪnd aʊt/",
+          "ex": [
+            "I want to find out more about this college.",
+            "She found out the store closes at nine.",
+            "Call the airline to find out if your flight is on time."
+          ]
+        },
+        {
+          "verb": "Take back",
+          "def": "To win again a title you lost",
+          "ipa": "/teɪk bæk/",
+          "ex": [
+            "The champion wants to take back her crown next season.",
+            "Our city took back the title of best place to live.",
+            "The team took back first place in the final week."
+          ]
+        },
+        {
+          "verb": "Build up",
+          "def": "To make something stronger",
+          "ipa": "/bɪld ʌp/",
+          "ex": [
+            "Exercise builds up your heart and lungs.",
+            "She built up her small business over ten years.",
+            "The city wants to build up its bus service."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "freight train",
+          "def": "A train that carries goods instead of people",
+          "ipa": "/freɪt treɪn/",
+          "ex": [
+            "A long freight train stopped traffic at the crossing.",
+            "We could hear a freight train every night from our house.",
+            "The freight train carried corn and cars across the state."
+          ]
+        },
+        {
+          "word": "freight cars",
+          "def": "The parts of a train that carry goods",
+          "ipa": "/freɪt kɑrz/",
+          "ex": [
+            "Old freight cars sat on the tracks near the station.",
+            "Workers loaded the freight cars with coal.",
+            "The kids counted 80 freight cars as the train went by."
+          ]
+        },
+        {
+          "word": "port",
+          "def": "A town or place by the sea where ships load and unload",
+          "ipa": "/pɔrt/",
+          "ex": [
+            "The ship stopped at a busy port in Florida.",
+            "Many jobs in our town come from the port.",
+            "The port is full of shipping containers."
+          ]
+        },
+        {
+          "word": "mining region",
+          "def": "An area where people take valuable rock or metal from the ground",
+          "ipa": "/ˈmaɪnɪŋ ˈridʒən/",
+          "ex": [
+            "My grandfather worked in a coal mining region.",
+            "The mining region has many small towns.",
+            "Roads in the mining region are full of big trucks."
+          ]
+        },
+        {
+          "word": "iron ore",
+          "def": "Rock that contains iron and is used to make steel",
+          "ipa": "/ˈaɪərn ɔr/",
+          "ex": [
+            "Ships carry iron ore to factories in Asia.",
+            "The price of iron ore is high this spring.",
+            "This hill was once full of iron ore."
+          ]
+        },
+        {
+          "word": "Radio signals",
+          "def": "Messages sent through the air without wires",
+          "ipa": "/ˈreɪdiˌoʊ ˈsɪɡnəlz/",
+          "ex": [
+            "Radio signals are weak in the mountains.",
+            "Pilots use radio signals to talk to the airport.",
+            "Radio signals can travel very far at night."
+          ]
+        },
+        {
+          "word": "locomotives",
+          "def": "The engines that pull or push a train",
+          "ipa": "/ˌloʊkəˈmoʊtɪvz/",
+          "ex": [
+            "The museum has three old steam locomotives.",
+            "Two locomotives pulled the heavy train up the hill.",
+            "New locomotives use less fuel than old ones."
+          ]
+        },
+        {
+          "word": "whole length",
+          "def": "All of something, from one end to the other",
+          "ipa": "/hoʊl lɛŋθ/",
+          "ex": [
+            "We walked the whole length of the beach.",
+            "Lights hang along the whole length of the street.",
+            "She swam the whole length of the pool without stopping."
+          ]
+        },
+        {
+          "word": "computer models",
+          "def": "Computer programs that show how something will probably act",
+          "ipa": "/kəmˈpjutər ˈmɑdəlz/",
+          "ex": [
+            "Weather experts use computer models to predict storms.",
+            "The engineers tested the bridge with computer models.",
+            "Computer models showed that traffic would get worse."
+          ]
+        },
+        {
+          "word": "unit",
+          "def": "A group of things or people that work together as one",
+          "ipa": "/ˈjunɪt/",
+          "ex": [
+            "The nurses work as a close unit.",
+            "The two players moved as one unit on the field.",
+            "The army unit returned home in May."
+          ]
+        },
+        {
+          "word": "repair work",
+          "def": "Work to fix something that is old or broken",
+          "ipa": "/rɪˈpɛr wɝk/",
+          "ex": [
+            "Repair work on the bridge will close the road for a week.",
+            "The school did repair work on the roof in the summer.",
+            "Repair work made the trip to the airport very slow."
+          ]
+        },
+        {
+          "word": "experts",
+          "def": "People with special skill or knowledge in an area",
+          "ipa": "/ˈɛkspərts/",
+          "ex": [
+            "Experts say children need more sleep.",
+            "The museum asked experts to check the old painting.",
+            "Health experts tell people to drink more water."
+          ]
+        },
+        {
+          "word": "title",
+          "def": "The position of being the best or the winner",
+          "ipa": "/ˈtaɪtəl/",
+          "ex": [
+            "She won the national chess title at age 15.",
+            "The team lost its title after one bad season.",
+            "He wants the title of the fastest man in the world."
+          ]
+        },
+        {
+          "word": "rail division",
+          "def": "The part of a company that runs its trains",
+          "ipa": "/reɪl dɪˈvɪʒən/",
+          "ex": [
+            "The rail division hired 200 new drivers.",
+            "The company's rail division moves coal and grain.",
+            "She works in the rail division of a large company."
+          ]
+        },
+        {
+          "word": "knowledge",
+          "def": "What you know or learn from study and experience",
+          "ipa": "/ˈnɑlɪdʒ/",
+          "ex": [
+            "Her knowledge of plants is amazing.",
+            "Travel gives you knowledge about other cultures.",
+            "He used his knowledge of cars to fix the engine."
+          ]
+        },
+        {
+          "word": "rail service",
+          "def": "The trains that a company runs for people or goods",
+          "ipa": "/reɪl ˈsɝvɪs/",
+          "ex": [
+            "The town has good rail service to the city.",
+            "Snow stopped rail service for a whole day.",
+            "The state wants faster rail service between its big cities."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "South Africa's state transport company says an empty train 7.6 kilometers long has set a new world record. It says the test was also a way to learn how to design and run very long trains.",
+          "a": true,
+          "why": "Transnet says it pulled off a record with a 696-car train. It also wanted to find out more about designing and running very long trains."
+        },
+        {
+          "s": "A record train full of iron ore crossed South Africa to show how much the country can ship abroad. Its owners hope the trip will help them sell much more ore to buyers in other countries.",
+          "a": false,
+          "why": "Close, but every car on the train was empty. The company says the test was about a record and learning how to run very long trains."
+        },
+        {
+          "s": "A new fast passenger train in South Africa now links two big cities in under three hours. Officials hope it will reduce traffic on busy highways and attract more visitors to the coast.",
+          "a": false,
+          "why": "This story is about a long, empty freight train. It set out from a port on the west coast and may hold a new world record."
+        }
+      ],
+      "tf": [
+        {
+          "s": "Transnet says it pulled off a world record with a very long freight train.",
+          "a": true,
+          "why": "The company says its 7.6-kilometer train, with 696 freight cars, is the longest freight train ever."
+        },
+        {
+          "s": "The record train was full of iron ore when it set out.",
+          "a": false,
+          "why": "Trains on this line usually carry iron ore, but every car on the record train was empty when it set out."
+        },
+        {
+          "s": "Locomotives were spread out along the whole length of the train.",
+          "a": true,
+          "why": "Electric and diesel locomotives were spread out along the train, and radio signals let them work as one unit."
+        },
+        {
+          "s": "Transnet says the record was its only reason for running the train.",
+          "a": false,
+          "why": "Besides the record, the company says it wanted to find out how to design and run very long trains."
+        },
+        {
+          "s": "The rail chief says the record matters more than what the teams learned.",
+          "a": false,
+          "why": "He says the real value is the knowledge the teams gained, which will help build up the rail service."
+        },
+        {
+          "s": "Transnet says South Africa has taken back a record it once held.",
+          "a": true,
+          "why": "South Africa held the record in 1989, before a train in Australia beat it in 2001. Transnet says it has now taken back the title."
+        }
+      ]
+    },
+    {
       "id": "crows-fast-decisions-2026",
       "number": 362,
       "headline": "Crows make some choices twice as fast as people",
