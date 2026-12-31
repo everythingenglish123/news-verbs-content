@@ -1,6 +1,508 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "stories": [
+    {
+      "id": "spiders-two-stage-sleep-2026",
+      "number": 361,
+      "headline": "Jumping spiders sleep in two stages, a bit like us",
+      "badge": "Science",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n361-spiders-two-stage-sleep-2026-flat.webp",
+      "position": "center 55%",
+      "sources": [
+        {
+          "title": "Do Spiders Dream? Scientists Just Found a Surprising Clue (ScienceDaily, University of Bonn)",
+          "url": "https://www.sciencedaily.com/releases/2026/10/261026225555.htm"
+        },
+        {
+          "title": "Scientists Confirm \"Spiders Do Sleep\" For The First Time (IFLScience)",
+          "url": "https://www.iflscience.com/scientists-confirm-spiders-do-sleep-for-the-first-time-and-it-includes-an-adorable-rem-like-stage-where-they-twitch-and-curl-their-legs-85023"
+        },
+        {
+          "title": "How Deeply Do Spiders Sleep? (Mirage News, University of Bonn release)",
+          "url": "https://www.miragenews.com/how-deeply-do-spiders-sleep-1766730/"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "A small spider from Australia sleeps in two [[separate stages]], a bit like people do. Scientists at the University of Bonn in Germany did the study. It {{came out}} on October 26, 2026, in the science [[journal]] Proceedings of the National Academy of Sciences. The team wanted to {{find out}} if spiders truly sleep. One stage looks a lot like [[rapid eye movement sleep]] in people.",
+          "verbs": [
+            {
+              "display": "came out",
+              "base": "come out",
+              "correct": "To be published for people to read",
+              "wrong": "To be explained in simple words",
+              "correctFirst": true,
+              "why": "The school newspaper comes out every Friday. Her first novel comes out in May. The spider study came out in a science journal on October 26, 2026."
+            },
+            {
+              "display": "find out",
+              "base": "find out",
+              "correct": "To learn a fact by studying",
+              "wrong": "To ask experts for their opinion",
+              "correctFirst": false,
+              "why": "Doctors run tests to find out what is wrong. Students find out a lot about plants in this class. The team wanted to find out if spiders truly sleep."
+            }
+          ]
+        },
+        {
+          "text": "The team studied a [[jumping spider]]. [[Fully grown]], it is about the size of a one-euro coin or a U.S. quarter. It {{hunts down}} other spiders, sometimes by copying the [[vibrations]] of an insect [[stuck]] in a web. The scientists {{set up}} [[infrared cameras]] over small plastic dishes. They recorded the spiders for several days and nights under different light.",
+          "verbs": [
+            {
+              "display": "hunts down",
+              "base": "hunt down",
+              "correct": "To find and catch an animal",
+              "wrong": "To make an animal leave",
+              "correctFirst": true,
+              "why": "Owls hunt down mice at night. A hungry cat hunts down every bird in the yard. This jumping spider hunts down other spiders, sometimes by copying an insect's vibrations."
+            },
+            {
+              "display": "set up",
+              "base": "set up",
+              "correct": "To place equipment where it is needed",
+              "wrong": "To move equipment from side to side",
+              "correctFirst": false,
+              "why": "The band sets up its speakers before every show. My dad sets up the camera for our family photo. The scientists set up infrared cameras over small plastic dishes."
+            }
+          ]
+        },
+        {
+          "text": "At night, each spider rests [[upside down]] on a small [[silk]] bed that the researchers call a \"little [[hammock]].\" Before it {{settles down}}, it cleans all eight legs. It cleans them again after it {{wakes up}}. Once it {{dozes off}}, its body [[droops]] and goes almost [[still]]. Often, it switches into a second, more active stage. Its legs {{curl up}}, its body [[twitches]], and parts of its eyes move.",
+          "verbs": [
+            {
+              "display": "settles down",
+              "base": "settle down",
+              "correct": "To get comfortable and ready to rest",
+              "wrong": "To check a place for any danger",
+              "correctFirst": true,
+              "why": "Our dog settles down on the rug after dinner. The kids settle down with a book before bed. Before each spider settles down for the night, it cleans all eight legs."
+            },
+            {
+              "display": "wakes up",
+              "base": "wake up",
+              "correct": "To stop sleeping",
+              "wrong": "To finish eating",
+              "correctFirst": false,
+              "why": "I wake up at six every morning. The baby wakes up when the phone rings. Each spider cleans its legs again after it wakes up."
+            },
+            {
+              "display": "dozes off",
+              "base": "doze off",
+              "correct": "To start sleeping lightly",
+              "wrong": "To feel safe and warm",
+              "correctFirst": true,
+              "why": "My grandpa dozes off in his chair after lunch. Some people doze off on long bus rides. Once the spider dozes off, its body droops and goes almost still."
+            },
+            {
+              "display": "curl up",
+              "base": "curl up",
+              "correct": "To bend tightly toward the body",
+              "wrong": "To swing slowly from side to side",
+              "correctFirst": false,
+              "why": "A scared hedgehog curls up into a ball. Her toes curl up in the cold water. In the active stage of sleep, the spider's legs curl up and its body twitches."
+            }
+          ]
+        },
+        {
+          "text": "Sound tests helped the team {{tell real sleep apart}} from quiet rest. Finding a sound the spiders noticed {{turned out}} to be hard. Spiders whose sleep was [[disturbed]] later slept more to {{catch up on}} it. The results {{back up}} a 2022 study that found similar movements in sleeping jumping spiders. The team did not measure [[brain activity]], so it cannot say whether spiders dream. Next, the team wants to {{look into}} how [[artificial light]] at night affects them.",
+          "verbs": [
+            {
+              "display": "tell real sleep apart",
+              "base": "tell apart",
+              "correct": "To see the difference between two things",
+              "wrong": "To learn about one thing from another",
+              "correctFirst": true,
+              "why": "Many people cannot tell the twins apart. Bird experts tell the two birds apart by their songs. Sound tests helped the team tell real sleep apart from quiet rest."
+            },
+            {
+              "display": "turned out",
+              "base": "turn out",
+              "correct": "To be found to be true in the end",
+              "wrong": "To be expected by many people",
+              "correctFirst": false,
+              "why": "Sometimes the easy job turns out to be the hardest one. A quiet new neighbor often turns out to be very friendly. Finding a sound the spiders noticed turned out to be hard."
+            },
+            {
+              "display": "catch up on",
+              "base": "catch up on",
+              "correct": "To do something you missed before",
+              "wrong": "To enjoy something for longer",
+              "correctFirst": true,
+              "why": "Many students catch up on homework over the weekend. Nurses catch up on sleep after a night shift. Spiders whose sleep was disturbed later slept more to catch up on it."
+            },
+            {
+              "display": "back up",
+              "base": "back up",
+              "correct": "To show that something is true",
+              "wrong": "To add a new idea to something",
+              "correctFirst": false,
+              "why": "Good writers back up their ideas with facts. Lawyers back up their case with photos. The new results back up a 2022 study of sleeping jumping spiders."
+            },
+            {
+              "display": "look into",
+              "base": "look into",
+              "correct": "To study something carefully",
+              "wrong": "To explain something to others",
+              "correctFirst": true,
+              "why": "The city looks into every complaint about noise. Doctors look into new ways to treat pain. Next, the team wants to look into how artificial light at night affects spiders."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Come out",
+          "def": "To be published for people to read",
+          "ipa": "/kʌm aʊt/",
+          "ex": [
+            "Her new book comes out on Friday.",
+            "When does the next issue of the magazine come out?",
+            "The report came out two days before the meeting."
+          ]
+        },
+        {
+          "verb": "Find out",
+          "def": "To learn a fact by studying",
+          "ipa": "/faɪnd aʊt/",
+          "ex": [
+            "We need to find out how much the tickets cost.",
+            "The students tested the water to find out if it was clean.",
+            "Scientists want to find out why bees are dying."
+          ]
+        },
+        {
+          "verb": "Hunt down",
+          "def": "To find and catch an animal",
+          "ipa": "/hʌnt daʊn/",
+          "ex": [
+            "Wolves hunt down deer in the winter.",
+            "The hawk hunted down a rabbit in the field.",
+            "Some sharks hunt down seals near the shore."
+          ]
+        },
+        {
+          "verb": "Set up",
+          "def": "To place equipment where it is needed",
+          "ipa": "/sɛt ʌp/",
+          "ex": [
+            "Can you help me set up the new printer?",
+            "The workers set up lights on the stage.",
+            "We set up a tent near the lake."
+          ]
+        },
+        {
+          "verb": "Settle down",
+          "def": "To get comfortable and ready to rest",
+          "ipa": "/ˈsɛtəl daʊn/",
+          "ex": [
+            "The birds settle down in the trees at sunset.",
+            "She settled down on the couch with a cup of tea.",
+            "It takes the puppy a while to settle down at night."
+          ]
+        },
+        {
+          "verb": "Wake up",
+          "def": "To stop sleeping",
+          "ipa": "/weɪk ʌp/",
+          "ex": [
+            "What time did you wake up today?",
+            "He woke up feeling much better.",
+            "I often wake up before my alarm."
+          ]
+        },
+        {
+          "verb": "Doze off",
+          "def": "To start sleeping lightly",
+          "ipa": "/doʊz ɔf/",
+          "ex": [
+            "I dozed off during the movie.",
+            "She tried not to doze off in the meeting.",
+            "The warm room made him doze off."
+          ]
+        },
+        {
+          "verb": "Curl up",
+          "def": "To bend tightly toward the body",
+          "ipa": "/kɜrl ʌp/",
+          "ex": [
+            "The frightened bug curled up into a ball.",
+            "The sleeping puppy's paws curl up.",
+            "My toes curl up when the floor is cold."
+          ]
+        },
+        {
+          "verb": "Tell apart",
+          "def": "To see the difference between two things",
+          "ipa": "/tɛl əˈpɑrt/",
+          "ex": [
+            "Can you tell these two coins apart?",
+            "It is hard to tell the fake bag and the real one apart.",
+            "My teacher could never tell my brother and me apart."
+          ]
+        },
+        {
+          "verb": "Turn out",
+          "def": "To be found to be true in the end",
+          "ipa": "/tɜrn aʊt/",
+          "ex": [
+            "The test turned out to be easier than I expected.",
+            "The noise turned out to be the wind.",
+            "It turned out that she was right."
+          ]
+        },
+        {
+          "verb": "Catch up on",
+          "def": "To do something you missed before",
+          "ipa": "/kætʃ ʌp ɑn/",
+          "ex": [
+            "I plan to catch up on sleep this weekend.",
+            "After the trip, he caught up on his email.",
+            "She stayed late to catch up on work."
+          ]
+        },
+        {
+          "verb": "Back up",
+          "def": "To show that something is true",
+          "ipa": "/bæk ʌp/",
+          "ex": [
+            "Can you back up that claim with numbers?",
+            "The photos back up her story.",
+            "New data backed up the doctor's idea."
+          ]
+        },
+        {
+          "verb": "Look into",
+          "def": "To study something carefully",
+          "ipa": "/lʊk ˈɪntu/",
+          "ex": [
+            "The police will look into the accident.",
+            "The school is looking into a later start time.",
+            "My bank promised to look into the problem."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "separate stages",
+          "def": "Different parts of a process that are clearly not the same",
+          "ipa": "/ˈsɛpərɪt ˈsteɪdʒɪz/",
+          "ex": [
+            "Building a house happens in separate stages.",
+            "The contest has three separate stages.",
+            "Learning to swim comes in separate stages for most kids."
+          ]
+        },
+        {
+          "word": "journal",
+          "def": "A serious magazine that prints new research",
+          "ipa": "/ˈdʒɜrnəl/",
+          "ex": [
+            "My professor writes for a medical journal.",
+            "The library keeps old copies of the journal.",
+            "Her paper was printed in a famous journal."
+          ]
+        },
+        {
+          "word": "rapid eye movement sleep",
+          "def": "The part of sleep when the eyes move fast and most dreams happen",
+          "ipa": "/ˈræpɪd aɪ ˈmuvmənt slip/",
+          "ex": [
+            "Babies spend a lot of time in rapid eye movement sleep.",
+            "Most people go into rapid eye movement sleep several times a night.",
+            "The doctor said my brain is very active during rapid eye movement sleep."
+          ]
+        },
+        {
+          "word": "jumping spider",
+          "def": "A kind of spider that jumps on its food instead of using a web to catch it",
+          "ipa": "/ˈdʒʌmpɪŋ ˈspaɪdər/",
+          "ex": [
+            "A jumping spider sat on the edge of my window.",
+            "The jumping spider has very large front eyes.",
+            "My son found a jumping spider in the garden."
+          ]
+        },
+        {
+          "word": "Fully grown",
+          "def": "Having reached adult size",
+          "ipa": "/ˈfʊli ɡroʊn/",
+          "ex": [
+            "Fully grown, the puppy will weigh about 30 pounds.",
+            "The tree is not fully grown yet.",
+            "A fully grown horse eats a lot of hay."
+          ]
+        },
+        {
+          "word": "vibrations",
+          "def": "Small, fast shaking movements",
+          "ipa": "/vaɪˈbreɪʃənz/",
+          "ex": [
+            "I felt the vibrations of the train under my feet.",
+            "The phone sends small vibrations when a text arrives.",
+            "Loud music sends vibrations through the walls."
+          ]
+        },
+        {
+          "word": "stuck",
+          "def": "Unable to move or escape",
+          "ipa": "/stʌk/",
+          "ex": [
+            "My car was stuck in the snow for an hour.",
+            "The cat got stuck under the fence.",
+            "This drawer is stuck and will not open."
+          ]
+        },
+        {
+          "word": "infrared cameras",
+          "def": "Cameras that can film or take pictures in the dark",
+          "ipa": "/ˌɪnfrəˈrɛd ˈkæmərəz/",
+          "ex": [
+            "Firefighters use infrared cameras to find people in smoke.",
+            "The zoo uses infrared cameras to watch the owls at night.",
+            "Some home security systems have infrared cameras."
+          ]
+        },
+        {
+          "word": "upside down",
+          "def": "With the top part at the bottom",
+          "ipa": "/ˈʌpˌsaɪd daʊn/",
+          "ex": [
+            "The picture on the wall is upside down.",
+            "Bats sleep upside down.",
+            "He turned the box upside down to empty it."
+          ]
+        },
+        {
+          "word": "silk",
+          "def": "A thin, strong thread made by spiders or some insects",
+          "ipa": "/sɪlk/",
+          "ex": [
+            "Spider silk is stronger than it looks.",
+            "The web was made of fine silk.",
+            "A tiny spider hung from a line of silk."
+          ]
+        },
+        {
+          "word": "hammock",
+          "def": "A bed made of cloth or net that hangs between two points",
+          "ipa": "/ˈhæmək/",
+          "ex": [
+            "My grandfather naps in a hammock in the yard.",
+            "We tied the hammock between two trees.",
+            "She read a book in the hammock all afternoon."
+          ]
+        },
+        {
+          "word": "droops",
+          "def": "Hangs down because it is tired or weak",
+          "ipa": "/drups/",
+          "ex": [
+            "The flower droops when it needs water.",
+            "His head droops when he is very tired.",
+            "The flag droops when there is no wind."
+          ]
+        },
+        {
+          "word": "still",
+          "def": "Not moving at all",
+          "ipa": "/stɪl/",
+          "ex": [
+            "Please stand still for the photo.",
+            "The lake was calm and still.",
+            "The deer stayed still when it saw us."
+          ]
+        },
+        {
+          "word": "twitches",
+          "def": "Makes a small, sudden movement without meaning to",
+          "ipa": "/ˈtwɪtʃɪz/",
+          "ex": [
+            "My eye twitches when I drink too much coffee.",
+            "The dog's nose twitches when it smells food.",
+            "Her leg twitches when she is nervous."
+          ]
+        },
+        {
+          "word": "disturbed",
+          "def": "Interrupted, so someone could not rest in peace",
+          "ipa": "/dɪˈstɜrbd/",
+          "ex": [
+            "The noise from the street disturbed her sleep.",
+            "A phone call disturbed my nap.",
+            "His sleep was disturbed by the storm."
+          ]
+        },
+        {
+          "word": "brain activity",
+          "def": "The work the brain does, which doctors can measure",
+          "ipa": "/breɪn ækˈtɪvəti/",
+          "ex": [
+            "Doctors checked his brain activity after the accident.",
+            "Brain activity changes when we sleep.",
+            "Music can increase brain activity in older adults."
+          ]
+        },
+        {
+          "word": "artificial light",
+          "def": "Light made by lamps and other machines, not by the sun",
+          "ipa": "/ˌɑrtəˈfɪʃəl laɪt/",
+          "ex": [
+            "Plants in the office grow under artificial light.",
+            "Too much artificial light at night can hurt sleep.",
+            "The store uses bright artificial light all day."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "German scientists filmed Australian jumping spiders at night and found that they truly sleep in two stages. One stage brings twitching legs and moving eyes, much like human dream sleep.",
+          "a": true,
+          "why": "The team found out that the spiders really sleep. Throughout the night they switch into an active stage where their legs curl up and their eyes move."
+        },
+        {
+          "s": "A research team has proved that jumping spiders dream every night the way people do. Brain tests showed the spiders' minds were very busy during a short, active part of their rest.",
+          "a": false,
+          "why": "Close, but the team did not measure brain activity. It found two stages of sleep and cannot say whether spiders dream."
+        },
+        {
+          "s": "A new report says spiders in big cities build much larger webs than spiders in the countryside. Experts think bright street lamps bring more insects, so the webs catch extra food.",
+          "a": false,
+          "why": "This story is about spider sleep. Scientists set up cameras and found that jumping spiders sleep in two separate stages."
+        }
+      ],
+      "tf": [
+        {
+          "s": "The team found out that the spiders really do sleep.",
+          "a": true,
+          "why": "The scientists say the spiders truly sleep and do not simply rest. Their sleep has two separate stages."
+        },
+        {
+          "s": "The spiders sleep in only one stage, unlike people.",
+          "a": false,
+          "why": "The study that came out in October 2026 found two stages. One of them looks a lot like rapid eye movement sleep in people."
+        },
+        {
+          "s": "In the active stage, the spiders' legs curl up and their bodies twitch.",
+          "a": true,
+          "why": "Many times during the night, their legs curl up, their bodies twitch and parts of their eyes move."
+        },
+        {
+          "s": "Spiders whose sleep was disturbed slept less afterward.",
+          "a": false,
+          "why": "They slept more later to catch up on the sleep they lost."
+        },
+        {
+          "s": "The team measured brain activity and showed that spiders dream.",
+          "a": false,
+          "why": "The team only filmed behavior with the cameras it set up. It did not measure brain activity, so it cannot say whether spiders dream."
+        },
+        {
+          "s": "The new results back up an earlier study of jumping spiders.",
+          "a": true,
+          "why": "A 2022 study found similar movements in sleeping jumping spiders, and the new results support it."
+        }
+      ]
+    },
     {
       "id": "colorado-glaciers-thinning-2026",
       "number": 360,
