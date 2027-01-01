@@ -1,6 +1,452 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "stories": [
+    {
+      "id": "gen-z-neckties-2026",
+      "number": 364,
+      "headline": "Young people are bringing back the necktie",
+      "badge": "Culture",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n364-gen-z-neckties-2026-flat.webp",
+      "position": "center 45%",
+      "sources": [
+        {
+          "title": "Ties are back in fashion, thanks to gen Z - should we all be smartening up? (The Guardian)",
+          "url": "https://www.theguardian.com/fashion/2026/oct/07/ties-fashion-gen-z"
+        },
+        {
+          "title": "Ties back in fashion as men smarten up post-pandemic (AOL)",
+          "url": "https://aol.com/articles/tie-back-fashion-men-rediscover-130254000.html"
+        },
+        {
+          "title": "Gen Z, Millennials, Gen X & Boomers have completely different ideas of what counts as dressing professionally (Yahoo)",
+          "url": "https://yahoo.com/lifestyle/articles/gen-z-millennials-gen-x-145419727.html"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "For years, fashion experts said the necktie would soon {{die out}}. Offices had {{phased out}} suits, and many people worked from home. Now young people are {{bringing back}} the tie. A British [[retailer]] of suits and shirts said its tie sales rose about 200 percent in summer 2026. On October 7, 2026, the British newspaper The Guardian called the trend a [[generational backlash]].",
+          "verbs": [
+            {
+              "display": "die out",
+              "base": "die out",
+              "correct": "To stop existing completely",
+              "wrong": "To become cheaper to buy",
+              "correctFirst": true,
+              "why": "Many old customs die out over time. Some languages die out when children stop speaking them. For years, fashion experts said the necktie would soon die out."
+            },
+            {
+              "display": "phased out",
+              "base": "phase out",
+              "correct": "To slowly stop using something",
+              "wrong": "To make a rule about something",
+              "correctFirst": false,
+              "why": "Many schools phase out paper textbooks slowly. Stores phase out plastic bags over a few years. Offices had phased out suits, and many people worked from home."
+            },
+            {
+              "display": "bringing back",
+              "base": "bring back",
+              "correct": "To make something popular again",
+              "wrong": "To wear something in a new way",
+              "correctFirst": true,
+              "why": "Bands often bring back the sound of the 1980s. Many towns bring back old summer fairs. Now young people are bringing back the tie."
+            }
+          ]
+        },
+        {
+          "text": "During the [[pandemic]], the same retailer had to {{shut down}} all 66 of its stores. Now it is opening stores again. Its [[managing director]] said men want dressier clothes for work and weddings. Yet in September 2026, the House of Lords, the upper part of Britain's parliament, {{did away with}} its rule that men must wear a tie in its [[chamber]].",
+          "verbs": [
+            {
+              "display": "shut down",
+              "base": "shut down",
+              "correct": "To close a business completely",
+              "wrong": "To make a store smaller",
+              "correctFirst": false,
+              "why": "Many small stores shut down when rents go up. Old bakeries often shut down after decades of business. During the pandemic, the same retailer had to shut down all 66 of its stores."
+            },
+            {
+              "display": "did away with",
+              "base": "do away with",
+              "correct": "To end a rule or custom",
+              "wrong": "To vote on a rule again",
+              "correctFirst": true,
+              "why": "Many schools do away with old rules about hair. Some cities do away with parking fees on Sundays. Yet in September 2026, the House of Lords, the upper part of Britain's parliament, did away with its rule that men must wear a tie in its chamber."
+            }
+          ]
+        },
+        {
+          "text": "The Guardian said the relaxed [[open-collar]] look now belongs to [[well-off]], [[middle-aged]] men. Young people do not want to dress like the boss, so they {{dress up}}. Another newspaper said young workers are {{pushing back against}} casual office clothes. In a survey of more than 1,000 British workers by the job website Indeed, 42 percent of those aged 18 to 24 said they wear [[business attire]] in front of [[clients]]. Only 15 percent of workers over 35 do.",
+          "verbs": [
+            {
+              "display": "dress up",
+              "base": "dress up",
+              "correct": "To wear nicer clothes than usual",
+              "wrong": "To wear the same clothes every day",
+              "correctFirst": false,
+              "why": "Many families dress up for birthday dinners. Most guests dress up for a wedding. Young people do not want to dress like the boss, so they dress up."
+            },
+            {
+              "display": "pushing back against",
+              "base": "push back against",
+              "correct": "To resist or oppose something",
+              "wrong": "To spend less on something",
+              "correctFirst": true,
+              "why": "Parents often push back against new school hours. Workers push back against plans to cut their pay. Another newspaper said young workers are pushing back against casual office clothes."
+            }
+          ]
+        },
+        {
+          "text": "A Yahoo article on October 10, 2026, said people [[adopt]] the [[dress code]] they see when they {{start out}} at work. Then they [[judge]] others by it. Many people in Gen X, now in their mid-40s to early 60s, still {{hold on to}} [[khakis]] and [[collared shirts]]. That look spread after the pants brand Dockers {{sent out}} a guide to casual office clothes to about 25,000 managers in 1992. Many young workers started their careers at home, so they never had the chance to {{pick up}} office rules by watching others.",
+          "verbs": [
+            {
+              "display": "start out",
+              "base": "start out",
+              "correct": "To begin a career or job",
+              "wrong": "To get a more important job",
+              "correctFirst": false,
+              "why": "Many restaurant owners start out as waiters. Some teachers start out in sales. A Yahoo article on October 10, 2026, said people adopt the dress code they see when they start out at work."
+            },
+            {
+              "display": "hold on to",
+              "base": "hold on to",
+              "correct": "To keep something old",
+              "wrong": "To laugh at something old",
+              "correctFirst": true,
+              "why": "Many older people hold on to their old habits. Some drivers hold on to their first car for twenty years. Many people in Gen X, now in their mid-40s to early 60s, still hold on to khakis and collared shirts."
+            },
+            {
+              "display": "sent out",
+              "base": "send out",
+              "correct": "To mail something to many people",
+              "wrong": "To sell something to many people",
+              "correctFirst": false,
+              "why": "Schools send out letters to parents every month. Most couples send out wedding invitations months before the big day. That look spread after the pants brand Dockers sent out a guide to casual office clothes to about 25,000 managers in 1992."
+            },
+            {
+              "display": "pick up",
+              "base": "pick up",
+              "correct": "To learn something without lessons",
+              "wrong": "To follow something without thinking",
+              "correctFirst": true,
+              "why": "Kids pick up new words very quickly. Many travelers pick up some Spanish during a long stay in Mexico. Many young workers started their careers at home, so they never had the chance to pick up office rules by watching others."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Die out",
+          "def": "To stop existing completely",
+          "ipa": "/daɪ aʊt/",
+          "ex": [
+            "Small family farms are dying out in many places.",
+            "Some old wedding customs have died out.",
+            "Without clean water, the fish in the lake may die out."
+          ]
+        },
+        {
+          "verb": "Phase out",
+          "def": "To slowly stop using something",
+          "ipa": "/feɪz aʊt/",
+          "ex": [
+            "Many banks are phasing out paper checks.",
+            "The company phased out its old uniforms.",
+            "The city is phasing out gas buses."
+          ]
+        },
+        {
+          "verb": "Bring back",
+          "def": "To make something popular again",
+          "ipa": "/brɪŋ bæk/",
+          "ex": [
+            "Designers are bringing back wide pants.",
+            "The radio station brought back a popular old show.",
+            "Some stores are bringing back vinyl records."
+          ]
+        },
+        {
+          "verb": "Shut down",
+          "def": "To close a business completely",
+          "ipa": "/ʃʌt daʊn/",
+          "ex": [
+            "The factory shut down and 200 people lost their jobs.",
+            "Our favorite pizza place shut down last spring.",
+            "The company will shut down two of its offices."
+          ]
+        },
+        {
+          "verb": "Do away with",
+          "def": "To end a rule or custom",
+          "ipa": "/du əˈweɪ wɪð/",
+          "ex": [
+            "The airline did away with free meals on short flights.",
+            "Many companies have done away with paper pay stubs.",
+            "The team did away with its old rule about cell phones."
+          ]
+        },
+        {
+          "verb": "Dress up",
+          "def": "To wear nicer clothes than usual",
+          "ipa": "/drɛs ʌp/",
+          "ex": [
+            "Do I need to dress up for the job interview?",
+            "People dress up when they go to the opera.",
+            "She likes to dress up on Fridays, even though her office is casual."
+          ]
+        },
+        {
+          "verb": "Push back against",
+          "def": "To resist or oppose something",
+          "ipa": "/pʊʃ bæk əˈɡɛnst/",
+          "ex": [
+            "Students pushed back against the new homework rules.",
+            "Many drivers are pushing back against higher parking fees.",
+            "The nurses pushed back against longer shifts."
+          ]
+        },
+        {
+          "verb": "Start out",
+          "def": "To begin a career or job",
+          "ipa": "/stɑrt aʊt/",
+          "ex": [
+            "Most lawyers start out with long hours and low pay.",
+            "He started out as a cook in a small cafe.",
+            "When I started out, I didn't know anyone in the industry."
+          ]
+        },
+        {
+          "verb": "Hold on to",
+          "def": "To keep something old",
+          "ipa": "/hoʊld ɑn tu/",
+          "ex": [
+            "My mom holds on to every birthday card she gets.",
+            "He held on to his old phone because it still worked.",
+            "Some towns hold on to their traditions for centuries."
+          ]
+        },
+        {
+          "verb": "Send out",
+          "def": "To mail something to many people",
+          "ipa": "/sɛnd aʊt/",
+          "ex": [
+            "The bank sent out new cards to all its customers.",
+            "The company sends out a newsletter every month.",
+            "We need to send out the party invitations today."
+          ]
+        },
+        {
+          "verb": "Pick up",
+          "def": "To learn something without lessons",
+          "ipa": "/pɪk ʌp/",
+          "ex": [
+            "She picked up some Italian while working in a restaurant.",
+            "Children pick up bad habits from older kids.",
+            "I picked up a few cooking tricks from my roommate."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "retailer",
+          "def": "A business that sells goods to the public",
+          "ipa": "/ˈriˌteɪlər/",
+          "ex": [
+            "The retailer opened a new store at the mall.",
+            "An online retailer often offers free shipping.",
+            "Our town's biggest retailer sells furniture."
+          ]
+        },
+        {
+          "word": "generational backlash",
+          "def": "A strong reaction by younger people against the ways of older people",
+          "ipa": "/ˌdʒɛnəˈreɪʃənəl ˈbækˌlæʃ/",
+          "ex": [
+            "The new music style started as a generational backlash.",
+            "Some experts see the trend as a generational backlash.",
+            "Every generational backlash starts with young people wanting to be different."
+          ]
+        },
+        {
+          "word": "pandemic",
+          "def": "A disease that spreads to many countries at the same time",
+          "ipa": "/pænˈdɛmɪk/",
+          "ex": [
+            "Many schools closed during the pandemic.",
+            "She started baking bread during the pandemic.",
+            "The pandemic changed how many people shop."
+          ]
+        },
+        {
+          "word": "managing director",
+          "def": "The person who runs a company day to day",
+          "ipa": "/ˈmænədʒɪŋ dəˈrɛktər/",
+          "ex": [
+            "The managing director spoke to all the staff on Monday.",
+            "She became managing director at age 40.",
+            "The managing director signed the new contract."
+          ]
+        },
+        {
+          "word": "chamber",
+          "def": "A large room where lawmakers meet",
+          "ipa": "/ˈtʃeɪmbər/",
+          "ex": [
+            "The senators returned to the chamber to vote.",
+            "Visitors may watch from above the chamber.",
+            "The chamber was full for the important debate."
+          ]
+        },
+        {
+          "word": "open-collar",
+          "def": "Worn with the top of the shirt open and no tie",
+          "ipa": "/ˈoʊpən ˈkɑlər/",
+          "ex": [
+            "He wore an open-collar shirt to the meeting.",
+            "The open-collar look is common in tech offices.",
+            "Many leaders now prefer open-collar shirts in summer."
+          ]
+        },
+        {
+          "word": "well-off",
+          "def": "Having plenty of money",
+          "ipa": "/ˈwɛl ˈɔf/",
+          "ex": [
+            "They live in a well-off part of the city.",
+            "Her family was well-off, but she still worked after school.",
+            "Well-off buyers often pay extra for quality."
+          ]
+        },
+        {
+          "word": "middle-aged",
+          "def": "Between about 45 and 65 years old",
+          "ipa": "/ˈmɪdəl ˈeɪdʒd/",
+          "ex": [
+            "A middle-aged man helped me carry my bags.",
+            "Many middle-aged people start running for their health.",
+            "The show is popular with middle-aged viewers."
+          ]
+        },
+        {
+          "word": "business attire",
+          "def": "Formal clothes for work, like suits and ties",
+          "ipa": "/ˈbɪznəs əˈtaɪər/",
+          "ex": [
+            "The invitation says business attire is required.",
+            "He keeps business attire in his car for surprise meetings.",
+            "Most banks expect business attire at the front desk."
+          ]
+        },
+        {
+          "word": "clients",
+          "def": "People who pay a company for a service",
+          "ipa": "/ˈklaɪənts/",
+          "ex": [
+            "The lawyer met two new clients today.",
+            "Our clients expect fast answers to their emails.",
+            "She has clients in three different states."
+          ]
+        },
+        {
+          "word": "adopt",
+          "def": "To start using a new way or idea",
+          "ipa": "/əˈdɑpt/",
+          "ex": [
+            "The school will adopt a new reading program.",
+            "Many families adopt healthier habits after a doctor's visit.",
+            "Our office decided to adopt a four-day week."
+          ]
+        },
+        {
+          "word": "dress code",
+          "def": "Rules about what people must wear in a place",
+          "ipa": "/drɛs koʊd/",
+          "ex": [
+            "The club has a strict dress code.",
+            "Our school's dress code bans hats in class.",
+            "Check the dress code before you go to the wedding."
+          ]
+        },
+        {
+          "word": "judge",
+          "def": "To form an opinion about someone or something",
+          "ipa": "/dʒʌdʒ/",
+          "ex": [
+            "Don't judge people by their clothes.",
+            "It is hard to judge a person after one meeting.",
+            "My friends never judge me when I make mistakes."
+          ]
+        },
+        {
+          "word": "khakis",
+          "def": "Light brown cotton pants",
+          "ipa": "/ˈkækiz/",
+          "ex": [
+            "He wore khakis and a blue shirt to the office.",
+            "These khakis are good for warm weather.",
+            "My brother owns five pairs of khakis."
+          ]
+        },
+        {
+          "word": "collared shirts",
+          "def": "Shirts with a folded band of cloth around the neck",
+          "ipa": "/ˈkɑlərd ʃɜrts/",
+          "ex": [
+            "Our golf club requires collared shirts.",
+            "He packed three collared shirts for the trip.",
+            "Waiters there wear black collared shirts."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "Ties are popular again with young people, and one British chain saw its tie sales jump in summer 2026. Many young workers choose formal clothes so they will not look like their relaxed bosses.",
+          "a": true,
+          "why": "Young people are bringing back the tie, and one retailer's tie sales rose about 200 percent. Many dress up because they do not want to look like the boss."
+        },
+        {
+          "s": "Young employees are wearing neckties again because offices now require formal suits at work. A clothing company says its sales grew quickly after strict new dress codes started in 2026.",
+          "a": false,
+          "why": "Close, but no new rules force young people to dress up. They choose to, and the House of Lords even did away with its tie rule."
+        },
+        {
+          "s": "A large survey finds that most workers under 25 now prefer sneakers and hoodies in the office. Several big companies plan to make their dress rules even more relaxed over the next two years.",
+          "a": false,
+          "why": "Young people are bringing back the tie. A survey found 42 percent of workers aged 18 to 24 wear business attire with clients."
+        }
+      ],
+      "tf": [
+        {
+          "s": "A men's clothing retailer says men want dressier clothes again for work.",
+          "a": true,
+          "why": "Its managing director said men want dressier clothes for work and weddings. Now young people are bringing back the tie."
+        },
+        {
+          "s": "For years, fashion experts said the necktie would become more popular.",
+          "a": false,
+          "why": "For years, fashion experts said the necktie would soon die out."
+        },
+        {
+          "s": "Many young people dress up so they will not look like the boss.",
+          "a": true,
+          "why": "The relaxed, open-collar look belongs to well-off, middle-aged men, so young people dress up instead."
+        },
+        {
+          "s": "Many people in Gen X still hold on to suits and ties.",
+          "a": false,
+          "why": "They still hold on to khakis and collared shirts, the casual office look that spread after Dockers sent out its guide in 1992."
+        },
+        {
+          "s": "Young workers are pushing back against suits by dressing more casually.",
+          "a": false,
+          "why": "Young workers are pushing back against casual office clothes, not against suits."
+        },
+        {
+          "s": "Many young people never had the chance to pick up office rules by watching others.",
+          "a": true,
+          "why": "Many young workers started their careers at home, so they could not learn office rules from others."
+        }
+      ]
+    },
     {
       "id": "longest-freight-train-2026",
       "number": 363,
