@@ -2,6 +2,530 @@
   "updated": "2027-01-01",
   "stories": [
     {
+      "id": "digital-media-youth-review-2026",
+      "number": 365,
+      "headline": "Review links screen use to youth health problems",
+      "badge": "Health",
+      "meta": "",
+      "image": "https://pub-fac2339b221540219db448914fa48d93.r2.dev/images/n365-digital-media-youth-review-2026-flat.webp",
+      "position": "center 45%",
+      "sources": [
+        {
+          "title": "The Lancet: Scale of young people's digital media use and emerging evidence of harm justify action now, experts argue (BrightSurf)",
+          "url": "https://www.brightsurf.com/news/LDE2GMK8/the-lancet-scale-of-young-peoples-digital-media-use-and-emerging-evidence-of-harm-justify-action-now-experts-argue.html"
+        },
+        {
+          "title": "Screen time limits not enough to tackle problematic social media use: experts (Narcity)",
+          "url": "https://www.narcity.com/digital-harms-are-public-health-issue-experts"
+        },
+        {
+          "title": "The Lancet: Scale Of Young People's Digital Media Use And Emerging Evidence Of Harm Justify Action Now, Argue Experts (ETV Bharat)",
+          "url": "https://www.etvbharat.com/en/lifestyle/lancet-series-on-young-mental-health-harm-by-digital-media-enn26100502802"
+        }
+      ],
+      "chunks": [
+        {
+          "text": "A large review of research on young people and digital media {{came out}} in The Lancet, a leading [[medical journal]], on October 4, 2026. It {{looked into}} 121 earlier reviews, which {{drew on}} about 2,790 studies of about nine million people under 25. Problem use of screens was [[linked]] to poorer [[mental health]], [[sleep problems]] and less [[physical activity]]. Problem use means [[addiction-like]] patterns, not only time on screens.",
+          "verbs": [
+            {
+              "display": "came out",
+              "base": "come out",
+              "correct": "To be published for people to read",
+              "wrong": "To be criticized by other experts",
+              "correctFirst": true,
+              "why": "A new issue of the magazine comes out every month. The new phone guide comes out every January. A large review of research on young people and digital media came out in The Lancet, a leading medical journal, on October 4, 2026."
+            },
+            {
+              "display": "looked into",
+              "base": "look into",
+              "correct": "To study something carefully",
+              "wrong": "To reject as not good enough",
+              "correctFirst": false,
+              "why": "The landlord looks into every noise complaint. Schools look into why students are late. It looked into 121 earlier reviews, which drew on about 2,790 studies of about nine million people under 25."
+            },
+            {
+              "display": "drew on",
+              "base": "draw on",
+              "correct": "To use something as a source",
+              "wrong": "To disagree with something",
+              "correctFirst": true,
+              "why": "Good teachers draw on their own travels for lessons. His speeches draw on years of work as a nurse. It looked into 121 earlier reviews, which drew on about 2,790 studies of about nine million people under 25."
+            }
+          ]
+        },
+        {
+          "text": "The authors {{spell out}} that these results show [[associations]], not [[proven causes]]. They say the links are [[modest]] in size, and the [[evidence]] has low [[certainty]] and cannot show [[cause and effect]]. Some good news {{stood out}} too. [[Moderate]] use of digital media was linked to higher [[well-being]]. Active video gaming was linked to better well-being and healthier [[lifestyles]].",
+          "verbs": [
+            {
+              "display": "spell out",
+              "base": "spell out",
+              "correct": "To say something very clearly",
+              "wrong": "To doubt that something is true",
+              "correctFirst": false,
+              "why": "The coach spells out the rules before every game. My boss spells out what she needs each Monday. The authors spell out that these results show associations, not proven causes."
+            },
+            {
+              "display": "stood out",
+              "base": "stand out",
+              "correct": "To be easy to notice",
+              "wrong": "To be hard to explain",
+              "correctFirst": true,
+              "why": "A red coat stands out in a crowd. One strong answer often stands out from the others. Some good news stood out too."
+            }
+          ]
+        },
+        {
+          "text": "The team {{came up with}} a [[rough estimate]] for the world. More than two hours of screen time a day could be linked to about 2.8 million years of healthy life lost to [[depression]] each year. This counts time spent sick or disabled. The authors warn that these numbers are only rough examples. They add that many apps {{build in}} features such as [[infinite scroll]] and videos that play on their own. These [[features]] are designed to [[hold attention]] and collect data.",
+          "verbs": [
+            {
+              "display": "came up with",
+              "base": "come up with",
+              "correct": "To produce a number after some work",
+              "wrong": "To ask other experts for a number",
+              "correctFirst": true,
+              "why": "A family comes up with a budget every January. A mechanic comes up with a price for the repair. The team came up with a rough estimate for the world."
+            },
+            {
+              "display": "build in",
+              "base": "build in",
+              "correct": "To include something as part of a design",
+              "wrong": "To charge extra money for something good",
+              "correctFirst": false,
+              "why": "Carmakers now build in a backup camera on most models. Architects often build in extra storage space. They add that many apps build in features such as infinite scroll and videos that play on their own."
+            }
+          ]
+        },
+        {
+          "text": "Because so many young people {{log on}} daily, the authors want action now. Jay Shaw, an author from the University of Toronto in Canada, says it is not enough for parents to make children {{cut back on}} screen time. The authors {{push for}} action by app companies, governments and groups of countries. Companies should check products for harm before they {{roll them out}}. They also want companies to {{hand over}} their data to [[outside researchers]] to study how the products affect users.",
+          "verbs": [
+            {
+              "display": "log on",
+              "base": "log on",
+              "correct": "To connect to a website or app",
+              "wrong": "To share photos with friends",
+              "correctFirst": true,
+              "why": "I log on to my bank's website once a week. Thousands of students log on for online classes every day. Because so many young people log on daily, the authors want action now."
+            },
+            {
+              "display": "cut back on",
+              "base": "cut back on",
+              "correct": "To use less of something",
+              "wrong": "To feel bad about something",
+              "correctFirst": false,
+              "why": "Many people cut back on sugar after the holidays. Families cut back on driving when gas prices rise. Jay Shaw, an author from the University of Toronto in Canada, says it is not enough for parents to make children cut back on screen time."
+            },
+            {
+              "display": "push for",
+              "base": "push for",
+              "correct": "To demand something strongly",
+              "wrong": "To offer to pay for something",
+              "correctFirst": true,
+              "why": "Parents push for a new crosswalk near the school. Workers often push for higher pay. The authors push for action by app companies, governments and groups of countries."
+            },
+            {
+              "display": "roll them out",
+              "base": "roll out",
+              "correct": "To start offering a new product",
+              "wrong": "To make a product more attractive",
+              "correctFirst": false,
+              "why": "Banks roll out new apps every year. The city rolls out electric buses on busy routes. Companies should check products for harm before they roll them out."
+            },
+            {
+              "display": "hand over",
+              "base": "hand over",
+              "correct": "To give something to someone else",
+              "wrong": "To explain something to someone else",
+              "correctFirst": true,
+              "why": "Fans hand over their tickets at the door. Drivers hand over their license when an officer asks. They also want companies to hand over their data to outside researchers to study how the products affect users."
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "verb": "Come out",
+          "def": "To be published for people to read",
+          "ipa": "/kʌm aʊt/",
+          "ex": [
+            "Her new book comes out on Friday.",
+            "The test results came out this morning.",
+            "A new edition of the dictionary came out last year."
+          ]
+        },
+        {
+          "verb": "Look into",
+          "def": "To study something carefully",
+          "ipa": "/lʊk ˈɪntu/",
+          "ex": [
+            "The police are looking into the break-in.",
+            "I will look into cheaper flights for our vacation.",
+            "The company looked into why its sales fell."
+          ]
+        },
+        {
+          "verb": "Draw on",
+          "def": "To use something as a source",
+          "ipa": "/drɔ ɑn/",
+          "ex": [
+            "She drew on her childhood for her first book.",
+            "Good cooks draw on recipes from many countries.",
+            "The report draws on data from 40 hospitals."
+          ]
+        },
+        {
+          "verb": "Spell out",
+          "def": "To say something very clearly",
+          "ipa": "/spɛl aʊt/",
+          "ex": [
+            "The contract spells out how much you must pay each month.",
+            "Let me spell out what I expect from you.",
+            "The doctor spelled out the risks of the surgery."
+          ]
+        },
+        {
+          "verb": "Stand out",
+          "def": "To be easy to notice",
+          "ipa": "/stænd aʊt/",
+          "ex": [
+            "His bright yellow car really stands out.",
+            "The red sign stands out against the white wall.",
+            "Her voice stood out in the choir."
+          ]
+        },
+        {
+          "verb": "Come up with",
+          "def": "To produce a number after some work",
+          "ipa": "/kʌm ʌp wɪð/",
+          "ex": [
+            "The builders came up with a price of $9,000 for the new roof.",
+            "We came up with a rough guess of 200 guests for the party.",
+            "The city came up with a cost for the new bridge."
+          ]
+        },
+        {
+          "verb": "Build in",
+          "def": "To include something as part of a design",
+          "ipa": "/bɪld ɪn/",
+          "ex": [
+            "Car makers build in a camera at the back of most new cars.",
+            "The designers built in extra space for bikes.",
+            "Good phone makers build in tools that limit screen time."
+          ]
+        },
+        {
+          "verb": "Log on",
+          "def": "To connect to a website or app",
+          "ipa": "/lɔɡ ɑn/",
+          "ex": [
+            "I can't log on because I forgot my password.",
+            "She logs on to her work email every morning.",
+            "Millions of fans logged on to watch the game."
+          ]
+        },
+        {
+          "verb": "Cut back on",
+          "def": "To use less of something",
+          "ipa": "/kʌt bæk ɑn/",
+          "ex": [
+            "My doctor told me to cut back on salt.",
+            "The family is cutting back on restaurant meals.",
+            "I cut back on coffee and now I sleep better."
+          ]
+        },
+        {
+          "verb": "Push for",
+          "def": "To demand something strongly",
+          "ipa": "/pʊʃ fɔr/",
+          "ex": [
+            "Neighbors are pushing for a new park.",
+            "The union pushed for safer working conditions.",
+            "Students pushed for a longer lunch break."
+          ]
+        },
+        {
+          "verb": "Roll out",
+          "def": "To start offering a new product",
+          "ipa": "/roʊl aʊt/",
+          "ex": [
+            "The store is rolling out self-checkout machines.",
+            "The company rolled out its new phone in September.",
+            "The state will roll out the new ID cards next year."
+          ]
+        },
+        {
+          "verb": "Hand over",
+          "def": "To give something to someone else",
+          "ipa": "/hænd ˈoʊvər/",
+          "ex": [
+            "He handed over the keys to the new owner.",
+            "The bank had to hand over its records to the court.",
+            "Please hand over your phone before the exam."
+          ]
+        }
+      ],
+      "wordDefs": [
+        {
+          "word": "medical journal",
+          "def": "A serious magazine that prints new health research",
+          "ipa": "/ˈmɛdɪkəl ˈdʒɜrnəl/",
+          "ex": [
+            "My doctor reads a medical journal every month.",
+            "The results were printed in a medical journal.",
+            "She writes about heart disease for a medical journal."
+          ]
+        },
+        {
+          "word": "linked",
+          "def": "Connected in some way",
+          "ipa": "/lɪŋkt/",
+          "ex": [
+            "Smoking is linked to many health problems.",
+            "Good sleep is linked to better grades.",
+            "The two crimes may be linked."
+          ]
+        },
+        {
+          "word": "mental health",
+          "def": "The condition of a person's mind and feelings",
+          "ipa": "/ˈmɛntəl hɛlθ/",
+          "ex": [
+            "Exercise is good for your mental health.",
+            "The company gives workers a day off for mental health.",
+            "She talks to a counselor about her mental health."
+          ]
+        },
+        {
+          "word": "sleep problems",
+          "def": "Trouble falling asleep or sleeping well",
+          "ipa": "/slip ˈprɑbləmz/",
+          "ex": [
+            "Coffee late in the day can cause sleep problems.",
+            "Many new parents have sleep problems.",
+            "His sleep problems got better after he quit his night job."
+          ]
+        },
+        {
+          "word": "physical activity",
+          "def": "Moving your body, like walking, sports or exercise",
+          "ipa": "/ˈfɪzɪkəl ækˈtɪvəti/",
+          "ex": [
+            "Doctors say adults need daily physical activity.",
+            "Gardening is a gentle kind of physical activity.",
+            "The school added more physical activity to the day."
+          ]
+        },
+        {
+          "word": "addiction-like",
+          "def": "Similar to an addiction, hard to control or stop",
+          "ipa": "/əˈdɪkʃən laɪk/",
+          "ex": [
+            "He had an addiction-like need to check the news.",
+            "Some shoppers show addiction-like spending.",
+            "Her gaming became addiction-like during the winter."
+          ]
+        },
+        {
+          "word": "associations",
+          "def": "Links found between two things, without proof that one causes the other",
+          "ipa": "/əˌsoʊsiˈeɪʃənz/",
+          "ex": [
+            "Scientists found associations between diet and heart health.",
+            "The data shows associations, but not a clear cause.",
+            "There are associations between poverty and poor health."
+          ]
+        },
+        {
+          "word": "proven causes",
+          "def": "Reasons that are shown for sure to make something happen",
+          "ipa": "/ˈpruvən ˈkɔzɪz/",
+          "ex": [
+            "Smoking is one of the proven causes of lung cancer.",
+            "Doctors still have no proven causes for the illness.",
+            "Bad wiring is one of the proven causes of house fires."
+          ]
+        },
+        {
+          "word": "modest",
+          "def": "Small or not very large",
+          "ipa": "/ˈmɑdɪst/",
+          "ex": [
+            "They live in a modest house near the river.",
+            "Prices saw a modest rise this month.",
+            "She got a modest raise at work."
+          ]
+        },
+        {
+          "word": "evidence",
+          "def": "Facts that help show if something is true",
+          "ipa": "/ˈɛvədəns/",
+          "ex": [
+            "The police found evidence in the car.",
+            "There is strong evidence that exercise helps the heart.",
+            "The lawyer showed new evidence to the judge."
+          ]
+        },
+        {
+          "word": "certainty",
+          "def": "How sure people can be that something is true",
+          "ipa": "/ˈsɝtənti/",
+          "ex": [
+            "We can't say with certainty when the bus will come.",
+            "The weather report gives no certainty about rain.",
+            "The jury needed more certainty before deciding."
+          ]
+        },
+        {
+          "word": "cause and effect",
+          "def": "When one thing directly makes another thing happen",
+          "ipa": "/kɔz ənd ɪˈfɛkt/",
+          "ex": [
+            "The children learned about cause and effect in science class.",
+            "Rain and wet streets show simple cause and effect.",
+            "It is hard to prove cause and effect in health studies."
+          ]
+        },
+        {
+          "word": "Moderate",
+          "def": "Not too much and not too little",
+          "ipa": "/ˈmɑdərət/",
+          "ex": [
+            "Moderate exercise is safe for most people.",
+            "Moderate drinking is still a health risk for some adults.",
+            "Moderate traffic made us a little late."
+          ]
+        },
+        {
+          "word": "well-being",
+          "def": "A state of being healthy, happy and comfortable",
+          "ipa": "/ˌwɛlˈbiɪŋ/",
+          "ex": [
+            "Good friends are important for your well-being.",
+            "The company cares about the well-being of its workers.",
+            "Walking outside helps my well-being."
+          ]
+        },
+        {
+          "word": "lifestyles",
+          "def": "The ways people usually live, eat, work and spend time",
+          "ipa": "/ˈlaɪfˌstaɪlz/",
+          "ex": [
+            "City and farm lifestyles are very different.",
+            "Busy lifestyles leave little time for cooking.",
+            "Doctors encourage active lifestyles."
+          ]
+        },
+        {
+          "word": "rough estimate",
+          "def": "A guess about a number that is close but not exact",
+          "ipa": "/rʌf ˈɛstəmət/",
+          "ex": [
+            "Can you give me a rough estimate of the repair cost?",
+            "A rough estimate says 500 people came to the fair.",
+            "The builder gave us a rough estimate for the new roof."
+          ]
+        },
+        {
+          "word": "depression",
+          "def": "A mental illness that makes a person feel very sad for a long time",
+          "ipa": "/dɪˈprɛʃən/",
+          "ex": [
+            "She got treatment for depression last year.",
+            "Depression can make simple daily tasks feel very hard.",
+            "Talking to a doctor is a good first step for depression."
+          ]
+        },
+        {
+          "word": "infinite scroll",
+          "def": "A design where new posts keep loading so a page never ends",
+          "ipa": "/ˈɪnfənət skroʊl/",
+          "ex": [
+            "Infinite scroll makes it hard to stop reading posts.",
+            "The shopping site uses infinite scroll for its products.",
+            "Some people find infinite scroll a waste of time."
+          ]
+        },
+        {
+          "word": "features",
+          "def": "Useful or important parts of a product",
+          "ipa": "/ˈfitʃərz/",
+          "ex": [
+            "My new phone has many useful features.",
+            "The car has safety features for children.",
+            "This oven has more features than my old one."
+          ]
+        },
+        {
+          "word": "hold attention",
+          "def": "To keep people interested and watching",
+          "ipa": "/hoʊld əˈtɛnʃən/",
+          "ex": [
+            "Short videos hold attention better than long ones.",
+            "A good teacher knows how to hold attention in class.",
+            "Bright colors help an ad hold attention."
+          ]
+        },
+        {
+          "word": "outside researchers",
+          "def": "Scientists who do not work for the company or group they study",
+          "ipa": "/ˌaʊtˈsaɪd ˈrisɝtʃərz/",
+          "ex": [
+            "The hospital asked outside researchers to check its results.",
+            "Outside researchers found problems in the drug study.",
+            "The city shared its traffic data with outside researchers."
+          ]
+        }
+      ],
+      "mainIdea": [
+        {
+          "s": "A huge review of research on about nine million young people found links between problem screen use and poorer health. The authors stress that the links are modest and unproven.",
+          "a": true,
+          "why": "The review looked into 121 earlier reviews. It found associations with poorer mental health, sleep and activity, but the evidence cannot show cause and effect."
+        },
+        {
+          "s": "Researchers studied millions of young people and proved that heavy screen use causes depression and sleep loss. Because of this, they say parents must set strict limits at home.",
+          "a": false,
+          "why": "Close, but the review found associations, not proven causes. One author also says it is not enough for parents to make children cut back on screen time."
+        },
+        {
+          "s": "A school district has banned cell phones in all classrooms for the new school year. Teachers say students now talk more at lunch and seem calmer and more focused in class.",
+          "a": false,
+          "why": "This story is not about a school phone ban. It is about a large review that came out in The Lancet on October 4, 2026."
+        }
+      ],
+      "tf": [
+        {
+          "s": "The review found that problem screen use was linked to poorer mental health.",
+          "a": true,
+          "why": "The review came out in The Lancet and also linked problem use to sleep problems and less physical activity."
+        },
+        {
+          "s": "The authors spell out that screens are a proven cause of depression.",
+          "a": false,
+          "why": "They spell out that the findings are associations, not proven causes, and the evidence has low certainty."
+        },
+        {
+          "s": "Active video gaming was linked to less healthy lifestyles.",
+          "a": false,
+          "why": "It was linked to better well-being and healthier lifestyles, one of the good results that stood out."
+        },
+        {
+          "s": "Moderate use of digital media was linked to higher well-being.",
+          "a": true,
+          "why": "This good news stood out in a review that mostly found links to poorer health."
+        },
+        {
+          "s": "Many apps build in features such as infinite scroll.",
+          "a": true,
+          "why": "These features are designed to hold attention and collect data."
+        },
+        {
+          "s": "An author says limits set by parents are enough to solve the problem.",
+          "a": false,
+          "why": "One of the authors, a researcher in Canada, says it is not enough for parents to make children cut back on screen time. The authors push for wider action."
+        }
+      ]
+    },
+    {
       "id": "gen-z-neckties-2026",
       "number": 364,
       "headline": "Young people are bringing back the necktie",
